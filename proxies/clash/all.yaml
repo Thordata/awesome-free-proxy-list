@@ -1,6 +1,6 @@
 # Free Proxy List — All (HTTP + SOCKS5)
-# Generated: 2026-11-29T06:33:50+00:00
-# Proxies: 218
+# Generated: 2026-11-29T12:29:26+00:00
+# Proxies: 162
 # Source: Thordata/awesome-free-proxy-list
 
 mixed-port: 7890
@@ -9,11 +9,6 @@ mode: rule
 log-level: warning
 external-controller: "127.0.0.1:9090"
 proxies:
-  - name: "🇺🇸 HTTP 165.154.162.73:8888 F"
-    type: http
-    server: 165.154.162.73
-    port: 8888
-    udp: false
   - name: "🇺🇸 HTTP 138.68.60.8:8080 F"
     type: http
     server: 138.68.60.8
@@ -24,34 +19,44 @@ proxies:
     server: 138.68.60.8
     port: 3128
     udp: false
-  - name: "🇨🇦 HTTP 159.203.13.121:80 F"
-    type: http
-    server: 159.203.13.121
-    port: 80
-    udp: false
   - name: "🇺🇸 HTTP 143.246.138.227:80 F"
     type: http
     server: 143.246.138.227
     port: 80
     udp: false
-  - name: "🇨🇦 HTTP 159.203.61.169:3128 F"
+  - name: "🇨🇦 HTTP 159.203.13.121:80 F"
     type: http
-    server: 159.203.61.169
-    port: 3128
+    server: 159.203.13.121
+    port: 80
     udp: false
   - name: "🇺🇸 HTTP 129.153.97.250:9443 F"
     type: http
     server: 129.153.97.250
     port: 9443
     udp: false
-  - name: "🇺🇸 HTTP 12.50.107.221:80 F"
+  - name: "🇺🇸 HTTP 165.154.162.73:8888 F"
     type: http
-    server: 12.50.107.221
+    server: 165.154.162.73
+    port: 8888
+    udp: false
+  - name: "🇨🇦 HTTP 159.203.61.169:3128 F"
+    type: http
+    server: 159.203.61.169
+    port: 3128
+    udp: false
+  - name: "🇺🇸 HTTP 137.66.1.45:80 F"
+    type: http
+    server: 137.66.1.45
     port: 80
     udp: false
   - name: "🇺🇸 HTTP 12.50.107.219:80 F"
     type: http
     server: 12.50.107.219
+    port: 80
+    udp: false
+  - name: "🇺🇸 HTTP 12.50.107.221:80 F"
+    type: http
+    server: 12.50.107.221
     port: 80
     udp: false
   - name: "🇭🇰 HTTP 16.163.88.228:80 F"
@@ -64,11 +69,6 @@ proxies:
     server: 109.199.119.160
     port: 80
     udp: false
-  - name: "🇬🇧 HTTP 18.175.170.244:53508 F"
-    type: http
-    server: 18.175.170.244
-    port: 53508
-    udp: false
   - name: "🇸🇬 HTTP 165.154.236.214:80 F"
     type: http
     server: 165.154.236.214
@@ -79,130 +79,50 @@ proxies:
     server: 134.209.29.120
     port: 80
     udp: false
-  - name: "🇮🇩 HTTP 108.137.124.195:33200 F"
+  - name: "🇨🇳 HTTP 115.239.234.43:7302 F"
     type: http
-    server: 108.137.124.195
-    port: 33200
-    udp: false
-  - name: "🇮🇩 HTTP 103.156.17.83:8080 F"
-    type: http
-    server: 103.156.17.83
-    port: 8080
-    udp: false
-  - name: "🇩🇪 HTTP 161.35.70.249:80 F"
-    type: http
-    server: 161.35.70.249
-    port: 80
+    server: 115.239.234.43
+    port: 7302
     udp: false
   - name: "🇯🇵 HTTP 139.162.78.109:3128 F"
     type: http
     server: 139.162.78.109
     port: 3128
     udp: false
-  - name: "🇭🇰 HTTP 176.111.37.5:39811 F"
+  - name: "🇩🇪 HTTP 161.35.70.249:80 F"
     type: http
-    server: 176.111.37.5
-    port: 39811
-    udp: false
-  - name: "🇺🇸 HTTP 137.66.1.45:80 F"
-    type: http
-    server: 137.66.1.45
+    server: 161.35.70.249
     port: 80
-    udp: false
-  - name: "🇨🇳 HTTP 115.239.234.43:7302 F"
-    type: http
-    server: 115.239.234.43
-    port: 7302
-    udp: false
-  - name: "🇩🇪 HTTP 116.202.108.111:3128 F"
-    type: http
-    server: 116.202.108.111
-    port: 3128
     udp: false
   - name: "🇯🇵 HTTP 133.18.234.13:80 F"
     type: http
     server: 133.18.234.13
     port: 80
     udp: false
-  - name: "🇮🇳 HTTP 13.203.194.96:80 F"
+  - name: "🇩🇪 HTTP 116.202.108.111:3128 F"
     type: http
-    server: 13.203.194.96
-    port: 80
+    server: 116.202.108.111
+    port: 3128
     udp: false
   - name: "🇩🇪 HTTP 103.237.102.191:11111 F"
     type: http
     server: 103.237.102.191
     port: 11111
     udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10088 M"
+  - name: "🇮🇳 HTTP 13.203.194.96:80 F"
     type: http
-    server: 144.124.251.24
-    port: 10088
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10877 M"
-    type: http
-    server: 144.124.251.24
-    port: 10877
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10326 M"
-    type: http
-    server: 144.124.251.24
-    port: 10326
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10465 M"
-    type: http
-    server: 144.124.251.24
-    port: 10465
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10846 M"
-    type: http
-    server: 144.124.251.24
-    port: 10846
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10744 M"
-    type: http
-    server: 144.124.251.24
-    port: 10744
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10649 M"
-    type: http
-    server: 144.124.251.24
-    port: 10649
-    udp: false
-  - name: "🇸🇦 HTTP 130.110.103.245:3128 M"
-    type: http
-    server: 130.110.103.245
-    port: 3128
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10383 M"
-    type: http
-    server: 144.124.251.24
-    port: 10383
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10062 M"
-    type: http
-    server: 144.124.251.24
-    port: 10062
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10136 M"
-    type: http
-    server: 144.124.251.24
-    port: 10136
+    server: 13.203.194.96
+    port: 80
     udp: false
   - name: "🇷🇺 HTTP 178.185.231.196:3128 M"
     type: http
     server: 178.185.231.196
     port: 3128
     udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10366 M"
+  - name: "🇳🇱 HTTP 144.124.251.24:10326 M"
     type: http
     server: 144.124.251.24
-    port: 10366
-    udp: false
-  - name: "🇯🇵 HTTP 158.101.152.7:7890 M"
-    type: http
-    server: 158.101.152.7
-    port: 7890
+    port: 10326
     udp: false
   - name: "🇸🇬 HTTP 128.199.202.122:8080 M"
     type: http
@@ -214,20 +134,25 @@ proxies:
     server: 158.247.125.5
     port: 9443
     udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10552 M"
+  - name: "🇳🇱 HTTP 144.124.251.24:10602 M"
     type: http
     server: 144.124.251.24
-    port: 10552
+    port: 10602
     udp: false
-  - name: "🇯🇵 HTTP 154.92.133.66:8080 M"
+  - name: "🇸🇦 HTTP 130.110.103.245:3128 M"
     type: http
-    server: 154.92.133.66
+    server: 130.110.103.245
+    port: 3128
+    udp: false
+  - name: "🇮🇩 HTTP 103.65.237.92:5678 M"
+    type: http
+    server: 103.65.237.92
+    port: 5678
+    udp: false
+  - name: "🇮🇩 HTTP 103.156.17.83:8080 M"
+    type: http
+    server: 103.156.17.83
     port: 8080
-    udp: false
-  - name: "🇩🇪 HTTP 116.203.139.209:1080 M"
-    type: http
-    server: 116.203.139.209
-    port: 1080
     udp: false
   - name: "🇮🇳 HTTP 139.59.1.14:8080 M"
     type: http
@@ -239,275 +164,100 @@ proxies:
     server: 139.59.103.183
     port: 80
     udp: false
-  - name: "🇮🇩 HTTP 103.189.138.254:8080 M"
+  - name: "🇭🇰 HTTP 176.111.37.5:39811 M"
     type: http
-    server: 103.189.138.254
-    port: 8080
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8084 M"
-    type: http
-    server: 102.244.78.61
-    port: 8084
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8090 M"
-    type: http
-    server: 102.244.78.61
-    port: 8090
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8083 M"
-    type: http
-    server: 102.244.78.61
-    port: 8083
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8082 M"
-    type: http
-    server: 102.244.78.61
-    port: 8082
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8089 M"
-    type: http
-    server: 102.244.78.61
-    port: 8089
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10878 M"
-    type: http
-    server: 144.124.251.24
-    port: 10878
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10749 M"
-    type: http
-    server: 144.124.251.24
-    port: 10749
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10802 M"
-    type: http
-    server: 144.124.251.24
-    port: 10802
+    server: 176.111.37.5
+    port: 39811
     udp: false
   - name: "🇳🇱 HTTP 144.124.251.24:10763 M"
     type: http
     server: 144.124.251.24
     port: 10763
     udp: false
-  - name: "🇪🇨 HTTP 177.234.217.235:999 M"
-    type: http
-    server: 177.234.217.235
-    port: 999
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10602 M"
+  - name: "🇳🇱 HTTP 144.124.251.24:10846 M"
     type: http
     server: 144.124.251.24
-    port: 10602
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10829 M"
-    type: http
-    server: 144.124.251.24
-    port: 10829
-    udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10526 M"
-    type: http
-    server: 144.124.251.24
-    port: 10526
+    port: 10846
     udp: false
   - name: "🇳🇱 HTTP 144.124.251.24:10097 M"
     type: http
     server: 144.124.251.24
     port: 10097
     udp: false
+  - name: "🇳🇱 HTTP 144.124.251.24:10088 M"
+    type: http
+    server: 144.124.251.24
+    port: 10088
+    udp: false
+  - name: "🇳🇱 HTTP 144.124.251.24:10878 M"
+    type: http
+    server: 144.124.251.24
+    port: 10878
+    udp: false
+  - name: "🇸🇱 HTTP 102.223.154.177:8080 M"
+    type: http
+    server: 102.223.154.177
+    port: 8080
+    udp: false
   - name: "🇩🇪 HTTP 116.203.139.209:5678 M"
     type: http
     server: 116.203.139.209
     port: 5678
     udp: false
-  - name: "🇮🇩 HTTP 103.65.237.92:5678 M"
+  - name: "🇵🇭 HTTP 161.49.210.196:10101 M"
     type: http
-    server: 103.65.237.92
-    port: 5678
+    server: 161.49.210.196
+    port: 10101
     udp: false
-  - name: "🇳🇱 HTTP 144.124.251.24:10522 M"
+  - name: "🇨🇲 HTTP 102.244.78.61:8089 M"
     type: http
-    server: 144.124.251.24
-    port: 10522
+    server: 102.244.78.61
+    port: 8089
     udp: false
-  - name: "🇻🇳 HTTP 171.253.93.127:2087 M"
+  - name: "🇨🇲 HTTP 102.244.78.61:8084 M"
     type: http
-    server: 171.253.93.127
-    port: 2087
+    server: 102.244.78.61
+    port: 8084
     udp: false
-  - name: "🇩🇪 HTTP 128.140.113.110:1080 M"
+  - name: "🇨🇲 HTTP 102.244.78.61:8082 M"
     type: http
-    server: 128.140.113.110
+    server: 102.244.78.61
+    port: 8082
+    udp: false
+  - name: "🇨🇲 HTTP 102.244.78.61:8083 M"
+    type: http
+    server: 102.244.78.61
+    port: 8083
+    udp: false
+  - name: "🇨🇲 HTTP 102.244.78.61:8090 M"
+    type: http
+    server: 102.244.78.61
+    port: 8090
+    udp: false
+  - name: "🇯🇵 HTTP 160.248.7.177:80 M"
+    type: http
+    server: 160.248.7.177
+    port: 80
+    udp: false
+  - name: "🇯🇵 HTTP 158.101.152.7:7890 M"
+    type: http
+    server: 158.101.152.7
+    port: 7890
+    udp: false
+  - name: "🇩🇪 HTTP 116.203.139.209:1080 M"
+    type: http
+    server: 116.203.139.209
     port: 1080
     udp: false
-  - name: "🇰🇪 HTTP 102.68.76.247:5566 M"
+  - name: "🇪🇨 HTTP 177.234.217.235:999 M"
     type: http
-    server: 102.68.76.247
-    port: 5566
-    udp: false
-  - name: "🇨🇦 HTTP 151.243.236.236:80 M"
-    type: http
-    server: 151.243.236.236
-    port: 80
-    udp: false
-  - name: "🇮🇩 HTTP 103.172.42.93:1111 M"
-    type: http
-    server: 103.172.42.93
-    port: 1111
-    udp: false
-  - name: "🇩🇪 HTTP 128.140.113.110:8081 S"
-    type: http
-    server: 128.140.113.110
-    port: 8081
-    udp: false
-  - name: "🇨🇳 HTTP 114.215.127.92:8008 S"
-    type: http
-    server: 114.215.127.92
-    port: 8008
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.255.179:8443 S"
-    type: http
-    server: 149.129.255.179
-    port: 8443
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.226.9:32768 S"
-    type: http
-    server: 149.129.226.9
-    port: 32768
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.226.9:100 S"
-    type: http
-    server: 149.129.226.9
-    port: 100
-    udp: false
-  - name: "🇨🇳 HTTP 121.43.109.88:8080 S"
-    type: http
-    server: 121.43.109.88
-    port: 8080
-    udp: false
-  - name: "🇨🇳 HTTP 121.43.154.123:9080 S"
-    type: http
-    server: 121.43.154.123
-    port: 9080
-    udp: false
-  - name: "🇨🇳 HTTP 121.43.154.123:8008 S"
-    type: http
-    server: 121.43.154.123
-    port: 8008
-    udp: false
-  - name: "🇨🇳 HTTP 120.26.52.35:8080 S"
-    type: http
-    server: 120.26.52.35
-    port: 8080
-    udp: false
-  - name: "🇨🇳 HTTP 120.26.104.146:9098 S"
-    type: http
-    server: 120.26.104.146
-    port: 9098
-    udp: false
-  - name: "🇨🇳 HTTP 120.26.104.146:9080 S"
-    type: http
-    server: 120.26.104.146
-    port: 9080
-    udp: false
-  - name: "🇶🇦 HTTP 176.202.184.21:8080 S"
-    type: http
-    server: 176.202.184.21
-    port: 8080
-    udp: false
-  - name: "🇺🇸 HTTP 138.68.235.51:80 S"
-    type: http
-    server: 138.68.235.51
-    port: 80
-    udp: false
-  - name: "🇮🇩 HTTP 103.213.131.106:9090 S"
-    type: http
-    server: 103.213.131.106
-    port: 9090
-    udp: false
-  - name: "🇻🇳 HTTP 103.82.20.76:8080 S"
-    type: http
-    server: 103.82.20.76
-    port: 8080
-    udp: false
-  - name: "🇮🇩 HTTP 103.169.132.70:8080 S"
-    type: http
-    server: 103.169.132.70
-    port: 8080
-    udp: false
-  - name: "🇮🇩 HTTP 123.253.4.50:8080 S"
-    type: http
-    server: 123.253.4.50
-    port: 8080
-    udp: false
-  - name: "🇺🇸 HTTP 167.99.236.14:80 S"
-    type: http
-    server: 167.99.236.14
-    port: 80
-    udp: false
-  - name: "🇸🇳 HTTP 154.65.39.8:80 S"
-    type: http
-    server: 154.65.39.8
-    port: 80
-    udp: false
-  - name: "🇪🇨 HTTP 181.78.195.136:999 S"
-    type: http
-    server: 181.78.195.136
+    server: 177.234.217.235
     port: 999
     udp: false
-  - name: "🇵🇭 HTTP 157.20.142.29:3128 S"
+  - name: "🇪🇨 HTTP 177.234.217.93:999 S"
     type: http
-    server: 157.20.142.29
-    port: 3128
-    udp: false
-  - name: "🇮🇩 HTTP 160.25.222.159:8080 S"
-    type: http
-    server: 160.25.222.159
-    port: 8080
-    udp: false
-  - name: "🇪🇨 HTTP 177.234.217.46:999 S"
-    type: http
-    server: 177.234.217.46
+    server: 177.234.217.93
     port: 999
-    udp: false
-  - name: "🇺🇸 HTTP 143.198.135.176:80 S"
-    type: http
-    server: 143.198.135.176
-    port: 80
-    udp: false
-  - name: "🇧🇩 HTTP 103.6.251.240:8080 S"
-    type: http
-    server: 103.6.251.240
-    port: 8080
-    udp: false
-  - name: "🇧🇩 HTTP 180.149.232.117:311 S"
-    type: http
-    server: 180.149.232.117
-    port: 311
-    udp: false
-  - name: "🇪🇨 HTTP 177.234.217.45:999 S"
-    type: http
-    server: 177.234.217.45
-    port: 999
-    udp: false
-  - name: "🇻🇪 HTTP 161.22.32.31:8080 S"
-    type: http
-    server: 161.22.32.31
-    port: 8080
-    udp: false
-  - name: "🇦🇺 HTTP 114.111.151.41:80 S"
-    type: http
-    server: 114.111.151.41
-    port: 80
-    udp: false
-  - name: "🇰🇪 HTTP 102.0.21.22:8080 S"
-    type: http
-    server: 102.0.21.22
-    port: 8080
-    udp: false
-  - name: "🇩🇪 HTTP 177.202.88.184:3128 S"
-    type: http
-    server: 177.202.88.184
-    port: 3128
     udp: false
   - name: "🇪🇨 HTTP 177.234.217.83:999 S"
     type: http
@@ -519,134 +269,164 @@ proxies:
     server: 177.234.217.91
     port: 999
     udp: false
-  - name: "🇹🇭 HTTP 182.53.202.217:80 S"
+  - name: "🇩🇪 HTTP 128.140.113.110:8081 S"
     type: http
-    server: 182.53.202.217
+    server: 128.140.113.110
+    port: 8081
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:32768 S"
+    type: http
+    server: 149.129.226.9
+    port: 32768
+    udp: false
+  - name: "🇺🇸 HTTP 167.99.236.14:80 S"
+    type: http
+    server: 167.99.236.14
     port: 80
     udp: false
-  - name: "🇮🇩 HTTP 103.39.51.130:1080 S"
+  - name: "🇮🇩 HTTP 149.129.255.179:8443 S"
     type: http
-    server: 103.39.51.130
+    server: 149.129.255.179
+    port: 8443
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:100 S"
+    type: http
+    server: 149.129.226.9
+    port: 100
+    udp: false
+  - name: "🇨🇳 HTTP 120.26.52.35:8080 S"
+    type: http
+    server: 120.26.52.35
+    port: 8080
+    udp: false
+  - name: "🇨🇳 HTTP 120.26.104.146:9098 S"
+    type: http
+    server: 120.26.104.146
+    port: 9098
+    udp: false
+  - name: "🇨🇳 HTTP 121.43.154.123:9080 S"
+    type: http
+    server: 121.43.154.123
+    port: 9080
+    udp: false
+  - name: "🇨🇳 HTTP 121.43.109.88:8080 S"
+    type: http
+    server: 121.43.109.88
+    port: 8080
+    udp: false
+  - name: "🇨🇳 HTTP 121.43.154.123:8008 S"
+    type: http
+    server: 121.43.154.123
+    port: 8008
+    udp: false
+  - name: "🇨🇳 HTTP 120.26.104.146:9080 S"
+    type: http
+    server: 120.26.104.146
+    port: 9080
+    udp: false
+  - name: "🇩🇪 HTTP 128.140.113.110:1080 S"
+    type: http
+    server: 128.140.113.110
     port: 1080
     udp: false
-  - name: "🇮🇩 HTTP 103.213.131.79:8085 S"
+  - name: "🇺🇸 HTTP 138.68.235.51:80 S"
     type: http
-    server: 103.213.131.79
-    port: 8085
+    server: 138.68.235.51
+    port: 80
     udp: false
-  - name: "🇮🇳 HTTP 103.48.71.130:83 S"
+  - name: "🇧🇩 HTTP 103.6.251.240:8080 S"
     type: http
-    server: 103.48.71.130
-    port: 83
-    udp: false
-  - name: "🇸🇱 HTTP 102.223.154.177:8080 S"
-    type: http
-    server: 102.223.154.177
+    server: 103.6.251.240
     port: 8080
     udp: false
-  - name: "🇭🇰 HTTP 141.11.132.201:3128 S"
+  - name: "🇻🇪 HTTP 161.22.32.31:8080 S"
     type: http
-    server: 141.11.132.201
-    port: 3128
-    udp: false
-  - name: "🇮🇩 HTTP 103.163.231.106:3127 S"
-    type: http
-    server: 103.163.231.106
-    port: 3127
-    udp: false
-  - name: "🇮🇩 HTTP 103.177.176.62:8080 S"
-    type: http
-    server: 103.177.176.62
+    server: 161.22.32.31
     port: 8080
-    udp: false
-  - name: "🇪🇨 HTTP 177.234.217.93:999 S"
-    type: http
-    server: 177.234.217.93
-    port: 999
     udp: false
   - name: "🇺🇸 HTTP 162.240.19.30:80 S"
     type: http
     server: 162.240.19.30
     port: 80
     udp: false
-  - name: "🇲🇦 HTTP 105.156.189.227:30001 S"
+  - name: "🇨🇳 HTTP 114.215.127.92:8008 S"
     type: http
-    server: 105.156.189.227
-    port: 30001
+    server: 114.215.127.92
+    port: 8008
     udp: false
-  - name: "🇯🇵 HTTP 160.248.7.177:80 S"
+  - name: "🇮🇩 HTTP 103.169.132.70:8080 S"
     type: http
-    server: 160.248.7.177
-    port: 80
+    server: 103.169.132.70
+    port: 8080
     udp: false
-  - name: "🇨🇴 HTTP 181.78.25.252:999 S"
+  - name: "🇶🇦 HTTP 176.202.184.21:8080 S"
     type: http
-    server: 181.78.25.252
+    server: 176.202.184.21
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 123.253.4.50:8080 S"
+    type: http
+    server: 123.253.4.50
+    port: 8080
+    udp: false
+  - name: "🇪🇨 HTTP 181.78.195.136:999 S"
+    type: http
+    server: 181.78.195.136
     port: 999
     udp: false
-  - name: "🇵🇭 HTTP 161.49.210.196:10101 S"
+  - name: "🇪🇨 HTTP 177.234.217.45:999 S"
     type: http
-    server: 161.49.210.196
-    port: 10101
+    server: 177.234.217.45
+    port: 999
+    udp: false
+  - name: "🇪🇨 HTTP 177.234.217.46:999 S"
+    type: http
+    server: 177.234.217.46
+    port: 999
+    udp: false
+  - name: "🇮🇳 HTTP 103.48.71.130:83 S"
+    type: http
+    server: 103.48.71.130
+    port: 83
+    udp: false
+  - name: "🇭🇰 HTTP 141.11.132.201:3128 S"
+    type: http
+    server: 141.11.132.201
+    port: 3128
+    udp: false
+  - name: "🇮🇩 HTTP 160.25.222.159:8080 S"
+    type: http
+    server: 160.25.222.159
+    port: 8080
+    udp: false
+  - name: "🇦🇺 HTTP 114.111.151.41:80 S"
+    type: http
+    server: 114.111.151.41
+    port: 80
+    udp: false
+  - name: "🇮🇩 HTTP 103.213.131.79:8085 S"
+    type: http
+    server: 103.213.131.79
+    port: 8085
+    udp: false
+  - name: "🇰🇪 HTTP 102.68.76.247:5566 S"
+    type: http
+    server: 102.68.76.247
+    port: 5566
     udp: false
   - name: "🇺🇸 SOCKS5 138.68.60.8:1080 F"
     type: socks5
     server: 138.68.60.8
     port: 1080
     udp: false
-  - name: "🇨🇦 SOCKS5 159.203.61.169:1080 M"
+  - name: "🇨🇦 SOCKS5 159.203.61.169:1080 F"
     type: socks5
     server: 159.203.61.169
     port: 1080
     udp: false
-  - name: "🇺🇸 SOCKS5 142.54.235.9:4145 M"
-    type: socks5
-    server: 142.54.235.9
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 162.253.68.97:4145 M"
-    type: socks5
-    server: 162.253.68.97
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 142.54.228.193:4145 M"
-    type: socks5
-    server: 142.54.228.193
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 104.200.135.46:4145 M"
-    type: socks5
-    server: 104.200.135.46
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 142.54.229.249:4145 M"
-    type: socks5
-    server: 142.54.229.249
-    port: 4145
-    udp: false
   - name: "🇺🇸 SOCKS5 142.54.239.1:4145 M"
     type: socks5
     server: 142.54.239.1
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 142.54.236.97:4145 M"
-    type: socks5
-    server: 142.54.236.97
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 104.37.135.145:4145 M"
-    type: socks5
-    server: 104.37.135.145
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 107.181.161.81:4145 M"
-    type: socks5
-    server: 107.181.161.81
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS5 142.54.232.6:4145 M"
-    type: socks5
-    server: 142.54.232.6
     port: 4145
     udp: false
   - name: "🇺🇸 SOCKS5 107.152.98.5:4145 M"
@@ -654,14 +434,49 @@ proxies:
     server: 107.152.98.5
     port: 4145
     udp: false
-  - name: "🇺🇸 SOCKS5 104.238.100.115:45314 M"
+  - name: "🇺🇸 SOCKS5 142.54.232.6:4145 M"
     type: socks5
-    server: 104.238.100.115
-    port: 45314
+    server: 142.54.232.6
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 104.37.135.145:4145 M"
+    type: socks5
+    server: 104.37.135.145
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 142.54.236.97:4145 M"
+    type: socks5
+    server: 142.54.236.97
+    port: 4145
     udp: false
   - name: "🇺🇸 SOCKS5 104.200.152.30:4145 M"
     type: socks5
     server: 104.200.152.30
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+    type: socks5
+    server: 142.54.229.249
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 104.200.135.46:4145 M"
+    type: socks5
+    server: 104.200.135.46
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 142.54.235.9:4145 M"
+    type: socks5
+    server: 142.54.235.9
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 107.181.161.81:4145 M"
+    type: socks5
+    server: 107.181.161.81
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS5 142.54.228.193:4145 M"
+    type: socks5
+    server: 142.54.228.193
     port: 4145
     udp: false
   - name: "🇺🇸 SOCKS5 142.54.231.38:4145 M"
@@ -669,14 +484,14 @@ proxies:
     server: 142.54.231.38
     port: 4145
     udp: false
+  - name: "🇺🇸 SOCKS5 162.253.68.97:4145 M"
+    type: socks5
+    server: 162.253.68.97
+    port: 4145
+    udp: false
   - name: "🇯🇵 SOCKS5 139.162.78.109:1080 M"
     type: socks5
     server: 139.162.78.109
-    port: 1080
-    udp: false
-  - name: "🇯🇵 SOCKS5 103.201.131.120:1080 M"
-    type: socks5
-    server: 103.201.131.120
     port: 1080
     udp: false
   - name: "🇬🇧 SOCKS5 134.209.29.120:1080 M"
@@ -684,19 +499,9 @@ proxies:
     server: 134.209.29.120
     port: 1080
     udp: false
-  - name: "🇯🇵 SOCKS5 13.208.246.143:46020 M"
-    type: socks5
-    server: 13.208.246.143
-    port: 46020
-    udp: false
   - name: "🇩🇪 SOCKS5 161.35.70.249:1080 M"
     type: socks5
     server: 161.35.70.249
-    port: 1080
-    udp: false
-  - name: "🇸🇬 SOCKS5 128.199.202.122:1080 M"
-    type: socks5
-    server: 128.199.202.122
     port: 1080
     udp: false
   - name: "🇯🇵 SOCKS5 101.36.104.239:10808 M"
@@ -709,129 +514,99 @@ proxies:
     server: 123.58.219.171
     port: 10808
     udp: false
-  - name: "🇨🇦 SOCKS5 16.174.124.173:22215 M"
+  - name: "🇸🇬 SOCKS5 128.199.202.122:1080 M"
     type: socks5
-    server: 16.174.124.173
-    port: 22215
+    server: 128.199.202.122
+    port: 1080
+    udp: false
+  - name: "🇺🇸 SOCKS5 107.174.30.93:1080 M"
+    type: socks5
+    server: 107.174.30.93
+    port: 1080
     udp: false
   - name: "🇮🇳 SOCKS5 139.59.1.14:1080 M"
     type: socks5
     server: 139.59.1.14
     port: 1080
     udp: false
-  - name: "🇮🇩 SOCKS5 103.189.63.149:53053 M"
+  - name: "🇮🇩 SOCKS5 103.236.190.197:1080 M"
     type: socks5
-    server: 103.189.63.149
-    port: 53053
-    udp: false
-  - name: "🇷🇺 SOCKS5 109.194.174.104:1080 M"
-    type: socks5
-    server: 109.194.174.104
+    server: 103.236.190.197
     port: 1080
     udp: false
-  - name: "🇳🇱 SOCKS5 109.71.240.57:1080 M"
+  - name: "🇮🇩 SOCKS5 108.137.124.195:33200 M"
     type: socks5
-    server: 109.71.240.57
-    port: 1080
+    server: 108.137.124.195
+    port: 33200
     udp: false
-  - name: "🇧🇩 SOCKS5 103.9.185.113:1080 M"
+  - name: "🇯🇵 SOCKS5 103.13.19.219:10808 M"
     type: socks5
-    server: 103.9.185.113
-    port: 1080
-    udp: false
-  - name: "🇵🇰 SOCKS5 103.171.122.216:10808 M"
-    type: socks5
-    server: 103.171.122.216
+    server: 103.13.19.219
     port: 10808
     udp: false
-  - name: "🇻🇳 SOCKS5 116.104.52.124:1062 M"
+  - name: "🇮🇳 SOCKS5 163.53.204.178:9813 S"
     type: socks5
-    server: 116.104.52.124
-    port: 1062
+    server: 163.53.204.178
+    port: 9813
     udp: false
   - name: "🇻🇳 SOCKS5 113.176.118.150:1080 S"
     type: socks5
     server: 113.176.118.150
     port: 1080
     udp: false
-  - name: "🇧🇩 SOCKS5 119.148.7.10:22122 S"
+  - name: "🇮🇩 SOCKS5 103.191.196.71:8199 S"
     type: socks5
-    server: 119.148.7.10
-    port: 22122
-    udp: false
-  - name: "🇵🇰 SOCKS5 103.4.95.90:1080 S"
-    type: socks5
-    server: 103.4.95.90
-    port: 1080
-    udp: false
-  - name: "🇺🇸 SOCKS5 137.131.46.178:7890 S"
-    type: socks5
-    server: 137.131.46.178
-    port: 7890
-    udp: false
-  - name: "🇯🇵 SOCKS5 101.36.104.46:10808 S"
-    type: socks5
-    server: 101.36.104.46
-    port: 10808
-    udp: false
-  - name: "🇰🇷 SOCKS5 152.70.237.238:3128 S"
-    type: socks5
-    server: 152.70.237.238
-    port: 3128
-    udp: false
-  - name: "🇵🇰 SOCKS5 110.38.233.122:1080 S"
-    type: socks5
-    server: 110.38.233.122
-    port: 1080
-    udp: false
-  - name: "🇮🇩 SOCKS5 160.22.65.129:1080 S"
-    type: socks5
-    server: 160.22.65.129
-    port: 1080
+    server: 103.191.196.71
+    port: 8199
     udp: false
   - name: "🇰🇭 SOCKS5 110.235.240.223:1080 S"
     type: socks5
     server: 110.235.240.223
     port: 1080
     udp: false
-  - name: "🇨🇳 SOCKS5 116.172.234.154:1181 S"
+  - name: "🇮🇩 SOCKS5 103.36.11.18:8199 S"
     type: socks5
-    server: 116.172.234.154
-    port: 1181
+    server: 103.36.11.18
+    port: 8199
     udp: false
-  - name: "🇭🇰 SOCKS5 149.88.72.174:5555 S"
+  - name: "🇵🇰 SOCKS5 110.38.233.122:1080 S"
     type: socks5
-    server: 149.88.72.174
-    port: 5555
-    udp: false
-  - name: "🇰🇷 SOCKS5 121.169.46.116:1090 S"
-    type: socks5
-    server: 121.169.46.116
-    port: 1090
+    server: 110.38.233.122
+    port: 1080
     udp: false
   - name: "🇰🇭 SOCKS5 103.206.68.241:1080 S"
     type: socks5
     server: 103.206.68.241
     port: 1080
     udp: false
-  - name: "🇯🇵 SOCKS5 103.13.19.219:10808 S"
+  - name: "🇵🇰 SOCKS5 103.4.95.90:1080 S"
     type: socks5
-    server: 103.13.19.219
-    port: 10808
-    udp: false
-  - name: "🇵🇰 SOCKS5 110.39.151.50:1080 S"
-    type: socks5
-    server: 110.39.151.50
+    server: 103.4.95.90
     port: 1080
     udp: false
-  - name: "🇺🇸 SOCKS5 107.174.30.93:1080 S"
+  - name: "🇮🇳 SOCKS5 103.163.244.106:1080 S"
     type: socks5
-    server: 107.174.30.93
+    server: 103.163.244.106
     port: 1080
     udp: false
-  - name: "🇮🇩 SOCKS5 103.236.190.197:1080 S"
+  - name: "🇷🇺 SOCKS5 109.194.174.104:1080 S"
     type: socks5
-    server: 103.236.190.197
+    server: 109.194.174.104
+    port: 1080
+    udp: false
+  - name: "🇧🇩 SOCKS5 103.136.107.70:1080 S"
+    type: socks5
+    server: 103.136.107.70
+    port: 1080
+    udp: false
+  - name: "🇭🇰 SOCKS5 149.88.72.174:5555 S"
+    type: socks5
+    server: 149.88.72.174
+    port: 5555
+    udp: false
+  - name: "🇻🇳 SOCKS5 160.191.49.84:1080 S"
+    type: socks5
+    server: 160.191.49.84
     port: 1080
     udp: false
   - name: "🇧🇩 SOCKS5 118.179.205.174:2080 S"
@@ -839,44 +614,24 @@ proxies:
     server: 118.179.205.174
     port: 2080
     udp: false
-  - name: "🇻🇳 SOCKS5 160.191.49.84:1080 S"
+  - name: "🇨🇳 SOCKS5 116.172.234.154:1181 S"
     type: socks5
-    server: 160.191.49.84
-    port: 1080
+    server: 116.172.234.154
+    port: 1181
     udp: false
-  - name: "🇵🇰 SOCKS5 119.63.130.153:1080 S"
+  - name: "🇧🇩 SOCKS5 119.148.7.10:22122 S"
     type: socks5
-    server: 119.63.130.153
-    port: 1080
-    udp: false
-  - name: "🇮🇳 SOCKS5 163.53.204.178:9813 S"
-    type: socks5
-    server: 163.53.204.178
-    port: 9813
-    udp: false
-  - name: "🇧🇩 SOCKS5 103.136.107.70:1080 S"
-    type: socks5
-    server: 103.136.107.70
-    port: 1080
-    udp: false
-  - name: "🇵🇰 SOCKS5 110.39.13.162:1080 S"
-    type: socks5
-    server: 110.39.13.162
-    port: 1080
-    udp: false
-  - name: "🇮🇩 SOCKS5 103.154.90.90:9099 S"
-    type: socks5
-    server: 103.154.90.90
-    port: 9099
-    udp: false
-  - name: "🇮🇳 SOCKS5 103.163.244.106:1080 S"
-    type: socks5
-    server: 103.163.244.106
-    port: 1080
+    server: 119.148.7.10
+    port: 22122
     udp: false
   - name: "🇮🇩 SOCKS5 103.82.246.255:1080 S"
     type: socks5
     server: 103.82.246.255
+    port: 1080
+    udp: false
+  - name: "🇦🇪 SOCKS5 151.243.208.159:1080 S"
+    type: socks5
+    server: 151.243.208.159
     port: 1080
     udp: false
   - name: "🇨🇳 SOCKS5 139.224.195.153:8000 S"
@@ -889,54 +644,34 @@ proxies:
     server: 139.224.186.221
     port: 7878
     udp: false
-  - name: "🇧🇩 SOCKS5 118.179.155.202:9090 S"
+  - name: "🇮🇩 SOCKS5 103.75.55.67:1080 S"
     type: socks5
-    server: 118.179.155.202
-    port: 9090
+    server: 103.75.55.67
+    port: 1080
+    udp: false
+  - name: "🇵🇰 SOCKS5 110.39.151.50:1080 S"
+    type: socks5
+    server: 110.39.151.50
+    port: 1080
     udp: false
   - name: "🇺🇸 SOCKS5 138.2.216.186:1080 S"
     type: socks5
     server: 138.2.216.186
     port: 1080
     udp: false
-  - name: "🇮🇩 SOCKS5 103.191.196.71:8199 S"
+  - name: "🇵🇰 SOCKS5 110.39.13.162:1080 S"
     type: socks5
-    server: 103.191.196.71
-    port: 8199
-    udp: false
-  - name: "🇦🇪 SOCKS5 151.243.208.159:1080 S"
-    type: socks5
-    server: 151.243.208.159
+    server: 110.39.13.162
     port: 1080
     udp: false
-  - name: "🇮🇩 SOCKS5 103.36.11.18:8199 S"
-    type: socks5
-    server: 103.36.11.18
-    port: 8199
-    udp: false
-  - name: "🇮🇩 SOCKS5 103.75.55.67:1080 S"
-    type: socks5
-    server: 103.75.55.67
-    port: 1080
-    udp: false
-  - name: "🇺🇸 SOCKS4 18.188.168.99:8741 F"
-    type: socks4
-    server: 18.188.168.99
-    port: 8741
-    udp: false
-  - name: "🇺🇸 SOCKS4 142.54.226.214:4145 M"
-    type: socks4
-    server: 142.54.226.214
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS4 192.252.220.89:4145 M"
+  - name: "🇺🇸 SOCKS4 192.252.220.89:4145 F"
     type: socks4
     server: 192.252.220.89
     port: 4145
     udp: false
-  - name: "🇺🇸 SOCKS4 192.111.134.10:4145 M"
+  - name: "🇺🇸 SOCKS4 142.54.226.214:4145 M"
     type: socks4
-    server: 192.111.134.10
+    server: 142.54.226.214
     port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 107.181.168.145:4145 M"
@@ -944,20 +679,15 @@ proxies:
     server: 107.181.168.145
     port: 4145
     udp: false
-  - name: "🇷🇺 SOCKS4 193.233.90.71:40000 M"
+  - name: "🇺🇸 SOCKS4 192.111.134.10:4145 M"
     type: socks4
-    server: 193.233.90.71
-    port: 40000
+    server: 192.111.134.10
+    port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 184.170.251.30:11288 M"
     type: socks4
     server: 184.170.251.30
     port: 11288
-    udp: false
-  - name: "🇺🇸 SOCKS4 192.111.129.150:4145 M"
-    type: socks4
-    server: 192.111.129.150
-    port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 184.170.249.65:4145 M"
     type: socks4
@@ -984,14 +714,19 @@ proxies:
     server: 216.105.128.144
     port: 4145
     udp: false
-  - name: "🇫🇮 SOCKS4 185.247.141.86:1080 M"
+  - name: "🇺🇸 SOCKS4 192.111.129.150:4145 M"
     type: socks4
-    server: 185.247.141.86
-    port: 1080
+    server: 192.111.129.150
+    port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 184.182.240.12:4145 M"
     type: socks4
     server: 184.182.240.12
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS4 174.77.111.197:4145 M"
+    type: socks4
+    server: 174.77.111.197
     port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 184.178.172.25:15291 M"
@@ -999,29 +734,19 @@ proxies:
     server: 184.178.172.25
     port: 15291
     udp: false
-  - name: "🇺🇸 SOCKS4 24.249.199.12:4145 M"
+  - name: "🇺🇸 SOCKS4 184.178.172.13:15311 M"
     type: socks4
-    server: 24.249.199.12
-    port: 4145
-    udp: false
-  - name: "🇻🇳 SOCKS4 171.248.223.223:1080 M"
-    type: socks4
-    server: 171.248.223.223
-    port: 1080
+    server: 184.178.172.13
+    port: 15311
     udp: false
   - name: "🇺🇸 SOCKS4 184.178.172.11:4145 M"
     type: socks4
     server: 184.178.172.11
     port: 4145
     udp: false
-  - name: "🇻🇳 SOCKS4 171.247.247.113:1080 M"
+  - name: "🇺🇸 SOCKS4 24.249.199.12:4145 M"
     type: socks4
-    server: 171.247.247.113
-    port: 1080
-    udp: false
-  - name: "🇺🇸 SOCKS4 174.77.111.197:4145 M"
-    type: socks4
-    server: 174.77.111.197
+    server: 24.249.199.12
     port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 24.249.199.4:4145 M"
@@ -1029,49 +754,49 @@ proxies:
     server: 24.249.199.4
     port: 4145
     udp: false
+  - name: "🇺🇸 SOCKS4 184.178.172.26:4145 M"
+    type: socks4
+    server: 184.178.172.26
+    port: 4145
+    udp: false
+  - name: "🇺🇸 SOCKS4 174.64.199.79:4145 M"
+    type: socks4
+    server: 174.64.199.79
+    port: 4145
+    udp: false
   - name: "🇺🇸 SOCKS4 184.178.172.17:4145 M"
     type: socks4
     server: 184.178.172.17
     port: 4145
     udp: false
-  - name: "🇺🇸 SOCKS4 184.178.172.13:15311 M"
+  - name: "🇺🇸 SOCKS4 184.178.172.18:15280 M"
     type: socks4
-    server: 184.178.172.13
-    port: 15311
-    udp: false
-  - name: "🇺🇸 SOCKS4 174.64.199.82:4145 M"
-    type: socks4
-    server: 174.64.199.82
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS4 184.178.172.26:4145 M"
-    type: socks4
-    server: 184.178.172.26
-    port: 4145
+    server: 184.178.172.18
+    port: 15280
     udp: false
   - name: "🇺🇸 SOCKS4 184.178.172.14:4145 M"
     type: socks4
     server: 184.178.172.14
     port: 4145
     udp: false
+  - name: "🇺🇸 SOCKS4 144.168.59.44:1080 M"
+    type: socks4
+    server: 144.168.59.44
+    port: 1080
+    udp: false
+  - name: "🇺🇸 SOCKS4 174.77.111.198:49547 M"
+    type: socks4
+    server: 174.77.111.198
+    port: 49547
+    udp: false
   - name: "🇺🇸 SOCKS4 184.178.172.23:4145 M"
     type: socks4
     server: 184.178.172.23
     port: 4145
     udp: false
-  - name: "🇺🇸 SOCKS4 174.64.199.79:4145 S"
+  - name: "🇺🇸 SOCKS4 174.64.199.82:4145 M"
     type: socks4
-    server: 174.64.199.79
-    port: 4145
-    udp: false
-  - name: "🇺🇸 SOCKS4 184.178.172.18:15280 S"
-    type: socks4
-    server: 184.178.172.18
-    port: 15280
-    udp: false
-  - name: "🇺🇸 SOCKS4 174.77.111.196:4145 S"
-    type: socks4
-    server: 174.77.111.196
+    server: 174.64.199.82
     port: 4145
     udp: false
   - name: "🇺🇸 SOCKS4 184.181.217.213:4145 S"
@@ -1084,20 +809,15 @@ proxies:
     server: 184.178.172.28
     port: 15294
     udp: false
-  - name: "🇺🇸 SOCKS4 174.77.111.198:49547 S"
+  - name: "🇺🇸 SOCKS4 174.77.111.196:4145 S"
     type: socks4
-    server: 174.77.111.198
-    port: 49547
+    server: 174.77.111.196
+    port: 4145
     udp: false
-  - name: "🇻🇳 SOCKS4 27.77.232.125:1080 S"
+  - name: "🇰🇷 SOCKS4 152.70.237.238:3128 S"
     type: socks4
-    server: 27.77.232.125
-    port: 1080
-    udp: false
-  - name: "🇺🇸 SOCKS4 144.168.59.44:1080 S"
-    type: socks4
-    server: 144.168.59.44
-    port: 1080
+    server: 152.70.237.238
+    port: 3128
     udp: false
 proxy-groups:
   - name: 🚀 PROXY
@@ -1105,779 +825,595 @@ proxy-groups:
     proxies:
       - ♻️ AUTO
       - DIRECT
-      - "🇺🇸 HTTP 165.154.162.73:8888 F"
       - "🇺🇸 HTTP 138.68.60.8:8080 F"
       - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇨🇦 HTTP 159.203.13.121:80 F"
       - "🇺🇸 HTTP 143.246.138.227:80 F"
-      - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇨🇦 HTTP 159.203.13.121:80 F"
       - "🇺🇸 HTTP 129.153.97.250:9443 F"
-      - "🇺🇸 HTTP 12.50.107.221:80 F"
+      - "🇺🇸 HTTP 165.154.162.73:8888 F"
+      - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇺🇸 HTTP 12.50.107.219:80 F"
+      - "🇺🇸 HTTP 12.50.107.221:80 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
       - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇬🇧 HTTP 18.175.170.244:53508 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
       - "🇬🇧 HTTP 134.209.29.120:80 F"
-      - "🇮🇩 HTTP 108.137.124.195:33200 F"
-      - "🇮🇩 HTTP 103.156.17.83:8080 F"
-      - "🇩🇪 HTTP 161.35.70.249:80 F"
-      - "🇯🇵 HTTP 139.162.78.109:3128 F"
-      - "🇭🇰 HTTP 176.111.37.5:39811 F"
-      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇩🇪 HTTP 116.202.108.111:3128 F"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇯🇵 HTTP 133.18.234.13:80 F"
-      - "🇮🇳 HTTP 13.203.194.96:80 F"
+      - "🇩🇪 HTTP 116.202.108.111:3128 F"
       - "🇩🇪 HTTP 103.237.102.191:11111 F"
-      - "🇳🇱 HTTP 144.124.251.24:10088 M"
-      - "🇳🇱 HTTP 144.124.251.24:10877 M"
-      - "🇳🇱 HTTP 144.124.251.24:10326 M"
-      - "🇳🇱 HTTP 144.124.251.24:10465 M"
-      - "🇳🇱 HTTP 144.124.251.24:10846 M"
-      - "🇳🇱 HTTP 144.124.251.24:10744 M"
-      - "🇳🇱 HTTP 144.124.251.24:10649 M"
-      - "🇸🇦 HTTP 130.110.103.245:3128 M"
-      - "🇳🇱 HTTP 144.124.251.24:10383 M"
-      - "🇳🇱 HTTP 144.124.251.24:10062 M"
-      - "🇳🇱 HTTP 144.124.251.24:10136 M"
+      - "🇮🇳 HTTP 13.203.194.96:80 F"
       - "🇷🇺 HTTP 178.185.231.196:3128 M"
-      - "🇳🇱 HTTP 144.124.251.24:10366 M"
-      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇳🇱 HTTP 144.124.251.24:10326 M"
       - "🇸🇬 HTTP 128.199.202.122:8080 M"
       - "🇨🇴 HTTP 158.247.125.5:9443 M"
-      - "🇳🇱 HTTP 144.124.251.24:10552 M"
-      - "🇯🇵 HTTP 154.92.133.66:8080 M"
-      - "🇩🇪 HTTP 116.203.139.209:1080 M"
+      - "🇳🇱 HTTP 144.124.251.24:10602 M"
+      - "🇸🇦 HTTP 130.110.103.245:3128 M"
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇮🇩 HTTP 103.156.17.83:8080 M"
       - "🇮🇳 HTTP 139.59.1.14:8080 M"
       - "🇸🇬 HTTP 139.59.103.183:80 M"
-      - "🇮🇩 HTTP 103.189.138.254:8080 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8083 M"
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇳🇱 HTTP 144.124.251.24:10878 M"
-      - "🇳🇱 HTTP 144.124.251.24:10749 M"
-      - "🇳🇱 HTTP 144.124.251.24:10802 M"
+      - "🇭🇰 HTTP 176.111.37.5:39811 M"
       - "🇳🇱 HTTP 144.124.251.24:10763 M"
-      - "🇪🇨 HTTP 177.234.217.235:999 M"
-      - "🇳🇱 HTTP 144.124.251.24:10602 M"
-      - "🇳🇱 HTTP 144.124.251.24:10829 M"
-      - "🇳🇱 HTTP 144.124.251.24:10526 M"
+      - "🇳🇱 HTTP 144.124.251.24:10846 M"
       - "🇳🇱 HTTP 144.124.251.24:10097 M"
+      - "🇳🇱 HTTP 144.124.251.24:10088 M"
+      - "🇳🇱 HTTP 144.124.251.24:10878 M"
+      - "🇸🇱 HTTP 102.223.154.177:8080 M"
       - "🇩🇪 HTTP 116.203.139.209:5678 M"
-      - "🇮🇩 HTTP 103.65.237.92:5678 M"
-      - "🇳🇱 HTTP 144.124.251.24:10522 M"
-      - "🇻🇳 HTTP 171.253.93.127:2087 M"
-      - "🇩🇪 HTTP 128.140.113.110:1080 M"
-      - "🇰🇪 HTTP 102.68.76.247:5566 M"
-      - "🇨🇦 HTTP 151.243.236.236:80 M"
-      - "🇮🇩 HTTP 103.172.42.93:1111 M"
-      - "🇩🇪 HTTP 128.140.113.110:8081 S"
-      - "🇨🇳 HTTP 114.215.127.92:8008 S"
-      - "🇮🇩 HTTP 149.129.255.179:8443 S"
-      - "🇮🇩 HTTP 149.129.226.9:32768 S"
-      - "🇮🇩 HTTP 149.129.226.9:100 S"
-      - "🇨🇳 HTTP 121.43.109.88:8080 S"
-      - "🇨🇳 HTTP 121.43.154.123:9080 S"
-      - "🇨🇳 HTTP 121.43.154.123:8008 S"
-      - "🇨🇳 HTTP 120.26.52.35:8080 S"
-      - "🇨🇳 HTTP 120.26.104.146:9098 S"
-      - "🇨🇳 HTTP 120.26.104.146:9080 S"
-      - "🇶🇦 HTTP 176.202.184.21:8080 S"
-      - "🇺🇸 HTTP 138.68.235.51:80 S"
-      - "🇮🇩 HTTP 103.213.131.106:9090 S"
-      - "🇻🇳 HTTP 103.82.20.76:8080 S"
-      - "🇮🇩 HTTP 103.169.132.70:8080 S"
-      - "🇮🇩 HTTP 123.253.4.50:8080 S"
-      - "🇺🇸 HTTP 167.99.236.14:80 S"
-      - "🇸🇳 HTTP 154.65.39.8:80 S"
-      - "🇪🇨 HTTP 181.78.195.136:999 S"
-      - "🇵🇭 HTTP 157.20.142.29:3128 S"
-      - "🇮🇩 HTTP 160.25.222.159:8080 S"
-      - "🇪🇨 HTTP 177.234.217.46:999 S"
-      - "🇺🇸 HTTP 143.198.135.176:80 S"
-      - "🇧🇩 HTTP 103.6.251.240:8080 S"
-      - "🇧🇩 HTTP 180.149.232.117:311 S"
-      - "🇪🇨 HTTP 177.234.217.45:999 S"
-      - "🇻🇪 HTTP 161.22.32.31:8080 S"
-      - "🇦🇺 HTTP 114.111.151.41:80 S"
-      - "🇰🇪 HTTP 102.0.21.22:8080 S"
-      - "🇩🇪 HTTP 177.202.88.184:3128 S"
+      - "🇵🇭 HTTP 161.49.210.196:10101 M"
+      - "🇨🇲 HTTP 102.244.78.61:8089 M"
+      - "🇨🇲 HTTP 102.244.78.61:8084 M"
+      - "🇨🇲 HTTP 102.244.78.61:8082 M"
+      - "🇨🇲 HTTP 102.244.78.61:8083 M"
+      - "🇨🇲 HTTP 102.244.78.61:8090 M"
+      - "🇯🇵 HTTP 160.248.7.177:80 M"
+      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇩🇪 HTTP 116.203.139.209:1080 M"
+      - "🇪🇨 HTTP 177.234.217.235:999 M"
+      - "🇪🇨 HTTP 177.234.217.93:999 S"
       - "🇪🇨 HTTP 177.234.217.83:999 S"
       - "🇪🇨 HTTP 177.234.217.91:999 S"
-      - "🇹🇭 HTTP 182.53.202.217:80 S"
-      - "🇮🇩 HTTP 103.39.51.130:1080 S"
-      - "🇮🇩 HTTP 103.213.131.79:8085 S"
-      - "🇮🇳 HTTP 103.48.71.130:83 S"
-      - "🇸🇱 HTTP 102.223.154.177:8080 S"
-      - "🇭🇰 HTTP 141.11.132.201:3128 S"
-      - "🇮🇩 HTTP 103.163.231.106:3127 S"
-      - "🇮🇩 HTTP 103.177.176.62:8080 S"
-      - "🇪🇨 HTTP 177.234.217.93:999 S"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇺🇸 HTTP 167.99.236.14:80 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇨🇳 HTTP 120.26.52.35:8080 S"
+      - "🇨🇳 HTTP 120.26.104.146:9098 S"
+      - "🇨🇳 HTTP 121.43.154.123:9080 S"
+      - "🇨🇳 HTTP 121.43.109.88:8080 S"
+      - "🇨🇳 HTTP 121.43.154.123:8008 S"
+      - "🇨🇳 HTTP 120.26.104.146:9080 S"
+      - "🇩🇪 HTTP 128.140.113.110:1080 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
+      - "🇧🇩 HTTP 103.6.251.240:8080 S"
+      - "🇻🇪 HTTP 161.22.32.31:8080 S"
       - "🇺🇸 HTTP 162.240.19.30:80 S"
-      - "🇲🇦 HTTP 105.156.189.227:30001 S"
-      - "🇯🇵 HTTP 160.248.7.177:80 S"
-      - "🇨🇴 HTTP 181.78.25.252:999 S"
-      - "🇵🇭 HTTP 161.49.210.196:10101 S"
+      - "🇨🇳 HTTP 114.215.127.92:8008 S"
+      - "🇮🇩 HTTP 103.169.132.70:8080 S"
+      - "🇶🇦 HTTP 176.202.184.21:8080 S"
+      - "🇮🇩 HTTP 123.253.4.50:8080 S"
+      - "🇪🇨 HTTP 181.78.195.136:999 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇮🇳 HTTP 103.48.71.130:83 S"
+      - "🇭🇰 HTTP 141.11.132.201:3128 S"
+      - "🇮🇩 HTTP 160.25.222.159:8080 S"
+      - "🇦🇺 HTTP 114.111.151.41:80 S"
+      - "🇮🇩 HTTP 103.213.131.79:8085 S"
+      - "🇰🇪 HTTP 102.68.76.247:5566 S"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 M"
-      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
-      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
-      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
-      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
-      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
       - "🇺🇸 SOCKS5 142.54.239.1:4145 M"
-      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
-      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
-      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
-      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
       - "🇺🇸 SOCKS5 107.152.98.5:4145 M"
-      - "🇺🇸 SOCKS5 104.238.100.115:45314 M"
+      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
+      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
+      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
       - "🇺🇸 SOCKS5 104.200.152.30:4145 M"
+      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
+      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
+      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
+      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
       - "🇺🇸 SOCKS5 142.54.231.38:4145 M"
+      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
       - "🇯🇵 SOCKS5 139.162.78.109:1080 M"
-      - "🇯🇵 SOCKS5 103.201.131.120:1080 M"
       - "🇬🇧 SOCKS5 134.209.29.120:1080 M"
-      - "🇯🇵 SOCKS5 13.208.246.143:46020 M"
       - "🇩🇪 SOCKS5 161.35.70.249:1080 M"
-      - "🇸🇬 SOCKS5 128.199.202.122:1080 M"
       - "🇯🇵 SOCKS5 101.36.104.239:10808 M"
       - "🇭🇰 SOCKS5 123.58.219.171:10808 M"
-      - "🇨🇦 SOCKS5 16.174.124.173:22215 M"
+      - "🇸🇬 SOCKS5 128.199.202.122:1080 M"
+      - "🇺🇸 SOCKS5 107.174.30.93:1080 M"
       - "🇮🇳 SOCKS5 139.59.1.14:1080 M"
-      - "🇮🇩 SOCKS5 103.189.63.149:53053 M"
-      - "🇷🇺 SOCKS5 109.194.174.104:1080 M"
-      - "🇳🇱 SOCKS5 109.71.240.57:1080 M"
-      - "🇧🇩 SOCKS5 103.9.185.113:1080 M"
-      - "🇵🇰 SOCKS5 103.171.122.216:10808 M"
-      - "🇻🇳 SOCKS5 116.104.52.124:1062 M"
-      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
-      - "🇧🇩 SOCKS5 119.148.7.10:22122 S"
-      - "🇵🇰 SOCKS5 103.4.95.90:1080 S"
-      - "🇺🇸 SOCKS5 137.131.46.178:7890 S"
-      - "🇯🇵 SOCKS5 101.36.104.46:10808 S"
-      - "🇰🇷 SOCKS5 152.70.237.238:3128 S"
-      - "🇵🇰 SOCKS5 110.38.233.122:1080 S"
-      - "🇮🇩 SOCKS5 160.22.65.129:1080 S"
-      - "🇰🇭 SOCKS5 110.235.240.223:1080 S"
-      - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
-      - "🇭🇰 SOCKS5 149.88.72.174:5555 S"
-      - "🇰🇷 SOCKS5 121.169.46.116:1090 S"
-      - "🇰🇭 SOCKS5 103.206.68.241:1080 S"
-      - "🇯🇵 SOCKS5 103.13.19.219:10808 S"
-      - "🇵🇰 SOCKS5 110.39.151.50:1080 S"
-      - "🇺🇸 SOCKS5 107.174.30.93:1080 S"
-      - "🇮🇩 SOCKS5 103.236.190.197:1080 S"
-      - "🇧🇩 SOCKS5 118.179.205.174:2080 S"
-      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
-      - "🇵🇰 SOCKS5 119.63.130.153:1080 S"
+      - "🇮🇩 SOCKS5 103.236.190.197:1080 M"
+      - "🇮🇩 SOCKS5 108.137.124.195:33200 M"
+      - "🇯🇵 SOCKS5 103.13.19.219:10808 M"
       - "🇮🇳 SOCKS5 163.53.204.178:9813 S"
-      - "🇧🇩 SOCKS5 103.136.107.70:1080 S"
-      - "🇵🇰 SOCKS5 110.39.13.162:1080 S"
-      - "🇮🇩 SOCKS5 103.154.90.90:9099 S"
+      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
+      - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
+      - "🇰🇭 SOCKS5 110.235.240.223:1080 S"
+      - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
+      - "🇵🇰 SOCKS5 110.38.233.122:1080 S"
+      - "🇰🇭 SOCKS5 103.206.68.241:1080 S"
+      - "🇵🇰 SOCKS5 103.4.95.90:1080 S"
       - "🇮🇳 SOCKS5 103.163.244.106:1080 S"
+      - "🇷🇺 SOCKS5 109.194.174.104:1080 S"
+      - "🇧🇩 SOCKS5 103.136.107.70:1080 S"
+      - "🇭🇰 SOCKS5 149.88.72.174:5555 S"
+      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
+      - "🇧🇩 SOCKS5 118.179.205.174:2080 S"
+      - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
+      - "🇧🇩 SOCKS5 119.148.7.10:22122 S"
       - "🇮🇩 SOCKS5 103.82.246.255:1080 S"
+      - "🇦🇪 SOCKS5 151.243.208.159:1080 S"
       - "🇨🇳 SOCKS5 139.224.195.153:8000 S"
       - "🇨🇳 SOCKS5 139.224.186.221:7878 S"
-      - "🇧🇩 SOCKS5 118.179.155.202:9090 S"
-      - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
-      - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
-      - "🇦🇪 SOCKS5 151.243.208.159:1080 S"
-      - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
       - "🇮🇩 SOCKS5 103.75.55.67:1080 S"
-      - "🇺🇸 SOCKS4 18.188.168.99:8741 F"
+      - "🇵🇰 SOCKS5 110.39.151.50:1080 S"
+      - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
+      - "🇵🇰 SOCKS5 110.39.13.162:1080 S"
+      - "🇺🇸 SOCKS4 192.252.220.89:4145 F"
       - "🇺🇸 SOCKS4 142.54.226.214:4145 M"
-      - "🇺🇸 SOCKS4 192.252.220.89:4145 M"
-      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 107.181.168.145:4145 M"
-      - "🇷🇺 SOCKS4 193.233.90.71:40000 M"
+      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 184.170.251.30:11288 M"
-      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.170.249.65:4145 M"
       - "🇺🇸 SOCKS4 184.170.245.148:4145 M"
       - "🇺🇸 SOCKS4 192.111.129.145:16894 M"
       - "🇺🇸 SOCKS4 184.170.248.5:4145 M"
       - "🇺🇸 SOCKS4 216.105.128.144:4145 M"
-      - "🇫🇮 SOCKS4 185.247.141.86:1080 M"
+      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.182.240.12:4145 M"
+      - "🇺🇸 SOCKS4 174.77.111.197:4145 M"
       - "🇺🇸 SOCKS4 184.178.172.25:15291 M"
+      - "🇺🇸 SOCKS4 184.178.172.13:15311 M"
+      - "🇺🇸 SOCKS4 184.178.172.11:4145 M"
       - "🇺🇸 SOCKS4 24.249.199.12:4145 M"
-      - "🇻🇳 SOCKS4 171.248.223.223:1080 M"
+      - "🇺🇸 SOCKS4 24.249.199.4:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.26:4145 M"
+      - "🇺🇸 SOCKS4 174.64.199.79:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.17:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.18:15280 M"
+      - "🇺🇸 SOCKS4 184.178.172.14:4145 M"
+      - "🇺🇸 SOCKS4 144.168.59.44:1080 M"
+      - "🇺🇸 SOCKS4 174.77.111.198:49547 M"
+      - "🇺🇸 SOCKS4 184.178.172.23:4145 M"
+      - "🇺🇸 SOCKS4 174.64.199.82:4145 M"
+      - "🇺🇸 SOCKS4 184.181.217.213:4145 S"
+      - "🇺🇸 SOCKS4 184.178.172.28:15294 S"
+      - "🇺🇸 SOCKS4 174.77.111.196:4145 S"
+      - "🇰🇷 SOCKS4 152.70.237.238:3128 S"
   - name: ♻️ AUTO
     type: url-test
     proxies:
-      - "🇺🇸 HTTP 165.154.162.73:8888 F"
       - "🇺🇸 HTTP 138.68.60.8:8080 F"
       - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇨🇦 HTTP 159.203.13.121:80 F"
       - "🇺🇸 HTTP 143.246.138.227:80 F"
-      - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇨🇦 HTTP 159.203.13.121:80 F"
       - "🇺🇸 HTTP 129.153.97.250:9443 F"
-      - "🇺🇸 HTTP 12.50.107.221:80 F"
+      - "🇺🇸 HTTP 165.154.162.73:8888 F"
+      - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇺🇸 HTTP 12.50.107.219:80 F"
+      - "🇺🇸 HTTP 12.50.107.221:80 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
       - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇬🇧 HTTP 18.175.170.244:53508 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
       - "🇬🇧 HTTP 134.209.29.120:80 F"
-      - "🇮🇩 HTTP 108.137.124.195:33200 F"
-      - "🇮🇩 HTTP 103.156.17.83:8080 F"
-      - "🇩🇪 HTTP 161.35.70.249:80 F"
-      - "🇯🇵 HTTP 139.162.78.109:3128 F"
-      - "🇭🇰 HTTP 176.111.37.5:39811 F"
-      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇩🇪 HTTP 116.202.108.111:3128 F"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇯🇵 HTTP 133.18.234.13:80 F"
-      - "🇮🇳 HTTP 13.203.194.96:80 F"
+      - "🇩🇪 HTTP 116.202.108.111:3128 F"
       - "🇩🇪 HTTP 103.237.102.191:11111 F"
-      - "🇳🇱 HTTP 144.124.251.24:10088 M"
-      - "🇳🇱 HTTP 144.124.251.24:10877 M"
-      - "🇳🇱 HTTP 144.124.251.24:10326 M"
-      - "🇳🇱 HTTP 144.124.251.24:10465 M"
-      - "🇳🇱 HTTP 144.124.251.24:10846 M"
-      - "🇳🇱 HTTP 144.124.251.24:10744 M"
-      - "🇳🇱 HTTP 144.124.251.24:10649 M"
-      - "🇸🇦 HTTP 130.110.103.245:3128 M"
-      - "🇳🇱 HTTP 144.124.251.24:10383 M"
-      - "🇳🇱 HTTP 144.124.251.24:10062 M"
-      - "🇳🇱 HTTP 144.124.251.24:10136 M"
+      - "🇮🇳 HTTP 13.203.194.96:80 F"
       - "🇷🇺 HTTP 178.185.231.196:3128 M"
-      - "🇳🇱 HTTP 144.124.251.24:10366 M"
-      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇳🇱 HTTP 144.124.251.24:10326 M"
       - "🇸🇬 HTTP 128.199.202.122:8080 M"
       - "🇨🇴 HTTP 158.247.125.5:9443 M"
-      - "🇳🇱 HTTP 144.124.251.24:10552 M"
-      - "🇯🇵 HTTP 154.92.133.66:8080 M"
-      - "🇩🇪 HTTP 116.203.139.209:1080 M"
+      - "🇳🇱 HTTP 144.124.251.24:10602 M"
+      - "🇸🇦 HTTP 130.110.103.245:3128 M"
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇮🇩 HTTP 103.156.17.83:8080 M"
       - "🇮🇳 HTTP 139.59.1.14:8080 M"
       - "🇸🇬 HTTP 139.59.103.183:80 M"
-      - "🇮🇩 HTTP 103.189.138.254:8080 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8083 M"
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇳🇱 HTTP 144.124.251.24:10878 M"
-      - "🇳🇱 HTTP 144.124.251.24:10749 M"
-      - "🇳🇱 HTTP 144.124.251.24:10802 M"
+      - "🇭🇰 HTTP 176.111.37.5:39811 M"
       - "🇳🇱 HTTP 144.124.251.24:10763 M"
-      - "🇪🇨 HTTP 177.234.217.235:999 M"
-      - "🇳🇱 HTTP 144.124.251.24:10602 M"
-      - "🇳🇱 HTTP 144.124.251.24:10829 M"
-      - "🇳🇱 HTTP 144.124.251.24:10526 M"
+      - "🇳🇱 HTTP 144.124.251.24:10846 M"
       - "🇳🇱 HTTP 144.124.251.24:10097 M"
+      - "🇳🇱 HTTP 144.124.251.24:10088 M"
+      - "🇳🇱 HTTP 144.124.251.24:10878 M"
+      - "🇸🇱 HTTP 102.223.154.177:8080 M"
       - "🇩🇪 HTTP 116.203.139.209:5678 M"
-      - "🇮🇩 HTTP 103.65.237.92:5678 M"
-      - "🇳🇱 HTTP 144.124.251.24:10522 M"
-      - "🇻🇳 HTTP 171.253.93.127:2087 M"
-      - "🇩🇪 HTTP 128.140.113.110:1080 M"
-      - "🇰🇪 HTTP 102.68.76.247:5566 M"
-      - "🇨🇦 HTTP 151.243.236.236:80 M"
-      - "🇮🇩 HTTP 103.172.42.93:1111 M"
-      - "🇩🇪 HTTP 128.140.113.110:8081 S"
-      - "🇨🇳 HTTP 114.215.127.92:8008 S"
-      - "🇮🇩 HTTP 149.129.255.179:8443 S"
-      - "🇮🇩 HTTP 149.129.226.9:32768 S"
-      - "🇮🇩 HTTP 149.129.226.9:100 S"
-      - "🇨🇳 HTTP 121.43.109.88:8080 S"
-      - "🇨🇳 HTTP 121.43.154.123:9080 S"
-      - "🇨🇳 HTTP 121.43.154.123:8008 S"
-      - "🇨🇳 HTTP 120.26.52.35:8080 S"
-      - "🇨🇳 HTTP 120.26.104.146:9098 S"
-      - "🇨🇳 HTTP 120.26.104.146:9080 S"
-      - "🇶🇦 HTTP 176.202.184.21:8080 S"
-      - "🇺🇸 HTTP 138.68.235.51:80 S"
-      - "🇮🇩 HTTP 103.213.131.106:9090 S"
-      - "🇻🇳 HTTP 103.82.20.76:8080 S"
-      - "🇮🇩 HTTP 103.169.132.70:8080 S"
-      - "🇮🇩 HTTP 123.253.4.50:8080 S"
-      - "🇺🇸 HTTP 167.99.236.14:80 S"
-      - "🇸🇳 HTTP 154.65.39.8:80 S"
-      - "🇪🇨 HTTP 181.78.195.136:999 S"
-      - "🇵🇭 HTTP 157.20.142.29:3128 S"
-      - "🇮🇩 HTTP 160.25.222.159:8080 S"
-      - "🇪🇨 HTTP 177.234.217.46:999 S"
-      - "🇺🇸 HTTP 143.198.135.176:80 S"
-      - "🇧🇩 HTTP 103.6.251.240:8080 S"
-      - "🇧🇩 HTTP 180.149.232.117:311 S"
-      - "🇪🇨 HTTP 177.234.217.45:999 S"
-      - "🇻🇪 HTTP 161.22.32.31:8080 S"
-      - "🇦🇺 HTTP 114.111.151.41:80 S"
-      - "🇰🇪 HTTP 102.0.21.22:8080 S"
-      - "🇩🇪 HTTP 177.202.88.184:3128 S"
+      - "🇵🇭 HTTP 161.49.210.196:10101 M"
+      - "🇨🇲 HTTP 102.244.78.61:8089 M"
+      - "🇨🇲 HTTP 102.244.78.61:8084 M"
+      - "🇨🇲 HTTP 102.244.78.61:8082 M"
+      - "🇨🇲 HTTP 102.244.78.61:8083 M"
+      - "🇨🇲 HTTP 102.244.78.61:8090 M"
+      - "🇯🇵 HTTP 160.248.7.177:80 M"
+      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇩🇪 HTTP 116.203.139.209:1080 M"
+      - "🇪🇨 HTTP 177.234.217.235:999 M"
+      - "🇪🇨 HTTP 177.234.217.93:999 S"
       - "🇪🇨 HTTP 177.234.217.83:999 S"
       - "🇪🇨 HTTP 177.234.217.91:999 S"
-      - "🇹🇭 HTTP 182.53.202.217:80 S"
-      - "🇮🇩 HTTP 103.39.51.130:1080 S"
-      - "🇮🇩 HTTP 103.213.131.79:8085 S"
-      - "🇮🇳 HTTP 103.48.71.130:83 S"
-      - "🇸🇱 HTTP 102.223.154.177:8080 S"
-      - "🇭🇰 HTTP 141.11.132.201:3128 S"
-      - "🇮🇩 HTTP 103.163.231.106:3127 S"
-      - "🇮🇩 HTTP 103.177.176.62:8080 S"
-      - "🇪🇨 HTTP 177.234.217.93:999 S"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇺🇸 HTTP 167.99.236.14:80 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇨🇳 HTTP 120.26.52.35:8080 S"
+      - "🇨🇳 HTTP 120.26.104.146:9098 S"
+      - "🇨🇳 HTTP 121.43.154.123:9080 S"
+      - "🇨🇳 HTTP 121.43.109.88:8080 S"
+      - "🇨🇳 HTTP 121.43.154.123:8008 S"
+      - "🇨🇳 HTTP 120.26.104.146:9080 S"
+      - "🇩🇪 HTTP 128.140.113.110:1080 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
+      - "🇧🇩 HTTP 103.6.251.240:8080 S"
+      - "🇻🇪 HTTP 161.22.32.31:8080 S"
       - "🇺🇸 HTTP 162.240.19.30:80 S"
-      - "🇲🇦 HTTP 105.156.189.227:30001 S"
-      - "🇯🇵 HTTP 160.248.7.177:80 S"
-      - "🇨🇴 HTTP 181.78.25.252:999 S"
-      - "🇵🇭 HTTP 161.49.210.196:10101 S"
+      - "🇨🇳 HTTP 114.215.127.92:8008 S"
+      - "🇮🇩 HTTP 103.169.132.70:8080 S"
+      - "🇶🇦 HTTP 176.202.184.21:8080 S"
+      - "🇮🇩 HTTP 123.253.4.50:8080 S"
+      - "🇪🇨 HTTP 181.78.195.136:999 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇮🇳 HTTP 103.48.71.130:83 S"
+      - "🇭🇰 HTTP 141.11.132.201:3128 S"
+      - "🇮🇩 HTTP 160.25.222.159:8080 S"
+      - "🇦🇺 HTTP 114.111.151.41:80 S"
+      - "🇮🇩 HTTP 103.213.131.79:8085 S"
+      - "🇰🇪 HTTP 102.68.76.247:5566 S"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 M"
-      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
-      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
-      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
-      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
-      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
       - "🇺🇸 SOCKS5 142.54.239.1:4145 M"
-      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
-      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
-      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
-      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
       - "🇺🇸 SOCKS5 107.152.98.5:4145 M"
-      - "🇺🇸 SOCKS5 104.238.100.115:45314 M"
+      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
+      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
+      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
       - "🇺🇸 SOCKS5 104.200.152.30:4145 M"
+      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
+      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
+      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
+      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
       - "🇺🇸 SOCKS5 142.54.231.38:4145 M"
+      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
       - "🇯🇵 SOCKS5 139.162.78.109:1080 M"
-      - "🇯🇵 SOCKS5 103.201.131.120:1080 M"
       - "🇬🇧 SOCKS5 134.209.29.120:1080 M"
-      - "🇯🇵 SOCKS5 13.208.246.143:46020 M"
       - "🇩🇪 SOCKS5 161.35.70.249:1080 M"
-      - "🇸🇬 SOCKS5 128.199.202.122:1080 M"
       - "🇯🇵 SOCKS5 101.36.104.239:10808 M"
       - "🇭🇰 SOCKS5 123.58.219.171:10808 M"
-      - "🇨🇦 SOCKS5 16.174.124.173:22215 M"
+      - "🇸🇬 SOCKS5 128.199.202.122:1080 M"
+      - "🇺🇸 SOCKS5 107.174.30.93:1080 M"
       - "🇮🇳 SOCKS5 139.59.1.14:1080 M"
-      - "🇮🇩 SOCKS5 103.189.63.149:53053 M"
-      - "🇷🇺 SOCKS5 109.194.174.104:1080 M"
-      - "🇳🇱 SOCKS5 109.71.240.57:1080 M"
-      - "🇧🇩 SOCKS5 103.9.185.113:1080 M"
-      - "🇵🇰 SOCKS5 103.171.122.216:10808 M"
-      - "🇻🇳 SOCKS5 116.104.52.124:1062 M"
-      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
-      - "🇧🇩 SOCKS5 119.148.7.10:22122 S"
-      - "🇵🇰 SOCKS5 103.4.95.90:1080 S"
-      - "🇺🇸 SOCKS5 137.131.46.178:7890 S"
-      - "🇯🇵 SOCKS5 101.36.104.46:10808 S"
-      - "🇰🇷 SOCKS5 152.70.237.238:3128 S"
-      - "🇵🇰 SOCKS5 110.38.233.122:1080 S"
-      - "🇮🇩 SOCKS5 160.22.65.129:1080 S"
-      - "🇰🇭 SOCKS5 110.235.240.223:1080 S"
-      - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
-      - "🇭🇰 SOCKS5 149.88.72.174:5555 S"
-      - "🇰🇷 SOCKS5 121.169.46.116:1090 S"
-      - "🇰🇭 SOCKS5 103.206.68.241:1080 S"
-      - "🇯🇵 SOCKS5 103.13.19.219:10808 S"
-      - "🇵🇰 SOCKS5 110.39.151.50:1080 S"
-      - "🇺🇸 SOCKS5 107.174.30.93:1080 S"
-      - "🇮🇩 SOCKS5 103.236.190.197:1080 S"
-      - "🇧🇩 SOCKS5 118.179.205.174:2080 S"
-      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
-      - "🇵🇰 SOCKS5 119.63.130.153:1080 S"
+      - "🇮🇩 SOCKS5 103.236.190.197:1080 M"
+      - "🇮🇩 SOCKS5 108.137.124.195:33200 M"
+      - "🇯🇵 SOCKS5 103.13.19.219:10808 M"
       - "🇮🇳 SOCKS5 163.53.204.178:9813 S"
-      - "🇧🇩 SOCKS5 103.136.107.70:1080 S"
-      - "🇵🇰 SOCKS5 110.39.13.162:1080 S"
-      - "🇮🇩 SOCKS5 103.154.90.90:9099 S"
+      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
+      - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
+      - "🇰🇭 SOCKS5 110.235.240.223:1080 S"
+      - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
+      - "🇵🇰 SOCKS5 110.38.233.122:1080 S"
+      - "🇰🇭 SOCKS5 103.206.68.241:1080 S"
+      - "🇵🇰 SOCKS5 103.4.95.90:1080 S"
       - "🇮🇳 SOCKS5 103.163.244.106:1080 S"
+      - "🇷🇺 SOCKS5 109.194.174.104:1080 S"
+      - "🇧🇩 SOCKS5 103.136.107.70:1080 S"
+      - "🇭🇰 SOCKS5 149.88.72.174:5555 S"
+      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
+      - "🇧🇩 SOCKS5 118.179.205.174:2080 S"
+      - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
+      - "🇧🇩 SOCKS5 119.148.7.10:22122 S"
       - "🇮🇩 SOCKS5 103.82.246.255:1080 S"
+      - "🇦🇪 SOCKS5 151.243.208.159:1080 S"
       - "🇨🇳 SOCKS5 139.224.195.153:8000 S"
       - "🇨🇳 SOCKS5 139.224.186.221:7878 S"
-      - "🇧🇩 SOCKS5 118.179.155.202:9090 S"
-      - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
-      - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
-      - "🇦🇪 SOCKS5 151.243.208.159:1080 S"
-      - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
       - "🇮🇩 SOCKS5 103.75.55.67:1080 S"
-      - "🇺🇸 SOCKS4 18.188.168.99:8741 F"
+      - "🇵🇰 SOCKS5 110.39.151.50:1080 S"
+      - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
+      - "🇵🇰 SOCKS5 110.39.13.162:1080 S"
+      - "🇺🇸 SOCKS4 192.252.220.89:4145 F"
       - "🇺🇸 SOCKS4 142.54.226.214:4145 M"
-      - "🇺🇸 SOCKS4 192.252.220.89:4145 M"
-      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 107.181.168.145:4145 M"
-      - "🇷🇺 SOCKS4 193.233.90.71:40000 M"
+      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 184.170.251.30:11288 M"
-      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.170.249.65:4145 M"
       - "🇺🇸 SOCKS4 184.170.245.148:4145 M"
       - "🇺🇸 SOCKS4 192.111.129.145:16894 M"
       - "🇺🇸 SOCKS4 184.170.248.5:4145 M"
       - "🇺🇸 SOCKS4 216.105.128.144:4145 M"
-      - "🇫🇮 SOCKS4 185.247.141.86:1080 M"
+      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.182.240.12:4145 M"
+      - "🇺🇸 SOCKS4 174.77.111.197:4145 M"
       - "🇺🇸 SOCKS4 184.178.172.25:15291 M"
+      - "🇺🇸 SOCKS4 184.178.172.13:15311 M"
+      - "🇺🇸 SOCKS4 184.178.172.11:4145 M"
       - "🇺🇸 SOCKS4 24.249.199.12:4145 M"
-      - "🇻🇳 SOCKS4 171.248.223.223:1080 M"
+      - "🇺🇸 SOCKS4 24.249.199.4:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.26:4145 M"
+      - "🇺🇸 SOCKS4 174.64.199.79:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.17:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.18:15280 M"
+      - "🇺🇸 SOCKS4 184.178.172.14:4145 M"
+      - "🇺🇸 SOCKS4 144.168.59.44:1080 M"
+      - "🇺🇸 SOCKS4 174.77.111.198:49547 M"
+      - "🇺🇸 SOCKS4 184.178.172.23:4145 M"
+      - "🇺🇸 SOCKS4 174.64.199.82:4145 M"
+      - "🇺🇸 SOCKS4 184.181.217.213:4145 S"
+      - "🇺🇸 SOCKS4 184.178.172.28:15294 S"
+      - "🇺🇸 SOCKS4 174.77.111.196:4145 S"
+      - "🇰🇷 SOCKS4 152.70.237.238:3128 S"
     url: "http://www.gstatic.com/generate_204"
     interval: 300
   - name: 📦 HTTP
     type: select
     proxies:
-      - "🇺🇸 HTTP 165.154.162.73:8888 F"
       - "🇺🇸 HTTP 138.68.60.8:8080 F"
       - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇨🇦 HTTP 159.203.13.121:80 F"
       - "🇺🇸 HTTP 143.246.138.227:80 F"
-      - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇨🇦 HTTP 159.203.13.121:80 F"
       - "🇺🇸 HTTP 129.153.97.250:9443 F"
-      - "🇺🇸 HTTP 12.50.107.221:80 F"
+      - "🇺🇸 HTTP 165.154.162.73:8888 F"
+      - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇺🇸 HTTP 12.50.107.219:80 F"
+      - "🇺🇸 HTTP 12.50.107.221:80 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
       - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇬🇧 HTTP 18.175.170.244:53508 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
       - "🇬🇧 HTTP 134.209.29.120:80 F"
-      - "🇮🇩 HTTP 108.137.124.195:33200 F"
-      - "🇮🇩 HTTP 103.156.17.83:8080 F"
-      - "🇩🇪 HTTP 161.35.70.249:80 F"
-      - "🇯🇵 HTTP 139.162.78.109:3128 F"
-      - "🇭🇰 HTTP 176.111.37.5:39811 F"
-      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇩🇪 HTTP 116.202.108.111:3128 F"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇯🇵 HTTP 133.18.234.13:80 F"
-      - "🇮🇳 HTTP 13.203.194.96:80 F"
+      - "🇩🇪 HTTP 116.202.108.111:3128 F"
       - "🇩🇪 HTTP 103.237.102.191:11111 F"
-      - "🇳🇱 HTTP 144.124.251.24:10088 M"
-      - "🇳🇱 HTTP 144.124.251.24:10877 M"
-      - "🇳🇱 HTTP 144.124.251.24:10326 M"
-      - "🇳🇱 HTTP 144.124.251.24:10465 M"
-      - "🇳🇱 HTTP 144.124.251.24:10846 M"
-      - "🇳🇱 HTTP 144.124.251.24:10744 M"
-      - "🇳🇱 HTTP 144.124.251.24:10649 M"
-      - "🇸🇦 HTTP 130.110.103.245:3128 M"
-      - "🇳🇱 HTTP 144.124.251.24:10383 M"
-      - "🇳🇱 HTTP 144.124.251.24:10062 M"
-      - "🇳🇱 HTTP 144.124.251.24:10136 M"
+      - "🇮🇳 HTTP 13.203.194.96:80 F"
       - "🇷🇺 HTTP 178.185.231.196:3128 M"
-      - "🇳🇱 HTTP 144.124.251.24:10366 M"
-      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇳🇱 HTTP 144.124.251.24:10326 M"
       - "🇸🇬 HTTP 128.199.202.122:8080 M"
       - "🇨🇴 HTTP 158.247.125.5:9443 M"
-      - "🇳🇱 HTTP 144.124.251.24:10552 M"
-      - "🇯🇵 HTTP 154.92.133.66:8080 M"
-      - "🇩🇪 HTTP 116.203.139.209:1080 M"
+      - "🇳🇱 HTTP 144.124.251.24:10602 M"
+      - "🇸🇦 HTTP 130.110.103.245:3128 M"
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇮🇩 HTTP 103.156.17.83:8080 M"
       - "🇮🇳 HTTP 139.59.1.14:8080 M"
       - "🇸🇬 HTTP 139.59.103.183:80 M"
-      - "🇮🇩 HTTP 103.189.138.254:8080 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8083 M"
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇳🇱 HTTP 144.124.251.24:10878 M"
-      - "🇳🇱 HTTP 144.124.251.24:10749 M"
-      - "🇳🇱 HTTP 144.124.251.24:10802 M"
+      - "🇭🇰 HTTP 176.111.37.5:39811 M"
       - "🇳🇱 HTTP 144.124.251.24:10763 M"
-      - "🇪🇨 HTTP 177.234.217.235:999 M"
-      - "🇳🇱 HTTP 144.124.251.24:10602 M"
-      - "🇳🇱 HTTP 144.124.251.24:10829 M"
-      - "🇳🇱 HTTP 144.124.251.24:10526 M"
+      - "🇳🇱 HTTP 144.124.251.24:10846 M"
       - "🇳🇱 HTTP 144.124.251.24:10097 M"
+      - "🇳🇱 HTTP 144.124.251.24:10088 M"
+      - "🇳🇱 HTTP 144.124.251.24:10878 M"
+      - "🇸🇱 HTTP 102.223.154.177:8080 M"
       - "🇩🇪 HTTP 116.203.139.209:5678 M"
-      - "🇮🇩 HTTP 103.65.237.92:5678 M"
-      - "🇳🇱 HTTP 144.124.251.24:10522 M"
-      - "🇻🇳 HTTP 171.253.93.127:2087 M"
-      - "🇩🇪 HTTP 128.140.113.110:1080 M"
-      - "🇰🇪 HTTP 102.68.76.247:5566 M"
-      - "🇨🇦 HTTP 151.243.236.236:80 M"
-      - "🇮🇩 HTTP 103.172.42.93:1111 M"
-      - "🇩🇪 HTTP 128.140.113.110:8081 S"
-      - "🇨🇳 HTTP 114.215.127.92:8008 S"
-      - "🇮🇩 HTTP 149.129.255.179:8443 S"
-      - "🇮🇩 HTTP 149.129.226.9:32768 S"
-      - "🇮🇩 HTTP 149.129.226.9:100 S"
-      - "🇨🇳 HTTP 121.43.109.88:8080 S"
-      - "🇨🇳 HTTP 121.43.154.123:9080 S"
-      - "🇨🇳 HTTP 121.43.154.123:8008 S"
-      - "🇨🇳 HTTP 120.26.52.35:8080 S"
-      - "🇨🇳 HTTP 120.26.104.146:9098 S"
-      - "🇨🇳 HTTP 120.26.104.146:9080 S"
-      - "🇶🇦 HTTP 176.202.184.21:8080 S"
-      - "🇺🇸 HTTP 138.68.235.51:80 S"
-      - "🇮🇩 HTTP 103.213.131.106:9090 S"
-      - "🇻🇳 HTTP 103.82.20.76:8080 S"
-      - "🇮🇩 HTTP 103.169.132.70:8080 S"
-      - "🇮🇩 HTTP 123.253.4.50:8080 S"
-      - "🇺🇸 HTTP 167.99.236.14:80 S"
-      - "🇸🇳 HTTP 154.65.39.8:80 S"
-      - "🇪🇨 HTTP 181.78.195.136:999 S"
-      - "🇵🇭 HTTP 157.20.142.29:3128 S"
-      - "🇮🇩 HTTP 160.25.222.159:8080 S"
-      - "🇪🇨 HTTP 177.234.217.46:999 S"
-      - "🇺🇸 HTTP 143.198.135.176:80 S"
-      - "🇧🇩 HTTP 103.6.251.240:8080 S"
-      - "🇧🇩 HTTP 180.149.232.117:311 S"
-      - "🇪🇨 HTTP 177.234.217.45:999 S"
-      - "🇻🇪 HTTP 161.22.32.31:8080 S"
-      - "🇦🇺 HTTP 114.111.151.41:80 S"
-      - "🇰🇪 HTTP 102.0.21.22:8080 S"
-      - "🇩🇪 HTTP 177.202.88.184:3128 S"
+      - "🇵🇭 HTTP 161.49.210.196:10101 M"
+      - "🇨🇲 HTTP 102.244.78.61:8089 M"
+      - "🇨🇲 HTTP 102.244.78.61:8084 M"
+      - "🇨🇲 HTTP 102.244.78.61:8082 M"
+      - "🇨🇲 HTTP 102.244.78.61:8083 M"
+      - "🇨🇲 HTTP 102.244.78.61:8090 M"
+      - "🇯🇵 HTTP 160.248.7.177:80 M"
+      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇩🇪 HTTP 116.203.139.209:1080 M"
+      - "🇪🇨 HTTP 177.234.217.235:999 M"
+      - "🇪🇨 HTTP 177.234.217.93:999 S"
       - "🇪🇨 HTTP 177.234.217.83:999 S"
       - "🇪🇨 HTTP 177.234.217.91:999 S"
-      - "🇹🇭 HTTP 182.53.202.217:80 S"
-      - "🇮🇩 HTTP 103.39.51.130:1080 S"
-      - "🇮🇩 HTTP 103.213.131.79:8085 S"
-      - "🇮🇳 HTTP 103.48.71.130:83 S"
-      - "🇸🇱 HTTP 102.223.154.177:8080 S"
-      - "🇭🇰 HTTP 141.11.132.201:3128 S"
-      - "🇮🇩 HTTP 103.163.231.106:3127 S"
-      - "🇮🇩 HTTP 103.177.176.62:8080 S"
-      - "🇪🇨 HTTP 177.234.217.93:999 S"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇺🇸 HTTP 167.99.236.14:80 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇨🇳 HTTP 120.26.52.35:8080 S"
+      - "🇨🇳 HTTP 120.26.104.146:9098 S"
+      - "🇨🇳 HTTP 121.43.154.123:9080 S"
+      - "🇨🇳 HTTP 121.43.109.88:8080 S"
+      - "🇨🇳 HTTP 121.43.154.123:8008 S"
+      - "🇨🇳 HTTP 120.26.104.146:9080 S"
+      - "🇩🇪 HTTP 128.140.113.110:1080 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
+      - "🇧🇩 HTTP 103.6.251.240:8080 S"
+      - "🇻🇪 HTTP 161.22.32.31:8080 S"
       - "🇺🇸 HTTP 162.240.19.30:80 S"
-      - "🇲🇦 HTTP 105.156.189.227:30001 S"
-      - "🇯🇵 HTTP 160.248.7.177:80 S"
-      - "🇨🇴 HTTP 181.78.25.252:999 S"
-      - "🇵🇭 HTTP 161.49.210.196:10101 S"
+      - "🇨🇳 HTTP 114.215.127.92:8008 S"
+      - "🇮🇩 HTTP 103.169.132.70:8080 S"
+      - "🇶🇦 HTTP 176.202.184.21:8080 S"
+      - "🇮🇩 HTTP 123.253.4.50:8080 S"
+      - "🇪🇨 HTTP 181.78.195.136:999 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇮🇳 HTTP 103.48.71.130:83 S"
+      - "🇭🇰 HTTP 141.11.132.201:3128 S"
+      - "🇮🇩 HTTP 160.25.222.159:8080 S"
+      - "🇦🇺 HTTP 114.111.151.41:80 S"
+      - "🇮🇩 HTTP 103.213.131.79:8085 S"
+      - "🇰🇪 HTTP 102.68.76.247:5566 S"
   - name: 📦 SOCKS5
     type: select
     proxies:
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 M"
-      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
-      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
-      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
-      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
-      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
       - "🇺🇸 SOCKS5 142.54.239.1:4145 M"
-      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
-      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
-      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
-      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
       - "🇺🇸 SOCKS5 107.152.98.5:4145 M"
-      - "🇺🇸 SOCKS5 104.238.100.115:45314 M"
+      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
+      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
+      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
       - "🇺🇸 SOCKS5 104.200.152.30:4145 M"
+      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
+      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
+      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
+      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
       - "🇺🇸 SOCKS5 142.54.231.38:4145 M"
+      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
       - "🇯🇵 SOCKS5 139.162.78.109:1080 M"
-      - "🇯🇵 SOCKS5 103.201.131.120:1080 M"
       - "🇬🇧 SOCKS5 134.209.29.120:1080 M"
-      - "🇯🇵 SOCKS5 13.208.246.143:46020 M"
       - "🇩🇪 SOCKS5 161.35.70.249:1080 M"
-      - "🇸🇬 SOCKS5 128.199.202.122:1080 M"
       - "🇯🇵 SOCKS5 101.36.104.239:10808 M"
       - "🇭🇰 SOCKS5 123.58.219.171:10808 M"
-      - "🇨🇦 SOCKS5 16.174.124.173:22215 M"
+      - "🇸🇬 SOCKS5 128.199.202.122:1080 M"
+      - "🇺🇸 SOCKS5 107.174.30.93:1080 M"
       - "🇮🇳 SOCKS5 139.59.1.14:1080 M"
-      - "🇮🇩 SOCKS5 103.189.63.149:53053 M"
-      - "🇷🇺 SOCKS5 109.194.174.104:1080 M"
-      - "🇳🇱 SOCKS5 109.71.240.57:1080 M"
-      - "🇧🇩 SOCKS5 103.9.185.113:1080 M"
-      - "🇵🇰 SOCKS5 103.171.122.216:10808 M"
-      - "🇻🇳 SOCKS5 116.104.52.124:1062 M"
-      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
-      - "🇧🇩 SOCKS5 119.148.7.10:22122 S"
-      - "🇵🇰 SOCKS5 103.4.95.90:1080 S"
-      - "🇺🇸 SOCKS5 137.131.46.178:7890 S"
-      - "🇯🇵 SOCKS5 101.36.104.46:10808 S"
-      - "🇰🇷 SOCKS5 152.70.237.238:3128 S"
-      - "🇵🇰 SOCKS5 110.38.233.122:1080 S"
-      - "🇮🇩 SOCKS5 160.22.65.129:1080 S"
-      - "🇰🇭 SOCKS5 110.235.240.223:1080 S"
-      - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
-      - "🇭🇰 SOCKS5 149.88.72.174:5555 S"
-      - "🇰🇷 SOCKS5 121.169.46.116:1090 S"
-      - "🇰🇭 SOCKS5 103.206.68.241:1080 S"
-      - "🇯🇵 SOCKS5 103.13.19.219:10808 S"
-      - "🇵🇰 SOCKS5 110.39.151.50:1080 S"
-      - "🇺🇸 SOCKS5 107.174.30.93:1080 S"
-      - "🇮🇩 SOCKS5 103.236.190.197:1080 S"
-      - "🇧🇩 SOCKS5 118.179.205.174:2080 S"
-      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
-      - "🇵🇰 SOCKS5 119.63.130.153:1080 S"
+      - "🇮🇩 SOCKS5 103.236.190.197:1080 M"
+      - "🇮🇩 SOCKS5 108.137.124.195:33200 M"
+      - "🇯🇵 SOCKS5 103.13.19.219:10808 M"
       - "🇮🇳 SOCKS5 163.53.204.178:9813 S"
-      - "🇧🇩 SOCKS5 103.136.107.70:1080 S"
-      - "🇵🇰 SOCKS5 110.39.13.162:1080 S"
-      - "🇮🇩 SOCKS5 103.154.90.90:9099 S"
+      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
+      - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
+      - "🇰🇭 SOCKS5 110.235.240.223:1080 S"
+      - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
+      - "🇵🇰 SOCKS5 110.38.233.122:1080 S"
+      - "🇰🇭 SOCKS5 103.206.68.241:1080 S"
+      - "🇵🇰 SOCKS5 103.4.95.90:1080 S"
       - "🇮🇳 SOCKS5 103.163.244.106:1080 S"
+      - "🇷🇺 SOCKS5 109.194.174.104:1080 S"
+      - "🇧🇩 SOCKS5 103.136.107.70:1080 S"
+      - "🇭🇰 SOCKS5 149.88.72.174:5555 S"
+      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
+      - "🇧🇩 SOCKS5 118.179.205.174:2080 S"
+      - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
+      - "🇧🇩 SOCKS5 119.148.7.10:22122 S"
       - "🇮🇩 SOCKS5 103.82.246.255:1080 S"
+      - "🇦🇪 SOCKS5 151.243.208.159:1080 S"
       - "🇨🇳 SOCKS5 139.224.195.153:8000 S"
       - "🇨🇳 SOCKS5 139.224.186.221:7878 S"
-      - "🇧🇩 SOCKS5 118.179.155.202:9090 S"
-      - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
-      - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
-      - "🇦🇪 SOCKS5 151.243.208.159:1080 S"
-      - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
       - "🇮🇩 SOCKS5 103.75.55.67:1080 S"
+      - "🇵🇰 SOCKS5 110.39.151.50:1080 S"
+      - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
+      - "🇵🇰 SOCKS5 110.39.13.162:1080 S"
   - name: 📦 SOCKS4
     type: select
     proxies:
-      - "🇺🇸 SOCKS4 18.188.168.99:8741 F"
+      - "🇺🇸 SOCKS4 192.252.220.89:4145 F"
       - "🇺🇸 SOCKS4 142.54.226.214:4145 M"
-      - "🇺🇸 SOCKS4 192.252.220.89:4145 M"
-      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 107.181.168.145:4145 M"
-      - "🇷🇺 SOCKS4 193.233.90.71:40000 M"
+      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 184.170.251.30:11288 M"
-      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.170.249.65:4145 M"
       - "🇺🇸 SOCKS4 184.170.245.148:4145 M"
       - "🇺🇸 SOCKS4 192.111.129.145:16894 M"
       - "🇺🇸 SOCKS4 184.170.248.5:4145 M"
       - "🇺🇸 SOCKS4 216.105.128.144:4145 M"
-      - "🇫🇮 SOCKS4 185.247.141.86:1080 M"
+      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.182.240.12:4145 M"
-      - "🇺🇸 SOCKS4 184.178.172.25:15291 M"
-      - "🇺🇸 SOCKS4 24.249.199.12:4145 M"
-      - "🇻🇳 SOCKS4 171.248.223.223:1080 M"
-      - "🇺🇸 SOCKS4 184.178.172.11:4145 M"
-      - "🇻🇳 SOCKS4 171.247.247.113:1080 M"
       - "🇺🇸 SOCKS4 174.77.111.197:4145 M"
-      - "🇺🇸 SOCKS4 24.249.199.4:4145 M"
-      - "🇺🇸 SOCKS4 184.178.172.17:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.25:15291 M"
       - "🇺🇸 SOCKS4 184.178.172.13:15311 M"
-      - "🇺🇸 SOCKS4 174.64.199.82:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.11:4145 M"
+      - "🇺🇸 SOCKS4 24.249.199.12:4145 M"
+      - "🇺🇸 SOCKS4 24.249.199.4:4145 M"
       - "🇺🇸 SOCKS4 184.178.172.26:4145 M"
+      - "🇺🇸 SOCKS4 174.64.199.79:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.17:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.18:15280 M"
       - "🇺🇸 SOCKS4 184.178.172.14:4145 M"
+      - "🇺🇸 SOCKS4 144.168.59.44:1080 M"
+      - "🇺🇸 SOCKS4 174.77.111.198:49547 M"
       - "🇺🇸 SOCKS4 184.178.172.23:4145 M"
-      - "🇺🇸 SOCKS4 174.64.199.79:4145 S"
-      - "🇺🇸 SOCKS4 184.178.172.18:15280 S"
-      - "🇺🇸 SOCKS4 174.77.111.196:4145 S"
+      - "🇺🇸 SOCKS4 174.64.199.82:4145 M"
       - "🇺🇸 SOCKS4 184.181.217.213:4145 S"
       - "🇺🇸 SOCKS4 184.178.172.28:15294 S"
-      - "🇺🇸 SOCKS4 174.77.111.198:49547 S"
-      - "🇻🇳 SOCKS4 27.77.232.125:1080 S"
-      - "🇺🇸 SOCKS4 144.168.59.44:1080 S"
+      - "🇺🇸 SOCKS4 174.77.111.196:4145 S"
+      - "🇰🇷 SOCKS4 152.70.237.238:3128 S"
   - name: 🇺🇸 US
     type: select
     proxies:
-      - "🇺🇸 HTTP 165.154.162.73:8888 F"
       - "🇺🇸 HTTP 138.68.60.8:8080 F"
       - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇺🇸 HTTP 143.246.138.227:80 F"
       - "🇺🇸 HTTP 129.153.97.250:9443 F"
-      - "🇺🇸 HTTP 12.50.107.221:80 F"
-      - "🇺🇸 HTTP 12.50.107.219:80 F"
+      - "🇺🇸 HTTP 165.154.162.73:8888 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 138.68.235.51:80 S"
+      - "🇺🇸 HTTP 12.50.107.219:80 F"
+      - "🇺🇸 HTTP 12.50.107.221:80 F"
       - "🇺🇸 HTTP 167.99.236.14:80 S"
-      - "🇺🇸 HTTP 143.198.135.176:80 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
       - "🇺🇸 HTTP 162.240.19.30:80 S"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
-      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
-      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
-      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
-      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
       - "🇺🇸 SOCKS5 142.54.239.1:4145 M"
-      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
-      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
-      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
-      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
       - "🇺🇸 SOCKS5 107.152.98.5:4145 M"
-      - "🇺🇸 SOCKS5 104.238.100.115:45314 M"
+      - "🇺🇸 SOCKS5 142.54.232.6:4145 M"
+      - "🇺🇸 SOCKS5 104.37.135.145:4145 M"
+      - "🇺🇸 SOCKS5 142.54.236.97:4145 M"
       - "🇺🇸 SOCKS5 104.200.152.30:4145 M"
+      - "🇺🇸 SOCKS5 142.54.229.249:4145 M"
+      - "🇺🇸 SOCKS5 104.200.135.46:4145 M"
+      - "🇺🇸 SOCKS5 142.54.235.9:4145 M"
+      - "🇺🇸 SOCKS5 107.181.161.81:4145 M"
+      - "🇺🇸 SOCKS5 142.54.228.193:4145 M"
       - "🇺🇸 SOCKS5 142.54.231.38:4145 M"
-      - "🇺🇸 SOCKS5 137.131.46.178:7890 S"
-      - "🇺🇸 SOCKS5 107.174.30.93:1080 S"
+      - "🇺🇸 SOCKS5 162.253.68.97:4145 M"
+      - "🇺🇸 SOCKS5 107.174.30.93:1080 M"
       - "🇺🇸 SOCKS5 138.2.216.186:1080 S"
-      - "🇺🇸 SOCKS4 18.188.168.99:8741 F"
+      - "🇺🇸 SOCKS4 192.252.220.89:4145 F"
       - "🇺🇸 SOCKS4 142.54.226.214:4145 M"
-      - "🇺🇸 SOCKS4 192.252.220.89:4145 M"
-      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 107.181.168.145:4145 M"
+      - "🇺🇸 SOCKS4 192.111.134.10:4145 M"
       - "🇺🇸 SOCKS4 184.170.251.30:11288 M"
-      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.170.249.65:4145 M"
       - "🇺🇸 SOCKS4 184.170.245.148:4145 M"
       - "🇺🇸 SOCKS4 192.111.129.145:16894 M"
       - "🇺🇸 SOCKS4 184.170.248.5:4145 M"
       - "🇺🇸 SOCKS4 216.105.128.144:4145 M"
+      - "🇺🇸 SOCKS4 192.111.129.150:4145 M"
       - "🇺🇸 SOCKS4 184.182.240.12:4145 M"
-      - "🇺🇸 SOCKS4 184.178.172.25:15291 M"
-      - "🇺🇸 SOCKS4 24.249.199.12:4145 M"
-      - "🇺🇸 SOCKS4 184.178.172.11:4145 M"
       - "🇺🇸 SOCKS4 174.77.111.197:4145 M"
-      - "🇺🇸 SOCKS4 24.249.199.4:4145 M"
-      - "🇺🇸 SOCKS4 184.178.172.17:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.25:15291 M"
       - "🇺🇸 SOCKS4 184.178.172.13:15311 M"
-      - "🇺🇸 SOCKS4 174.64.199.82:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.11:4145 M"
+      - "🇺🇸 SOCKS4 24.249.199.12:4145 M"
+      - "🇺🇸 SOCKS4 24.249.199.4:4145 M"
       - "🇺🇸 SOCKS4 184.178.172.26:4145 M"
+      - "🇺🇸 SOCKS4 174.64.199.79:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.17:4145 M"
+      - "🇺🇸 SOCKS4 184.178.172.18:15280 M"
       - "🇺🇸 SOCKS4 184.178.172.14:4145 M"
+      - "🇺🇸 SOCKS4 144.168.59.44:1080 M"
+      - "🇺🇸 SOCKS4 174.77.111.198:49547 M"
       - "🇺🇸 SOCKS4 184.178.172.23:4145 M"
-      - "🇺🇸 SOCKS4 174.64.199.79:4145 S"
-      - "🇺🇸 SOCKS4 184.178.172.18:15280 S"
-      - "🇺🇸 SOCKS4 174.77.111.196:4145 S"
+      - "🇺🇸 SOCKS4 174.64.199.82:4145 M"
       - "🇺🇸 SOCKS4 184.181.217.213:4145 S"
       - "🇺🇸 SOCKS4 184.178.172.28:15294 S"
-      - "🇺🇸 SOCKS4 174.77.111.198:49547 S"
-      - "🇺🇸 SOCKS4 144.168.59.44:1080 S"
+      - "🇺🇸 SOCKS4 174.77.111.196:4145 S"
   - name: 🇮🇩 ID
     type: select
     proxies:
-      - "🇮🇩 HTTP 108.137.124.195:33200 F"
-      - "🇮🇩 HTTP 103.156.17.83:8080 F"
-      - "🇮🇩 HTTP 103.189.138.254:8080 M"
       - "🇮🇩 HTTP 103.65.237.92:5678 M"
-      - "🇮🇩 HTTP 103.172.42.93:1111 M"
-      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 103.156.17.83:8080 M"
       - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
       - "🇮🇩 HTTP 149.129.226.9:100 S"
-      - "🇮🇩 HTTP 103.213.131.106:9090 S"
       - "🇮🇩 HTTP 103.169.132.70:8080 S"
       - "🇮🇩 HTTP 123.253.4.50:8080 S"
       - "🇮🇩 HTTP 160.25.222.159:8080 S"
-      - "🇮🇩 HTTP 103.39.51.130:1080 S"
       - "🇮🇩 HTTP 103.213.131.79:8085 S"
-      - "🇮🇩 HTTP 103.163.231.106:3127 S"
-      - "🇮🇩 HTTP 103.177.176.62:8080 S"
-      - "🇮🇩 SOCKS5 103.189.63.149:53053 M"
-      - "🇮🇩 SOCKS5 160.22.65.129:1080 S"
-      - "🇮🇩 SOCKS5 103.236.190.197:1080 S"
-      - "🇮🇩 SOCKS5 103.154.90.90:9099 S"
-      - "🇮🇩 SOCKS5 103.82.246.255:1080 S"
+      - "🇮🇩 SOCKS5 103.236.190.197:1080 M"
+      - "🇮🇩 SOCKS5 108.137.124.195:33200 M"
       - "🇮🇩 SOCKS5 103.191.196.71:8199 S"
       - "🇮🇩 SOCKS5 103.36.11.18:8199 S"
+      - "🇮🇩 SOCKS5 103.82.246.255:1080 S"
       - "🇮🇩 SOCKS5 103.75.55.67:1080 S"
-  - name: 🇳🇱 NL
-    type: select
-    proxies:
-      - "🇳🇱 HTTP 144.124.251.24:10088 M"
-      - "🇳🇱 HTTP 144.124.251.24:10877 M"
-      - "🇳🇱 HTTP 144.124.251.24:10326 M"
-      - "🇳🇱 HTTP 144.124.251.24:10465 M"
-      - "🇳🇱 HTTP 144.124.251.24:10846 M"
-      - "🇳🇱 HTTP 144.124.251.24:10744 M"
-      - "🇳🇱 HTTP 144.124.251.24:10649 M"
-      - "🇳🇱 HTTP 144.124.251.24:10383 M"
-      - "🇳🇱 HTTP 144.124.251.24:10062 M"
-      - "🇳🇱 HTTP 144.124.251.24:10136 M"
-      - "🇳🇱 HTTP 144.124.251.24:10366 M"
-      - "🇳🇱 HTTP 144.124.251.24:10552 M"
-      - "🇳🇱 HTTP 144.124.251.24:10878 M"
-      - "🇳🇱 HTTP 144.124.251.24:10749 M"
-      - "🇳🇱 HTTP 144.124.251.24:10802 M"
-      - "🇳🇱 HTTP 144.124.251.24:10763 M"
-      - "🇳🇱 HTTP 144.124.251.24:10602 M"
-      - "🇳🇱 HTTP 144.124.251.24:10829 M"
-      - "🇳🇱 HTTP 144.124.251.24:10526 M"
-      - "🇳🇱 HTTP 144.124.251.24:10097 M"
-      - "🇳🇱 HTTP 144.124.251.24:10522 M"
-      - "🇳🇱 SOCKS5 109.71.240.57:1080 M"
-  - name: 🇯🇵 JP
-    type: select
-    proxies:
-      - "🇯🇵 HTTP 139.162.78.109:3128 F"
-      - "🇯🇵 HTTP 133.18.234.13:80 F"
-      - "🇯🇵 HTTP 158.101.152.7:7890 M"
-      - "🇯🇵 HTTP 154.92.133.66:8080 M"
-      - "🇯🇵 HTTP 160.248.7.177:80 S"
-      - "🇯🇵 SOCKS5 139.162.78.109:1080 M"
-      - "🇯🇵 SOCKS5 103.201.131.120:1080 M"
-      - "🇯🇵 SOCKS5 13.208.246.143:46020 M"
-      - "🇯🇵 SOCKS5 101.36.104.239:10808 M"
-      - "🇯🇵 SOCKS5 101.36.104.46:10808 S"
-      - "🇯🇵 SOCKS5 103.13.19.219:10808 S"
   - name: 🇨🇳 CN
     type: select
     proxies:
       - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇨🇳 HTTP 114.215.127.92:8008 S"
-      - "🇨🇳 HTTP 121.43.109.88:8080 S"
-      - "🇨🇳 HTTP 121.43.154.123:9080 S"
-      - "🇨🇳 HTTP 121.43.154.123:8008 S"
       - "🇨🇳 HTTP 120.26.52.35:8080 S"
       - "🇨🇳 HTTP 120.26.104.146:9098 S"
+      - "🇨🇳 HTTP 121.43.154.123:9080 S"
+      - "🇨🇳 HTTP 121.43.109.88:8080 S"
+      - "🇨🇳 HTTP 121.43.154.123:8008 S"
       - "🇨🇳 HTTP 120.26.104.146:9080 S"
+      - "🇨🇳 HTTP 114.215.127.92:8008 S"
       - "🇨🇳 SOCKS5 116.172.234.154:1181 S"
       - "🇨🇳 SOCKS5 139.224.195.153:8000 S"
       - "🇨🇳 SOCKS5 139.224.186.221:7878 S"
@@ -1887,33 +1423,50 @@ proxy-groups:
       - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇩🇪 HTTP 116.202.108.111:3128 F"
       - "🇩🇪 HTTP 103.237.102.191:11111 F"
-      - "🇩🇪 HTTP 116.203.139.209:1080 M"
       - "🇩🇪 HTTP 116.203.139.209:5678 M"
-      - "🇩🇪 HTTP 128.140.113.110:1080 M"
+      - "🇩🇪 HTTP 116.203.139.209:1080 M"
       - "🇩🇪 HTTP 128.140.113.110:8081 S"
-      - "🇩🇪 HTTP 177.202.88.184:3128 S"
+      - "🇩🇪 HTTP 128.140.113.110:1080 S"
       - "🇩🇪 SOCKS5 161.35.70.249:1080 M"
-  - name: 🇻🇳 VN
+  - name: 🇯🇵 JP
     type: select
     proxies:
-      - "🇻🇳 HTTP 171.253.93.127:2087 M"
-      - "🇻🇳 HTTP 103.82.20.76:8080 S"
-      - "🇻🇳 SOCKS5 116.104.52.124:1062 M"
-      - "🇻🇳 SOCKS5 113.176.118.150:1080 S"
-      - "🇻🇳 SOCKS5 160.191.49.84:1080 S"
-      - "🇻🇳 SOCKS4 171.248.223.223:1080 M"
-      - "🇻🇳 SOCKS4 171.247.247.113:1080 M"
-      - "🇻🇳 SOCKS4 27.77.232.125:1080 S"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇯🇵 HTTP 133.18.234.13:80 F"
+      - "🇯🇵 HTTP 160.248.7.177:80 M"
+      - "🇯🇵 HTTP 158.101.152.7:7890 M"
+      - "🇯🇵 SOCKS5 139.162.78.109:1080 M"
+      - "🇯🇵 SOCKS5 101.36.104.239:10808 M"
+      - "🇯🇵 SOCKS5 103.13.19.219:10808 M"
+  - name: 🇳🇱 NL
+    type: select
+    proxies:
+      - "🇳🇱 HTTP 144.124.251.24:10326 M"
+      - "🇳🇱 HTTP 144.124.251.24:10602 M"
+      - "🇳🇱 HTTP 144.124.251.24:10763 M"
+      - "🇳🇱 HTTP 144.124.251.24:10846 M"
+      - "🇳🇱 HTTP 144.124.251.24:10097 M"
+      - "🇳🇱 HTTP 144.124.251.24:10088 M"
+      - "🇳🇱 HTTP 144.124.251.24:10878 M"
   - name: 🇪🇨 EC
     type: select
     proxies:
       - "🇪🇨 HTTP 177.234.217.235:999 M"
-      - "🇪🇨 HTTP 181.78.195.136:999 S"
-      - "🇪🇨 HTTP 177.234.217.46:999 S"
-      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇪🇨 HTTP 177.234.217.93:999 S"
       - "🇪🇨 HTTP 177.234.217.83:999 S"
       - "🇪🇨 HTTP 177.234.217.91:999 S"
-      - "🇪🇨 HTTP 177.234.217.93:999 S"
+      - "🇪🇨 HTTP 181.78.195.136:999 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+  - name: 🇮🇳 IN
+    type: select
+    proxies:
+      - "🇮🇳 HTTP 13.203.194.96:80 F"
+      - "🇮🇳 HTTP 139.59.1.14:8080 M"
+      - "🇮🇳 HTTP 103.48.71.130:83 S"
+      - "🇮🇳 SOCKS5 139.59.1.14:1080 M"
+      - "🇮🇳 SOCKS5 163.53.204.178:9813 S"
+      - "🇮🇳 SOCKS5 103.163.244.106:1080 S"
 rules:
   - "DOMAIN-SUFFIX,local,DIRECT"
   - "IP-CIDR,127.0.0.0/8,DIRECT"
