@@ -1,6 +1,6 @@
 # Free Proxy List — Fast tier (<500ms)
-# Generated: 2026-12-04T01:15:57+00:00
-# Proxies: 19
+# Generated: 2026-12-04T06:35:25+00:00
+# Proxies: 16
 # Source: Thordata/awesome-free-proxy-list
 
 mixed-port: 7890
@@ -9,6 +9,11 @@ mode: rule
 log-level: warning
 external-controller: "127.0.0.1:9090"
 proxies:
+  - name: "🇺🇸 HTTP 174.138.119.88:80 F"
+    type: http
+    server: 174.138.119.88
+    port: 80
+    udp: false
   - name: "🇨🇦 HTTP 159.203.61.169:3128 F"
     type: http
     server: 159.203.61.169
@@ -18,16 +23,6 @@ proxies:
     type: http
     server: 137.66.1.45
     port: 80
-    udp: false
-  - name: "🇺🇸 HTTP 174.138.119.88:80 F"
-    type: http
-    server: 174.138.119.88
-    port: 80
-    udp: false
-  - name: "🇺🇸 HTTP 138.68.60.8:3128 F"
-    type: http
-    server: 138.68.60.8
-    port: 3128
     udp: false
   - name: "🇬🇧 HTTP 18.135.96.241:80 F"
     type: http
@@ -39,15 +34,10 @@ proxies:
     server: 109.199.119.160
     port: 80
     udp: false
-  - name: "🇩🇪 HTTP 128.140.113.110:8081 F"
+  - name: "🇺🇸 HTTP 138.68.60.8:3128 F"
     type: http
-    server: 128.140.113.110
-    port: 8081
-    udp: false
-  - name: "🇩🇪 HTTP 128.140.113.110:5153 F"
-    type: http
-    server: 128.140.113.110
-    port: 5153
+    server: 138.68.60.8
+    port: 3128
     udp: false
   - name: "🇬🇧 HTTP 134.209.29.120:3128 F"
     type: http
@@ -69,35 +59,30 @@ proxies:
     server: 165.154.236.214
     port: 80
     udp: false
-  - name: "🇨🇦 SOCKS5 159.203.61.169:1080 F"
-    type: socks5
-    server: 159.203.61.169
-    port: 1080
-    udp: false
-  - name: "🇨🇦 SOCKS5 142.93.159.33:10000 F"
-    type: socks5
-    server: 142.93.159.33
-    port: 10000
+  - name: "🇯🇵 HTTP 139.162.78.109:8080 F"
+    type: http
+    server: 139.162.78.109
+    port: 8080
     udp: false
   - name: "🇨🇦 SOCKS5 148.113.175.17:1090 F"
     type: socks5
     server: 148.113.175.17
     port: 1090
     udp: false
+  - name: "🇨🇦 SOCKS5 159.203.61.169:1080 F"
+    type: socks5
+    server: 159.203.61.169
+    port: 1080
+    udp: false
   - name: "🇺🇸 SOCKS5 138.68.60.8:1080 F"
     type: socks5
     server: 138.68.60.8
     port: 1080
     udp: false
-  - name: "🇺🇸 SOCKS5 107.174.30.94:1080 F"
-    type: socks5
-    server: 107.174.30.94
-    port: 1080
-    udp: false
-  - name: "🇺🇸 SOCKS5 104.222.242.132:20000 F"
+  - name: "🇺🇸 SOCKS5 104.222.242.132:20167 F"
     type: socks5
     server: 104.222.242.132
-    port: 20000
+    port: 20167
     udp: false
   - name: "🇺🇸 SOCKS4 45.61.188.134:44499 F"
     type: socks4
@@ -110,73 +95,64 @@ proxy-groups:
     proxies:
       - ♻️ AUTO
       - DIRECT
+      - "🇺🇸 HTTP 174.138.119.88:80 F"
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 174.138.119.88:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇬🇧 HTTP 18.135.96.241:80 F"
       - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇩🇪 HTTP 128.140.113.110:8081 F"
-      - "🇩🇪 HTTP 128.140.113.110:5153 F"
+      - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇬🇧 HTTP 134.209.29.120:3128 F"
       - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
-      - "🇨🇦 SOCKS5 142.93.159.33:10000 F"
+      - "🇯🇵 HTTP 139.162.78.109:8080 F"
       - "🇨🇦 SOCKS5 148.113.175.17:1090 F"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇺🇸 SOCKS5 107.174.30.94:1080 F"
-      - "🇺🇸 SOCKS5 104.222.242.132:20000 F"
+      - "🇺🇸 SOCKS5 104.222.242.132:20167 F"
       - "🇺🇸 SOCKS4 45.61.188.134:44499 F"
   - name: ♻️ AUTO
     type: url-test
     proxies:
+      - "🇺🇸 HTTP 174.138.119.88:80 F"
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 174.138.119.88:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇬🇧 HTTP 18.135.96.241:80 F"
       - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇩🇪 HTTP 128.140.113.110:8081 F"
-      - "🇩🇪 HTTP 128.140.113.110:5153 F"
+      - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇬🇧 HTTP 134.209.29.120:3128 F"
       - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
-      - "🇨🇦 SOCKS5 142.93.159.33:10000 F"
+      - "🇯🇵 HTTP 139.162.78.109:8080 F"
       - "🇨🇦 SOCKS5 148.113.175.17:1090 F"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇺🇸 SOCKS5 107.174.30.94:1080 F"
-      - "🇺🇸 SOCKS5 104.222.242.132:20000 F"
+      - "🇺🇸 SOCKS5 104.222.242.132:20167 F"
       - "🇺🇸 SOCKS4 45.61.188.134:44499 F"
     url: "http://www.gstatic.com/generate_204"
     interval: 300
   - name: 📦 HTTP
     type: select
     proxies:
+      - "🇺🇸 HTTP 174.138.119.88:80 F"
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 174.138.119.88:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇬🇧 HTTP 18.135.96.241:80 F"
       - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇩🇪 HTTP 128.140.113.110:8081 F"
-      - "🇩🇪 HTTP 128.140.113.110:5153 F"
+      - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇬🇧 HTTP 134.209.29.120:3128 F"
       - "🇩🇪 HTTP 161.35.70.249:80 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
+      - "🇯🇵 HTTP 139.162.78.109:8080 F"
   - name: 📦 SOCKS5
     type: select
     proxies:
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
-      - "🇨🇦 SOCKS5 142.93.159.33:10000 F"
       - "🇨🇦 SOCKS5 148.113.175.17:1090 F"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇺🇸 SOCKS5 107.174.30.94:1080 F"
-      - "🇺🇸 SOCKS5 104.222.242.132:20000 F"
+      - "🇺🇸 SOCKS5 104.222.242.132:20167 F"
   - name: 📦 SOCKS4
     type: select
     proxies:
@@ -184,26 +160,18 @@ proxy-groups:
   - name: 🇺🇸 US
     type: select
     proxies:
-      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇺🇸 HTTP 174.138.119.88:80 F"
+      - "🇺🇸 HTTP 137.66.1.45:80 F"
       - "🇺🇸 HTTP 138.68.60.8:3128 F"
       - "🇺🇸 SOCKS5 138.68.60.8:1080 F"
-      - "🇺🇸 SOCKS5 107.174.30.94:1080 F"
-      - "🇺🇸 SOCKS5 104.222.242.132:20000 F"
+      - "🇺🇸 SOCKS5 104.222.242.132:20167 F"
       - "🇺🇸 SOCKS4 45.61.188.134:44499 F"
   - name: 🇨🇦 CA
     type: select
     proxies:
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
-      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
-      - "🇨🇦 SOCKS5 142.93.159.33:10000 F"
       - "🇨🇦 SOCKS5 148.113.175.17:1090 F"
-  - name: 🇩🇪 DE
-    type: select
-    proxies:
-      - "🇩🇪 HTTP 128.140.113.110:8081 F"
-      - "🇩🇪 HTTP 128.140.113.110:5153 F"
-      - "🇩🇪 HTTP 161.35.70.249:80 F"
+      - "🇨🇦 SOCKS5 159.203.61.169:1080 F"
   - name: 🇬🇧 GB
     type: select
     proxies:
@@ -213,6 +181,10 @@ proxy-groups:
     type: select
     proxies:
       - "🇫🇷 HTTP 109.199.119.160:80 F"
+  - name: 🇩🇪 DE
+    type: select
+    proxies:
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
   - name: 🇭🇰 HK
     type: select
     proxies:
@@ -221,6 +193,10 @@ proxy-groups:
     type: select
     proxies:
       - "🇸🇬 HTTP 165.154.236.214:80 F"
+  - name: 🇯🇵 JP
+    type: select
+    proxies:
+      - "🇯🇵 HTTP 139.162.78.109:8080 F"
 rules:
   - "DOMAIN-SUFFIX,local,DIRECT"
   - "IP-CIDR,127.0.0.0/8,DIRECT"
