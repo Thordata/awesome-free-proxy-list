@@ -1,6 +1,6 @@
 # Free Proxy List — HTTP
-# Generated: 2026-12-14T18:32:11+00:00
-# Proxies: 41
+# Generated: 2026-12-15T00:42:29+00:00
+# Proxies: 199
 # Source: Thordata/awesome-free-proxy-list
 
 mixed-port: 7890
@@ -9,50 +9,90 @@ mode: rule
 log-level: warning
 external-controller: "127.0.0.1:9090"
 proxies:
+  - name: "🇺🇸 HTTP 18.217.248.118:8158 F"
+    type: http
+    server: 18.217.248.118
+    port: 8158
+    udp: false
+  - name: "🇺🇸 HTTP 18.222.231.188:27161 F"
+    type: http
+    server: 18.222.231.188
+    port: 27161
+    udp: false
   - name: "🇨🇦 HTTP 159.203.61.169:3128 F"
     type: http
     server: 159.203.61.169
     port: 3128
+    udp: false
+  - name: "🇺🇸 HTTP 18.224.94.46:10366 F"
+    type: http
+    server: 18.224.94.46
+    port: 10366
+    udp: false
+  - name: "🇺🇸 HTTP 18.222.28.236:25805 F"
+    type: http
+    server: 18.222.28.236
+    port: 25805
+    udp: false
+  - name: "🇺🇸 HTTP 18.217.248.118:40373 F"
+    type: http
+    server: 18.217.248.118
+    port: 40373
     udp: false
   - name: "🇺🇸 HTTP 137.66.1.45:80 F"
     type: http
     server: 137.66.1.45
     port: 80
     udp: false
-  - name: "🇺🇸 HTTP 12.50.107.222:80 F"
+  - name: "🇺🇸 HTTP 198.199.86.11:3128 F"
     type: http
-    server: 12.50.107.222
-    port: 80
-    udp: false
-  - name: "🇺🇸 HTTP 138.68.60.8:3128 F"
-    type: http
-    server: 138.68.60.8
+    server: 198.199.86.11
     port: 3128
     udp: false
-  - name: "🇫🇷 HTTP 109.199.119.160:80 F"
+  - name: "🇺🇸 HTTP 198.199.86.11:8080 F"
     type: http
-    server: 109.199.119.160
+    server: 198.199.86.11
+    port: 8080
+    udp: false
+  - name: "🇺🇸 HTTP 191.101.1.116:80 F"
+    type: http
+    server: 191.101.1.116
     port: 80
+    udp: false
+  - name: "🇺🇸 HTTP 20.98.234.24:8080 F"
+    type: http
+    server: 20.98.234.24
+    port: 8080
+    udp: false
+  - name: "🇺🇸 HTTP 138.68.60.8:80 F"
+    type: http
+    server: 138.68.60.8
+    port: 80
+    udp: false
+  - name: "🇲🇽 HTTP 103.88.234.239:40011 F"
+    type: http
+    server: 103.88.234.239
+    port: 40011
+    udp: false
+  - name: "🇬🇧 HTTP 134.209.29.120:80 F"
+    type: http
+    server: 134.209.29.120
+    port: 80
+    udp: false
+  - name: "🇬🇧 HTTP 134.209.29.120:3128 F"
+    type: http
+    server: 134.209.29.120
+    port: 3128
     udp: false
   - name: "🇨🇱 HTTP 170.239.84.103:3128 F"
     type: http
     server: 170.239.84.103
     port: 3128
     udp: false
-  - name: "🇳🇱 HTTP 145.220.227.67:8080 F"
+  - name: "🇧🇷 HTTP 18.231.126.121:14283 F"
     type: http
-    server: 145.220.227.67
-    port: 8080
-    udp: false
-  - name: "🇨🇴 HTTP 181.143.237.211:8085 F"
-    type: http
-    server: 181.143.237.211
-    port: 8085
-    udp: false
-  - name: "🇩🇪 HTTP 161.35.70.249:3128 F"
-    type: http
-    server: 161.35.70.249
-    port: 3128
+    server: 18.231.126.121
+    port: 14283
     udp: false
   - name: "🇩🇪 HTTP 139.162.185.210:3128 F"
     type: http
@@ -64,9 +104,24 @@ proxies:
     server: 16.163.88.228
     port: 80
     udp: false
-  - name: "🇬🇧 HTTP 134.209.29.120:3128 F"
+  - name: "🇩🇪 HTTP 161.35.70.249:80 F"
     type: http
-    server: 134.209.29.120
+    server: 161.35.70.249
+    port: 80
+    udp: false
+  - name: "🇩🇪 HTTP 161.35.70.249:8080 F"
+    type: http
+    server: 161.35.70.249
+    port: 8080
+    udp: false
+  - name: "🇨🇴 HTTP 181.143.237.211:8085 F"
+    type: http
+    server: 181.143.237.211
+    port: 8085
+    udp: false
+  - name: "🇦🇹 HTTP 194.182.187.78:3128 F"
+    type: http
+    server: 194.182.187.78
     port: 3128
     udp: false
   - name: "🇸🇬 HTTP 165.154.236.214:80 F"
@@ -74,20 +129,50 @@ proxies:
     server: 165.154.236.214
     port: 80
     udp: false
-  - name: "🇨🇳 HTTP 115.239.234.43:7302 F"
+  - name: "🇮🇳 HTTP 13.233.172.115:8636 F"
+    type: http
+    server: 13.233.172.115
+    port: 8636
+    udp: false
+  - name: "🇮🇳 HTTP 13.233.172.115:54885 F"
+    type: http
+    server: 13.233.172.115
+    port: 54885
+    udp: false
+  - name: "🇮🇳 HTTP 13.233.172.115:20940 F"
+    type: http
+    server: 13.233.172.115
+    port: 20940
+    udp: false
+  - name: "🇯🇵 HTTP 139.162.78.109:3128 F"
+    type: http
+    server: 139.162.78.109
+    port: 3128
+    udp: false
+  - name: "🇨🇳 HTTP 115.239.234.43:7302 M"
     type: http
     server: 115.239.234.43
     port: 7302
     udp: false
-  - name: "🇯🇵 HTTP 139.162.78.109:8080 F"
+  - name: "🇩🇪 HTTP 116.203.139.209:5678 M"
     type: http
-    server: 139.162.78.109
-    port: 8080
+    server: 116.203.139.209
+    port: 5678
     udp: false
-  - name: "🇦🇹 HTTP 159.195.246.123:3128 M"
+  - name: "🇻🇪 HTTP 161.22.37.18:999 M"
     type: http
-    server: 159.195.246.123
-    port: 3128
+    server: 161.22.37.18
+    port: 999
+    udp: false
+  - name: "🇬🇧 HTTP 172.236.22.88:8118 M"
+    type: http
+    server: 172.236.22.88
+    port: 8118
+    udp: false
+  - name: "🇪🇬 HTTP 197.164.101.14:1981 M"
+    type: http
+    server: 197.164.101.14
+    port: 1981
     udp: false
   - name: "🇭🇰 HTTP 154.12.60.109:3128 M"
     type: http
@@ -99,120 +184,825 @@ proxies:
     server: 139.59.1.14
     port: 80
     udp: false
-  - name: "🇸🇬 HTTP 128.199.202.122:8080 M"
+  - name: "🇮🇳 HTTP 103.231.78.36:80 M"
     type: http
-    server: 128.199.202.122
-    port: 8080
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8082 M"
-    type: http
-    server: 102.244.78.61
-    port: 8082
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8089 M"
-    type: http
-    server: 102.244.78.61
-    port: 8089
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8090 M"
-    type: http
-    server: 102.244.78.61
-    port: 8090
-    udp: false
-  - name: "🇨🇲 HTTP 102.244.78.61:8084 M"
-    type: http
-    server: 102.244.78.61
-    port: 8084
-    udp: false
-  - name: "🇭🇰 HTTP 176.111.37.5:39811 M"
-    type: http
-    server: 176.111.37.5
-    port: 39811
-    udp: false
-  - name: "🇮🇳 HTTP 151.185.58.17:80 M"
-    type: http
-    server: 151.185.58.17
+    server: 103.231.78.36
     port: 80
-    udp: false
-  - name: "🇺🇸 HTTP 153.72.68.0:8081 M"
-    type: http
-    server: 153.72.68.0
-    port: 8081
-    udp: false
-  - name: "🇩🇪 HTTP 104.238.176.200:10808 M"
-    type: http
-    server: 104.238.176.200
-    port: 10808
-    udp: false
-  - name: "🇻🇳 HTTP 103.28.37.131:3128 M"
-    type: http
-    server: 103.28.37.131
-    port: 3128
     udp: false
   - name: "🇯🇵 HTTP 133.18.234.13:80 M"
     type: http
     server: 133.18.234.13
     port: 80
     udp: false
-  - name: "🇮🇩 HTTP 103.165.41.114:3128 M"
+  - name: "🇸🇬 HTTP 128.199.202.122:8080 M"
     type: http
-    server: 103.165.41.114
+    server: 128.199.202.122
+    port: 8080
+    udp: false
+  - name: "🇨🇲 HTTP 102.244.78.61:8084 M"
+    type: http
+    server: 102.244.78.61
+    port: 8084
+    udp: false
+  - name: "🇩🇪 HTTP 104.238.176.200:10808 M"
+    type: http
+    server: 104.238.176.200
+    port: 10808
+    udp: false
+  - name: "🇺🇸 HTTP 143.42.121.126:3086 M"
+    type: http
+    server: 143.42.121.126
+    port: 3086
+    udp: false
+  - name: "🇭🇰 HTTP 176.111.37.5:39811 M"
+    type: http
+    server: 176.111.37.5
+    port: 39811
+    udp: false
+  - name: "🇮🇩 HTTP 103.65.237.92:5678 M"
+    type: http
+    server: 103.65.237.92
+    port: 5678
+    udp: false
+  - name: "🇹🇭 HTTP 161.246.52.56:3128 M"
+    type: http
+    server: 161.246.52.56
     port: 3128
     udp: false
-  - name: "🇩🇪 HTTP 128.140.113.110:4145 S"
+  - name: "🇻🇳 HTTP 160.22.74.10:1080 M"
+    type: http
+    server: 160.22.74.10
+    port: 1080
+    udp: false
+  - name: "🇮🇳 HTTP 20.235.56.94:8080 M"
+    type: http
+    server: 20.235.56.94
+    port: 8080
+    udp: false
+  - name: "🇮🇳 HTTP 151.185.58.17:80 M"
+    type: http
+    server: 151.185.58.17
+    port: 80
+    udp: false
+  - name: "🇿🇼 HTTP 197.221.249.196:80 M"
+    type: http
+    server: 197.221.249.196
+    port: 80
+    udp: false
+  - name: "🇿🇼 HTTP 197.221.240.178:80 M"
+    type: http
+    server: 197.221.240.178
+    port: 80
+    udp: false
+  - name: "🇿🇼 HTTP 197.221.234.149:80 M"
+    type: http
+    server: 197.221.234.149
+    port: 80
+    udp: false
+  - name: "🇿🇼 HTTP 197.221.235.122:80 M"
+    type: http
+    server: 197.221.235.122
+    port: 80
+    udp: false
+  - name: "🇿🇼 HTTP 197.221.237.248:80 M"
+    type: http
+    server: 197.221.237.248
+    port: 80
+    udp: false
+  - name: "🇸🇬 HTTP 139.59.103.183:80 M"
+    type: http
+    server: 139.59.103.183
+    port: 80
+    udp: false
+  - name: "🇮🇳 HTTP 18.61.230.250:24185 M"
+    type: http
+    server: 18.61.230.250
+    port: 24185
+    udp: false
+  - name: "🇮🇳 HTTP 18.61.230.250:4372 M"
+    type: http
+    server: 18.61.230.250
+    port: 4372
+    udp: false
+  - name: "🇨🇴 HTTP 181.119.84.221:8080 M"
+    type: http
+    server: 181.119.84.221
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 163.47.25.78:8080 M"
+    type: http
+    server: 163.47.25.78
+    port: 8080
+    udp: false
+  - name: "🇪🇨 HTTP 177.234.217.91:999 M"
+    type: http
+    server: 177.234.217.91
+    port: 999
+    udp: false
+  - name: "🇷🇺 HTTP 185.76.242.207:80 M"
+    type: http
+    server: 185.76.242.207
+    port: 80
+    udp: false
+  - name: "🇯🇵 HTTP 140.227.61.201:3128 M"
+    type: http
+    server: 140.227.61.201
+    port: 3128
+    udp: false
+  - name: "🇷🇺 HTTP 188.127.227.240:3129 M"
+    type: http
+    server: 188.127.227.240
+    port: 3129
+    udp: false
+  - name: "🇪🇸 HTTP 195.114.209.50:80 M"
+    type: http
+    server: 195.114.209.50
+    port: 80
+    udp: false
+  - name: "🇧🇷 HTTP 191.252.195.73:80 M"
+    type: http
+    server: 191.252.195.73
+    port: 80
+    udp: false
+  - name: "🇻🇳 HTTP 117.6.249.98:8080 M"
+    type: http
+    server: 117.6.249.98
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 163.128.183.221:8818 M"
+    type: http
+    server: 163.128.183.221
+    port: 8818
+    udp: false
+  - name: "🇮🇩 HTTP 163.223.78.163:8080 M"
+    type: http
+    server: 163.223.78.163
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 103.165.156.134:8888 M"
+    type: http
+    server: 103.165.156.134
+    port: 8888
+    udp: false
+  - name: "🇮🇩 HTTP 160.22.205.55:7777 S"
+    type: http
+    server: 160.22.205.55
+    port: 7777
+    udp: false
+  - name: "🇮🇩 HTTP 160.22.134.77:1111 S"
+    type: http
+    server: 160.22.134.77
+    port: 1111
+    udp: false
+  - name: "🇮🇩 HTTP 163.223.117.201:7777 S"
+    type: http
+    server: 163.223.117.201
+    port: 7777
+    udp: false
+  - name: "🇦🇷 HTTP 190.123.83.137:999 S"
+    type: http
+    server: 190.123.83.137
+    port: 999
+    udp: false
+  - name: "🇩🇪 HTTP 128.140.113.110:8081 S"
     type: http
     server: 128.140.113.110
-    port: 4145
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.226.9:41 S"
-    type: http
-    server: 149.129.226.9
-    port: 41
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.255.179:1080 S"
-    type: http
-    server: 149.129.255.179
-    port: 1080
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.226.9:3128 S"
-    type: http
-    server: 149.129.226.9
-    port: 3128
-    udp: false
-  - name: "🇮🇩 HTTP 149.129.255.179:8081 S"
-    type: http
-    server: 149.129.255.179
     port: 8081
     udp: false
-  - name: "🇺🇸 HTTP 179.253.72.49:1080 S"
+  - name: "🇺🇸 HTTP 129.153.97.250:9443 S"
     type: http
-    server: 179.253.72.49
-    port: 1080
+    server: 129.153.97.250
+    port: 9443
+    udp: false
+  - name: "🇹🇼 HTTP 114.34.145.135:8080 S"
+    type: http
+    server: 114.34.145.135
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.255.179:8080 S"
+    type: http
+    server: 149.129.255.179
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:9080 S"
+    type: http
+    server: 149.129.226.9
+    port: 9080
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:4145 S"
+    type: http
+    server: 149.129.226.9
+    port: 4145
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.255.179:8443 S"
+    type: http
+    server: 149.129.255.179
+    port: 8443
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:32768 S"
+    type: http
+    server: 149.129.226.9
+    port: 32768
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:69 S"
+    type: http
+    server: 149.129.226.9
+    port: 69
+    udp: false
+  - name: "🇧🇩 HTTP 161.248.56.240:3128 S"
+    type: http
+    server: 161.248.56.240
+    port: 3128
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.255.179:9091 S"
+    type: http
+    server: 149.129.255.179
+    port: 9091
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.226.9:100 S"
+    type: http
+    server: 149.129.226.9
+    port: 100
+    udp: false
+  - name: "🇮🇩 HTTP 149.129.255.179:10443 S"
+    type: http
+    server: 149.129.255.179
+    port: 10443
+    udp: false
+  - name: "🇨🇳 HTTP 121.43.154.123:6379 S"
+    type: http
+    server: 121.43.154.123
+    port: 6379
+    udp: false
+  - name: "🇰🇪 HTTP 197.248.193.143:8080 S"
+    type: http
+    server: 197.248.193.143
+    port: 8080
+    udp: false
+  - name: "🇻🇪 HTTP 200.59.191.27:999 S"
+    type: http
+    server: 200.59.191.27
+    port: 999
+    udp: false
+  - name: "🇧🇩 HTTP 163.128.210.86:8080 S"
+    type: http
+    server: 163.128.210.86
+    port: 8080
     udp: false
   - name: "🇫🇷 HTTP 173.212.207.102:1214 S"
     type: http
     server: 173.212.207.102
     port: 1214
     udp: false
-  - name: "🇹🇭 HTTP 1.10.226.85:8080 S"
+  - name: "🇦🇷 HTTP 200.70.35.2:8080 S"
     type: http
-    server: 1.10.226.85
+    server: 200.70.35.2
     port: 8080
+    udp: false
+  - name: "🇷🇺 HTTP 2.59.43.253:22222 S"
+    type: http
+    server: 2.59.43.253
+    port: 22222
+    udp: false
+  - name: "🇮🇩 HTTP 103.165.41.114:3128 S"
+    type: http
+    server: 103.165.41.114
+    port: 3128
+    udp: false
+  - name: "🇮🇩 HTTP 103.189.117.49:1111 S"
+    type: http
+    server: 103.189.117.49
+    port: 1111
+    udp: false
+  - name: "🇧🇷 HTTP 201.182.204.18:9999 S"
+    type: http
+    server: 201.182.204.18
+    port: 9999
+    udp: false
+  - name: "🇻🇪 HTTP 138.59.11.48:999 S"
+    type: http
+    server: 138.59.11.48
+    port: 999
+    udp: false
+  - name: "🇮🇩 HTTP 165.99.86.255:8181 S"
+    type: http
+    server: 165.99.86.255
+    port: 8181
+    udp: false
+  - name: "🇮🇩 HTTP 198.15.30.50:8080 S"
+    type: http
+    server: 198.15.30.50
+    port: 8080
+    udp: false
+  - name: "🇲🇽 HTTP 187.188.169.140:999 S"
+    type: http
+    server: 187.188.169.140
+    port: 999
+    udp: false
+  - name: "🇮🇩 HTTP 103.227.187.3:6090 S"
+    type: http
+    server: 103.227.187.3
+    port: 6090
+    udp: false
+  - name: "🇺🇦 HTTP 195.34.91.67:8080 S"
+    type: http
+    server: 195.34.91.67
+    port: 8080
+    udp: false
+  - name: "🇨🇳 HTTP 134.175.156.147:8888 S"
+    type: http
+    server: 134.175.156.147
+    port: 8888
+    udp: false
+  - name: "🇻🇳 HTTP 14.225.240.23:8562 S"
+    type: http
+    server: 14.225.240.23
+    port: 8562
+    udp: false
+  - name: "🇪🇨 HTTP 177.234.217.83:999 S"
+    type: http
+    server: 177.234.217.83
+    port: 999
+    udp: false
+  - name: "🇸🇳 HTTP 196.1.93.16:80 S"
+    type: http
+    server: 196.1.93.16
+    port: 80
+    udp: false
+  - name: "🇵🇭 HTTP 124.83.126.61:8085 S"
+    type: http
+    server: 124.83.126.61
+    port: 8085
+    udp: false
+  - name: "🇪🇨 HTTP 177.234.217.45:999 S"
+    type: http
+    server: 177.234.217.45
+    port: 999
+    udp: false
+  - name: "🇻🇪 HTTP 189.127.167.136:8080 S"
+    type: http
+    server: 189.127.167.136
+    port: 8080
+    udp: false
+  - name: "🇵🇭 HTTP 180.190.76.153:8082 S"
+    type: http
+    server: 180.190.76.153
+    port: 8082
+    udp: false
+  - name: "🇮🇩 HTTP 160.187.174.239:8080 S"
+    type: http
+    server: 160.187.174.239
+    port: 8080
+    udp: false
+  - name: "🇸🇪 HTTP 194.14.207.87:8001 S"
+    type: http
+    server: 194.14.207.87
+    port: 8001
+    udp: false
+  - name: "🇺🇸 HTTP 162.240.19.30:80 S"
+    type: http
+    server: 162.240.19.30
+    port: 80
+    udp: false
+  - name: "🇨🇴 HTTP 181.119.84.220:8080 S"
+    type: http
+    server: 181.119.84.220
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 103.82.246.19:6080 S"
+    type: http
+    server: 103.82.246.19
+    port: 6080
+    udp: false
+  - name: "🇩🇰 HTTP 194.150.110.134:80 S"
+    type: http
+    server: 194.150.110.134
+    port: 80
+    udp: false
+  - name: "🇮🇩 HTTP 103.82.246.75:6080 S"
+    type: http
+    server: 103.82.246.75
+    port: 6080
+    udp: false
+  - name: "🇲🇽 HTTP 187.172.50.220:999 S"
+    type: http
+    server: 187.172.50.220
+    port: 999
     udp: false
   - name: "🇺🇸 HTTP 138.2.217.100:8888 S"
     type: http
     server: 138.2.217.100
     port: 8888
     udp: false
-  - name: "🇩🇪 HTTP 158.180.35.21:8888 S"
+  - name: "🇹🇭 HTTP 125.25.167.132:80 S"
     type: http
-    server: 158.180.35.21
-    port: 8888
+    server: 125.25.167.132
+    port: 80
+    udp: false
+  - name: "🇲🇽 HTTP 201.163.154.14:999 S"
+    type: http
+    server: 201.163.154.14
+    port: 999
+    udp: false
+  - name: "🇺🇸 HTTP 104.168.133.113:3128 S"
+    type: http
+    server: 104.168.133.113
+    port: 3128
+    udp: false
+  - name: "🇧🇷 HTTP 186.250.161.33:8090 S"
+    type: http
+    server: 186.250.161.33
+    port: 8090
+    udp: false
+  - name: "🇳🇱 HTTP 141.144.206.124:1080 S"
+    type: http
+    server: 141.144.206.124
+    port: 1080
+    udp: false
+  - name: "🇺🇸 HTTP 138.68.235.51:80 S"
+    type: http
+    server: 138.68.235.51
+    port: 80
     udp: false
   - name: "🇺🇸 HTTP 159.65.221.25:80 S"
     type: http
     server: 159.65.221.25
     port: 80
+    udp: false
+  - name: "🇮🇩 HTTP 163.128.183.71:8818 S"
+    type: http
+    server: 163.128.183.71
+    port: 8818
+    udp: false
+  - name: "🇪🇨 HTTP 190.12.150.244:999 S"
+    type: http
+    server: 190.12.150.244
+    port: 999
+    udp: false
+  - name: "🇹🇭 HTTP 110.238.113.119:19 S"
+    type: http
+    server: 110.238.113.119
+    port: 19
+    udp: false
+  - name: "🇮🇩 HTTP 103.156.75.243:3125 S"
+    type: http
+    server: 103.156.75.243
+    port: 3125
+    udp: false
+  - name: "🇪🇨 HTTP 177.234.217.46:999 S"
+    type: http
+    server: 177.234.217.46
+    port: 999
+    udp: false
+  - name: "🇮🇩 HTTP 103.172.71.165:9191 S"
+    type: http
+    server: 103.172.71.165
+    port: 9191
+    udp: false
+  - name: "🇦🇷 HTTP 187.102.219.34:999 S"
+    type: http
+    server: 187.102.219.34
+    port: 999
+    udp: false
+  - name: "🇮🇩 HTTP 103.122.67.91:8080 S"
+    type: http
+    server: 103.122.67.91
+    port: 8080
+    udp: false
+  - name: "🇲🇽 HTTP 189.237.5.88:999 S"
+    type: http
+    server: 189.237.5.88
+    port: 999
+    udp: false
+  - name: "🇵🇭 HTTP 115.147.32.198:8082 S"
+    type: http
+    server: 115.147.32.198
+    port: 8082
+    udp: false
+  - name: "🇮🇩 HTTP 157.15.1.188:8080 S"
+    type: http
+    server: 157.15.1.188
+    port: 8080
+    udp: false
+  - name: "🇦🇷 HTTP 138.121.113.12:8787 S"
+    type: http
+    server: 138.121.113.12
+    port: 8787
+    udp: false
+  - name: "🇮🇩 HTTP 103.84.228.73:8080 S"
+    type: http
+    server: 103.84.228.73
+    port: 8080
+    udp: false
+  - name: "🇬🇧 HTTP 195.5.168.131:8080 S"
+    type: http
+    server: 195.5.168.131
+    port: 8080
+    udp: false
+  - name: "🇨🇴 HTTP 181.78.73.117:8080 S"
+    type: http
+    server: 181.78.73.117
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 103.189.254.18:8080 S"
+    type: http
+    server: 103.189.254.18
+    port: 8080
+    udp: false
+  - name: "🇸🇾 HTTP 193.43.145.231:8080 S"
+    type: http
+    server: 193.43.145.231
+    port: 8080
+    udp: false
+  - name: "🇰🇭 HTTP 175.100.103.170:1256 S"
+    type: http
+    server: 175.100.103.170
+    port: 1256
+    udp: false
+  - name: "🇰🇪 HTTP 102.0.14.30:8080 S"
+    type: http
+    server: 102.0.14.30
+    port: 8080
+    udp: false
+  - name: "🇷🇺 HTTP 109.172.80.158:443 S"
+    type: http
+    server: 109.172.80.158
+    port: 443
+    udp: false
+  - name: "🇩🇴 HTTP 190.93.189.142:999 S"
+    type: http
+    server: 190.93.189.142
+    port: 999
+    udp: false
+  - name: "🇦🇲 HTTP 195.250.92.58:8080 S"
+    type: http
+    server: 195.250.92.58
+    port: 8080
+    udp: false
+  - name: "🇿🇦 HTTP 169.239.85.121:8080 S"
+    type: http
+    server: 169.239.85.121
+    port: 8080
+    udp: false
+  - name: "🇿🇦 HTTP 196.216.132.35:8080 S"
+    type: http
+    server: 196.216.132.35
+    port: 8080
+    udp: false
+  - name: "🇲🇽 HTTP 186.96.160.220:999 S"
+    type: http
+    server: 186.96.160.220
+    port: 999
+    udp: false
+  - name: "🇮🇩 HTTP 103.189.250.65:8082 S"
+    type: http
+    server: 103.189.250.65
+    port: 8082
+    udp: false
+  - name: "🇮🇩 HTTP 157.66.20.106:8080 S"
+    type: http
+    server: 157.66.20.106
+    port: 8080
+    udp: false
+  - name: "🇪🇬 HTTP 197.164.101.10:1981 S"
+    type: http
+    server: 197.164.101.10
+    port: 1981
+    udp: false
+  - name: "🇬🇧 HTTP 195.5.168.130:8080 S"
+    type: http
+    server: 195.5.168.130
+    port: 8080
+    udp: false
+  - name: "🇵🇭 HTTP 161.49.215.28:10101 S"
+    type: http
+    server: 161.49.215.28
+    port: 10101
+    udp: false
+  - name: "🇨🇴 HTTP 186.96.111.214:999 S"
+    type: http
+    server: 186.96.111.214
+    port: 999
+    udp: false
+  - name: "🇨🇴 HTTP 181.205.178.179:8080 S"
+    type: http
+    server: 181.205.178.179
+    port: 8080
+    udp: false
+  - name: "🇱🇾 HTTP 154.127.70.1:1976 S"
+    type: http
+    server: 154.127.70.1
+    port: 1976
+    udp: false
+  - name: "🇳🇱 HTTP 194.36.188.167:1983 S"
+    type: http
+    server: 194.36.188.167
+    port: 1983
+    udp: false
+  - name: "🇮🇩 HTTP 103.171.255.114:8080 S"
+    type: http
+    server: 103.171.255.114
+    port: 8080
+    udp: false
+  - name: "🇿🇦 HTTP 196.223.129.21:80 S"
+    type: http
+    server: 196.223.129.21
+    port: 80
+    udp: false
+  - name: "🇿🇦 HTTP 20.33.10.79:80 S"
+    type: http
+    server: 20.33.10.79
+    port: 80
+    udp: false
+  - name: "🇹🇭 HTTP 113.53.29.159:80 S"
+    type: http
+    server: 113.53.29.159
+    port: 80
+    udp: false
+  - name: "🇨🇱 HTTP 177.128.115.198:999 S"
+    type: http
+    server: 177.128.115.198
+    port: 999
+    udp: false
+  - name: "🇦🇷 HTTP 200.49.99.78:9991 S"
+    type: http
+    server: 200.49.99.78
+    port: 9991
+    udp: false
+  - name: "🇮🇩 HTTP 103.169.188.34:8080 S"
+    type: http
+    server: 103.169.188.34
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 103.172.42.177:1111 S"
+    type: http
+    server: 103.172.42.177
+    port: 1111
+    udp: false
+  - name: "🇹🇷 HTTP 195.62.50.201:8080 S"
+    type: http
+    server: 195.62.50.201
+    port: 8080
+    udp: false
+  - name: "🇪🇨 HTTP 200.24.154.198:8080 S"
+    type: http
+    server: 200.24.154.198
+    port: 8080
+    udp: false
+  - name: "🇹🇷 HTTP 131.222.213.80:8080 S"
+    type: http
+    server: 131.222.213.80
+    port: 8080
+    udp: false
+  - name: "🇨🇴 HTTP 181.143.42.138:8080 S"
+    type: http
+    server: 181.143.42.138
+    port: 8080
+    udp: false
+  - name: "🇭🇳 HTTP 190.61.37.136:999 S"
+    type: http
+    server: 190.61.37.136
+    port: 999
+    udp: false
+  - name: "🇨🇱 HTTP 151.241.86.129:999 S"
+    type: http
+    server: 151.241.86.129
+    port: 999
+    udp: false
+  - name: "🇰🇪 HTTP 102.0.21.22:8080 S"
+    type: http
+    server: 102.0.21.22
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 110.76.145.118:1111 S"
+    type: http
+    server: 110.76.145.118
+    port: 1111
+    udp: false
+  - name: "🇻🇳 HTTP 14.170.154.193:19132 S"
+    type: http
+    server: 14.170.154.193
+    port: 19132
+    udp: false
+  - name: "🇵🇭 HTTP 122.52.184.149:8082 S"
+    type: http
+    server: 122.52.184.149
+    port: 8082
+    udp: false
+  - name: "🇧🇷 HTTP 190.93.182.102:3128 S"
+    type: http
+    server: 190.93.182.102
+    port: 3128
+    udp: false
+  - name: "🇮🇩 HTTP 157.10.97.91:7000 S"
+    type: http
+    server: 157.10.97.91
+    port: 7000
+    udp: false
+  - name: "🇹🇷 HTTP 185.146.138.164:8080 S"
+    type: http
+    server: 185.146.138.164
+    port: 8080
+    udp: false
+  - name: "🇿🇦 HTTP 102.209.191.10:8080 S"
+    type: http
+    server: 102.209.191.10
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 154.18.255.25:1111 S"
+    type: http
+    server: 154.18.255.25
+    port: 1111
+    udp: false
+  - name: "🇮🇩 HTTP 103.97.141.85:8080 S"
+    type: http
+    server: 103.97.141.85
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 103.171.240.170:8090 S"
+    type: http
+    server: 103.171.240.170
+    port: 8090
+    udp: false
+  - name: "🇮🇩 HTTP 163.128.183.92:8818 S"
+    type: http
+    server: 163.128.183.92
+    port: 8818
+    udp: false
+  - name: "🇸🇳 HTTP 196.1.97.198:80 S"
+    type: http
+    server: 196.1.97.198
+    port: 80
+    udp: false
+  - name: "🇻🇳 HTTP 113.160.235.248:19132 S"
+    type: http
+    server: 113.160.235.248
+    port: 19132
+    udp: false
+  - name: "🇰🇪 HTTP 102.213.179.113:8080 S"
+    type: http
+    server: 102.213.179.113
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 103.120.76.54:8080 S"
+    type: http
+    server: 103.120.76.54
+    port: 8080
+    udp: false
+  - name: "🇸🇳 HTTP 154.65.39.8:80 S"
+    type: http
+    server: 154.65.39.8
+    port: 80
+    udp: false
+  - name: "🇨🇱 HTTP 152.230.215.123:80 S"
+    type: http
+    server: 152.230.215.123
+    port: 80
+    udp: false
+  - name: "🇮🇩 HTTP 121.101.129.101:3128 S"
+    type: http
+    server: 121.101.129.101
+    port: 3128
+    udp: false
+  - name: "🇧🇩 HTTP 103.174.23.104:8092 S"
+    type: http
+    server: 103.174.23.104
+    port: 8092
+    udp: false
+  - name: "🇧🇷 HTTP 179.184.163.133:44443 S"
+    type: http
+    server: 179.184.163.133
+    port: 44443
+    udp: false
+  - name: "🇮🇩 HTTP 103.19.56.68:8080 S"
+    type: http
+    server: 103.19.56.68
+    port: 8080
+    udp: false
+  - name: "🇧🇩 HTTP 123.0.18.20:1452 S"
+    type: http
+    server: 123.0.18.20
+    port: 1452
+    udp: false
+  - name: "🇮🇩 HTTP 103.166.254.220:3124 S"
+    type: http
+    server: 103.166.254.220
+    port: 3124
+    udp: false
+  - name: "🇮🇩 HTTP 103.171.149.241:8080 S"
+    type: http
+    server: 103.171.149.241
+    port: 8080
+    udp: false
+  - name: "🇮🇩 HTTP 144.79.241.243:3128 S"
+    type: http
+    server: 144.79.241.243
+    port: 3128
+    udp: false
+  - name: "🇻🇪 HTTP 161.22.39.97:999 S"
+    type: http
+    server: 161.22.39.97
+    port: 999
     udp: false
 proxy-groups:
   - name: 🚀 PROXY
@@ -220,191 +1010,742 @@ proxy-groups:
     proxies:
       - ♻️ AUTO
       - DIRECT
+      - "🇺🇸 HTTP 18.217.248.118:8158 F"
+      - "🇺🇸 HTTP 18.222.231.188:27161 F"
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇺🇸 HTTP 18.224.94.46:10366 F"
+      - "🇺🇸 HTTP 18.222.28.236:25805 F"
+      - "🇺🇸 HTTP 18.217.248.118:40373 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 12.50.107.222:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇫🇷 HTTP 109.199.119.160:80 F"
+      - "🇺🇸 HTTP 198.199.86.11:3128 F"
+      - "🇺🇸 HTTP 198.199.86.11:8080 F"
+      - "🇺🇸 HTTP 191.101.1.116:80 F"
+      - "🇺🇸 HTTP 20.98.234.24:8080 F"
+      - "🇺🇸 HTTP 138.68.60.8:80 F"
+      - "🇲🇽 HTTP 103.88.234.239:40011 F"
+      - "🇬🇧 HTTP 134.209.29.120:80 F"
+      - "🇬🇧 HTTP 134.209.29.120:3128 F"
       - "🇨🇱 HTTP 170.239.84.103:3128 F"
-      - "🇳🇱 HTTP 145.220.227.67:8080 F"
-      - "🇨🇴 HTTP 181.143.237.211:8085 F"
-      - "🇩🇪 HTTP 161.35.70.249:3128 F"
+      - "🇧🇷 HTTP 18.231.126.121:14283 F"
       - "🇩🇪 HTTP 139.162.185.210:3128 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
-      - "🇬🇧 HTTP 134.209.29.120:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
+      - "🇩🇪 HTTP 161.35.70.249:8080 F"
+      - "🇨🇴 HTTP 181.143.237.211:8085 F"
+      - "🇦🇹 HTTP 194.182.187.78:3128 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
-      - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇯🇵 HTTP 139.162.78.109:8080 F"
-      - "🇦🇹 HTTP 159.195.246.123:3128 M"
+      - "🇮🇳 HTTP 13.233.172.115:8636 F"
+      - "🇮🇳 HTTP 13.233.172.115:54885 F"
+      - "🇮🇳 HTTP 13.233.172.115:20940 F"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇨🇳 HTTP 115.239.234.43:7302 M"
+      - "🇩🇪 HTTP 116.203.139.209:5678 M"
+      - "🇻🇪 HTTP 161.22.37.18:999 M"
+      - "🇬🇧 HTTP 172.236.22.88:8118 M"
+      - "🇪🇬 HTTP 197.164.101.14:1981 M"
       - "🇭🇰 HTTP 154.12.60.109:3128 M"
       - "🇮🇳 HTTP 139.59.1.14:80 M"
-      - "🇸🇬 HTTP 128.199.202.122:8080 M"
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-      - "🇭🇰 HTTP 176.111.37.5:39811 M"
-      - "🇮🇳 HTTP 151.185.58.17:80 M"
-      - "🇺🇸 HTTP 153.72.68.0:8081 M"
-      - "🇩🇪 HTTP 104.238.176.200:10808 M"
-      - "🇻🇳 HTTP 103.28.37.131:3128 M"
+      - "🇮🇳 HTTP 103.231.78.36:80 M"
       - "🇯🇵 HTTP 133.18.234.13:80 M"
-      - "🇮🇩 HTTP 103.165.41.114:3128 M"
-      - "🇩🇪 HTTP 128.140.113.110:4145 S"
-      - "🇮🇩 HTTP 149.129.226.9:41 S"
-      - "🇮🇩 HTTP 149.129.255.179:1080 S"
-      - "🇮🇩 HTTP 149.129.226.9:3128 S"
-      - "🇮🇩 HTTP 149.129.255.179:8081 S"
-      - "🇺🇸 HTTP 179.253.72.49:1080 S"
+      - "🇸🇬 HTTP 128.199.202.122:8080 M"
+      - "🇨🇲 HTTP 102.244.78.61:8084 M"
+      - "🇩🇪 HTTP 104.238.176.200:10808 M"
+      - "🇺🇸 HTTP 143.42.121.126:3086 M"
+      - "🇭🇰 HTTP 176.111.37.5:39811 M"
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇹🇭 HTTP 161.246.52.56:3128 M"
+      - "🇻🇳 HTTP 160.22.74.10:1080 M"
+      - "🇮🇳 HTTP 20.235.56.94:8080 M"
+      - "🇮🇳 HTTP 151.185.58.17:80 M"
+      - "🇿🇼 HTTP 197.221.249.196:80 M"
+      - "🇿🇼 HTTP 197.221.240.178:80 M"
+      - "🇿🇼 HTTP 197.221.234.149:80 M"
+      - "🇿🇼 HTTP 197.221.235.122:80 M"
+      - "🇿🇼 HTTP 197.221.237.248:80 M"
+      - "🇸🇬 HTTP 139.59.103.183:80 M"
+      - "🇮🇳 HTTP 18.61.230.250:24185 M"
+      - "🇮🇳 HTTP 18.61.230.250:4372 M"
+      - "🇨🇴 HTTP 181.119.84.221:8080 M"
+      - "🇮🇩 HTTP 163.47.25.78:8080 M"
+      - "🇪🇨 HTTP 177.234.217.91:999 M"
+      - "🇷🇺 HTTP 185.76.242.207:80 M"
+      - "🇯🇵 HTTP 140.227.61.201:3128 M"
+      - "🇷🇺 HTTP 188.127.227.240:3129 M"
+      - "🇪🇸 HTTP 195.114.209.50:80 M"
+      - "🇧🇷 HTTP 191.252.195.73:80 M"
+      - "🇻🇳 HTTP 117.6.249.98:8080 M"
+      - "🇮🇩 HTTP 163.128.183.221:8818 M"
+      - "🇮🇩 HTTP 163.223.78.163:8080 M"
+      - "🇮🇩 HTTP 103.165.156.134:8888 M"
+      - "🇮🇩 HTTP 160.22.205.55:7777 S"
+      - "🇮🇩 HTTP 160.22.134.77:1111 S"
+      - "🇮🇩 HTTP 163.223.117.201:7777 S"
+      - "🇦🇷 HTTP 190.123.83.137:999 S"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+      - "🇺🇸 HTTP 129.153.97.250:9443 S"
+      - "🇹🇼 HTTP 114.34.145.135:8080 S"
+      - "🇮🇩 HTTP 149.129.255.179:8080 S"
+      - "🇮🇩 HTTP 149.129.226.9:9080 S"
+      - "🇮🇩 HTTP 149.129.226.9:4145 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇮🇩 HTTP 149.129.226.9:69 S"
+      - "🇧🇩 HTTP 161.248.56.240:3128 S"
+      - "🇮🇩 HTTP 149.129.255.179:9091 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇮🇩 HTTP 149.129.255.179:10443 S"
+      - "🇨🇳 HTTP 121.43.154.123:6379 S"
+      - "🇰🇪 HTTP 197.248.193.143:8080 S"
+      - "🇻🇪 HTTP 200.59.191.27:999 S"
+      - "🇧🇩 HTTP 163.128.210.86:8080 S"
       - "🇫🇷 HTTP 173.212.207.102:1214 S"
-      - "🇹🇭 HTTP 1.10.226.85:8080 S"
+      - "🇦🇷 HTTP 200.70.35.2:8080 S"
+      - "🇷🇺 HTTP 2.59.43.253:22222 S"
+      - "🇮🇩 HTTP 103.165.41.114:3128 S"
+      - "🇮🇩 HTTP 103.189.117.49:1111 S"
+      - "🇧🇷 HTTP 201.182.204.18:9999 S"
+      - "🇻🇪 HTTP 138.59.11.48:999 S"
+      - "🇮🇩 HTTP 165.99.86.255:8181 S"
+      - "🇮🇩 HTTP 198.15.30.50:8080 S"
+      - "🇲🇽 HTTP 187.188.169.140:999 S"
+      - "🇮🇩 HTTP 103.227.187.3:6090 S"
+      - "🇺🇦 HTTP 195.34.91.67:8080 S"
+      - "🇨🇳 HTTP 134.175.156.147:8888 S"
+      - "🇻🇳 HTTP 14.225.240.23:8562 S"
+      - "🇪🇨 HTTP 177.234.217.83:999 S"
+      - "🇸🇳 HTTP 196.1.93.16:80 S"
+      - "🇵🇭 HTTP 124.83.126.61:8085 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇻🇪 HTTP 189.127.167.136:8080 S"
+      - "🇵🇭 HTTP 180.190.76.153:8082 S"
+      - "🇮🇩 HTTP 160.187.174.239:8080 S"
+      - "🇸🇪 HTTP 194.14.207.87:8001 S"
+      - "🇺🇸 HTTP 162.240.19.30:80 S"
+      - "🇨🇴 HTTP 181.119.84.220:8080 S"
+      - "🇮🇩 HTTP 103.82.246.19:6080 S"
+      - "🇩🇰 HTTP 194.150.110.134:80 S"
+      - "🇮🇩 HTTP 103.82.246.75:6080 S"
+      - "🇲🇽 HTTP 187.172.50.220:999 S"
       - "🇺🇸 HTTP 138.2.217.100:8888 S"
-      - "🇩🇪 HTTP 158.180.35.21:8888 S"
+      - "🇹🇭 HTTP 125.25.167.132:80 S"
+      - "🇲🇽 HTTP 201.163.154.14:999 S"
+      - "🇺🇸 HTTP 104.168.133.113:3128 S"
+      - "🇧🇷 HTTP 186.250.161.33:8090 S"
+      - "🇳🇱 HTTP 141.144.206.124:1080 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
       - "🇺🇸 HTTP 159.65.221.25:80 S"
+      - "🇮🇩 HTTP 163.128.183.71:8818 S"
+      - "🇪🇨 HTTP 190.12.150.244:999 S"
+      - "🇹🇭 HTTP 110.238.113.119:19 S"
+      - "🇮🇩 HTTP 103.156.75.243:3125 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇮🇩 HTTP 103.172.71.165:9191 S"
+      - "🇦🇷 HTTP 187.102.219.34:999 S"
+      - "🇮🇩 HTTP 103.122.67.91:8080 S"
+      - "🇲🇽 HTTP 189.237.5.88:999 S"
+      - "🇵🇭 HTTP 115.147.32.198:8082 S"
+      - "🇮🇩 HTTP 157.15.1.188:8080 S"
+      - "🇦🇷 HTTP 138.121.113.12:8787 S"
+      - "🇮🇩 HTTP 103.84.228.73:8080 S"
+      - "🇬🇧 HTTP 195.5.168.131:8080 S"
+      - "🇨🇴 HTTP 181.78.73.117:8080 S"
+      - "🇮🇩 HTTP 103.189.254.18:8080 S"
+      - "🇸🇾 HTTP 193.43.145.231:8080 S"
+      - "🇰🇭 HTTP 175.100.103.170:1256 S"
+      - "🇰🇪 HTTP 102.0.14.30:8080 S"
+      - "🇷🇺 HTTP 109.172.80.158:443 S"
+      - "🇩🇴 HTTP 190.93.189.142:999 S"
+      - "🇦🇲 HTTP 195.250.92.58:8080 S"
+      - "🇿🇦 HTTP 169.239.85.121:8080 S"
+      - "🇿🇦 HTTP 196.216.132.35:8080 S"
+      - "🇲🇽 HTTP 186.96.160.220:999 S"
+      - "🇮🇩 HTTP 103.189.250.65:8082 S"
+      - "🇮🇩 HTTP 157.66.20.106:8080 S"
+      - "🇪🇬 HTTP 197.164.101.10:1981 S"
+      - "🇬🇧 HTTP 195.5.168.130:8080 S"
+      - "🇵🇭 HTTP 161.49.215.28:10101 S"
+      - "🇨🇴 HTTP 186.96.111.214:999 S"
+      - "🇨🇴 HTTP 181.205.178.179:8080 S"
+      - "🇱🇾 HTTP 154.127.70.1:1976 S"
+      - "🇳🇱 HTTP 194.36.188.167:1983 S"
+      - "🇮🇩 HTTP 103.171.255.114:8080 S"
+      - "🇿🇦 HTTP 196.223.129.21:80 S"
+      - "🇿🇦 HTTP 20.33.10.79:80 S"
+      - "🇹🇭 HTTP 113.53.29.159:80 S"
+      - "🇨🇱 HTTP 177.128.115.198:999 S"
+      - "🇦🇷 HTTP 200.49.99.78:9991 S"
+      - "🇮🇩 HTTP 103.169.188.34:8080 S"
+      - "🇮🇩 HTTP 103.172.42.177:1111 S"
+      - "🇹🇷 HTTP 195.62.50.201:8080 S"
+      - "🇪🇨 HTTP 200.24.154.198:8080 S"
+      - "🇹🇷 HTTP 131.222.213.80:8080 S"
+      - "🇨🇴 HTTP 181.143.42.138:8080 S"
+      - "🇭🇳 HTTP 190.61.37.136:999 S"
+      - "🇨🇱 HTTP 151.241.86.129:999 S"
+      - "🇰🇪 HTTP 102.0.21.22:8080 S"
+      - "🇮🇩 HTTP 110.76.145.118:1111 S"
+      - "🇻🇳 HTTP 14.170.154.193:19132 S"
+      - "🇵🇭 HTTP 122.52.184.149:8082 S"
+      - "🇧🇷 HTTP 190.93.182.102:3128 S"
+      - "🇮🇩 HTTP 157.10.97.91:7000 S"
+      - "🇹🇷 HTTP 185.146.138.164:8080 S"
+      - "🇿🇦 HTTP 102.209.191.10:8080 S"
+      - "🇮🇩 HTTP 154.18.255.25:1111 S"
+      - "🇮🇩 HTTP 103.97.141.85:8080 S"
+      - "🇮🇩 HTTP 103.171.240.170:8090 S"
+      - "🇮🇩 HTTP 163.128.183.92:8818 S"
+      - "🇸🇳 HTTP 196.1.97.198:80 S"
+      - "🇻🇳 HTTP 113.160.235.248:19132 S"
+      - "🇰🇪 HTTP 102.213.179.113:8080 S"
+      - "🇮🇩 HTTP 103.120.76.54:8080 S"
+      - "🇸🇳 HTTP 154.65.39.8:80 S"
+      - "🇨🇱 HTTP 152.230.215.123:80 S"
+      - "🇮🇩 HTTP 121.101.129.101:3128 S"
+      - "🇧🇩 HTTP 103.174.23.104:8092 S"
+      - "🇧🇷 HTTP 179.184.163.133:44443 S"
+      - "🇮🇩 HTTP 103.19.56.68:8080 S"
+      - "🇧🇩 HTTP 123.0.18.20:1452 S"
+      - "🇮🇩 HTTP 103.166.254.220:3124 S"
+      - "🇮🇩 HTTP 103.171.149.241:8080 S"
+      - "🇮🇩 HTTP 144.79.241.243:3128 S"
+      - "🇻🇪 HTTP 161.22.39.97:999 S"
   - name: ♻️ AUTO
     type: url-test
     proxies:
+      - "🇺🇸 HTTP 18.217.248.118:8158 F"
+      - "🇺🇸 HTTP 18.222.231.188:27161 F"
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇺🇸 HTTP 18.224.94.46:10366 F"
+      - "🇺🇸 HTTP 18.222.28.236:25805 F"
+      - "🇺🇸 HTTP 18.217.248.118:40373 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 12.50.107.222:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇫🇷 HTTP 109.199.119.160:80 F"
+      - "🇺🇸 HTTP 198.199.86.11:3128 F"
+      - "🇺🇸 HTTP 198.199.86.11:8080 F"
+      - "🇺🇸 HTTP 191.101.1.116:80 F"
+      - "🇺🇸 HTTP 20.98.234.24:8080 F"
+      - "🇺🇸 HTTP 138.68.60.8:80 F"
+      - "🇲🇽 HTTP 103.88.234.239:40011 F"
+      - "🇬🇧 HTTP 134.209.29.120:80 F"
+      - "🇬🇧 HTTP 134.209.29.120:3128 F"
       - "🇨🇱 HTTP 170.239.84.103:3128 F"
-      - "🇳🇱 HTTP 145.220.227.67:8080 F"
-      - "🇨🇴 HTTP 181.143.237.211:8085 F"
-      - "🇩🇪 HTTP 161.35.70.249:3128 F"
+      - "🇧🇷 HTTP 18.231.126.121:14283 F"
       - "🇩🇪 HTTP 139.162.185.210:3128 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
-      - "🇬🇧 HTTP 134.209.29.120:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
+      - "🇩🇪 HTTP 161.35.70.249:8080 F"
+      - "🇨🇴 HTTP 181.143.237.211:8085 F"
+      - "🇦🇹 HTTP 194.182.187.78:3128 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
-      - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇯🇵 HTTP 139.162.78.109:8080 F"
-      - "🇦🇹 HTTP 159.195.246.123:3128 M"
+      - "🇮🇳 HTTP 13.233.172.115:8636 F"
+      - "🇮🇳 HTTP 13.233.172.115:54885 F"
+      - "🇮🇳 HTTP 13.233.172.115:20940 F"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇨🇳 HTTP 115.239.234.43:7302 M"
+      - "🇩🇪 HTTP 116.203.139.209:5678 M"
+      - "🇻🇪 HTTP 161.22.37.18:999 M"
+      - "🇬🇧 HTTP 172.236.22.88:8118 M"
+      - "🇪🇬 HTTP 197.164.101.14:1981 M"
       - "🇭🇰 HTTP 154.12.60.109:3128 M"
       - "🇮🇳 HTTP 139.59.1.14:80 M"
-      - "🇸🇬 HTTP 128.199.202.122:8080 M"
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-      - "🇭🇰 HTTP 176.111.37.5:39811 M"
-      - "🇮🇳 HTTP 151.185.58.17:80 M"
-      - "🇺🇸 HTTP 153.72.68.0:8081 M"
-      - "🇩🇪 HTTP 104.238.176.200:10808 M"
-      - "🇻🇳 HTTP 103.28.37.131:3128 M"
+      - "🇮🇳 HTTP 103.231.78.36:80 M"
       - "🇯🇵 HTTP 133.18.234.13:80 M"
-      - "🇮🇩 HTTP 103.165.41.114:3128 M"
-      - "🇩🇪 HTTP 128.140.113.110:4145 S"
-      - "🇮🇩 HTTP 149.129.226.9:41 S"
-      - "🇮🇩 HTTP 149.129.255.179:1080 S"
-      - "🇮🇩 HTTP 149.129.226.9:3128 S"
-      - "🇮🇩 HTTP 149.129.255.179:8081 S"
-      - "🇺🇸 HTTP 179.253.72.49:1080 S"
+      - "🇸🇬 HTTP 128.199.202.122:8080 M"
+      - "🇨🇲 HTTP 102.244.78.61:8084 M"
+      - "🇩🇪 HTTP 104.238.176.200:10808 M"
+      - "🇺🇸 HTTP 143.42.121.126:3086 M"
+      - "🇭🇰 HTTP 176.111.37.5:39811 M"
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇹🇭 HTTP 161.246.52.56:3128 M"
+      - "🇻🇳 HTTP 160.22.74.10:1080 M"
+      - "🇮🇳 HTTP 20.235.56.94:8080 M"
+      - "🇮🇳 HTTP 151.185.58.17:80 M"
+      - "🇿🇼 HTTP 197.221.249.196:80 M"
+      - "🇿🇼 HTTP 197.221.240.178:80 M"
+      - "🇿🇼 HTTP 197.221.234.149:80 M"
+      - "🇿🇼 HTTP 197.221.235.122:80 M"
+      - "🇿🇼 HTTP 197.221.237.248:80 M"
+      - "🇸🇬 HTTP 139.59.103.183:80 M"
+      - "🇮🇳 HTTP 18.61.230.250:24185 M"
+      - "🇮🇳 HTTP 18.61.230.250:4372 M"
+      - "🇨🇴 HTTP 181.119.84.221:8080 M"
+      - "🇮🇩 HTTP 163.47.25.78:8080 M"
+      - "🇪🇨 HTTP 177.234.217.91:999 M"
+      - "🇷🇺 HTTP 185.76.242.207:80 M"
+      - "🇯🇵 HTTP 140.227.61.201:3128 M"
+      - "🇷🇺 HTTP 188.127.227.240:3129 M"
+      - "🇪🇸 HTTP 195.114.209.50:80 M"
+      - "🇧🇷 HTTP 191.252.195.73:80 M"
+      - "🇻🇳 HTTP 117.6.249.98:8080 M"
+      - "🇮🇩 HTTP 163.128.183.221:8818 M"
+      - "🇮🇩 HTTP 163.223.78.163:8080 M"
+      - "🇮🇩 HTTP 103.165.156.134:8888 M"
+      - "🇮🇩 HTTP 160.22.205.55:7777 S"
+      - "🇮🇩 HTTP 160.22.134.77:1111 S"
+      - "🇮🇩 HTTP 163.223.117.201:7777 S"
+      - "🇦🇷 HTTP 190.123.83.137:999 S"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+      - "🇺🇸 HTTP 129.153.97.250:9443 S"
+      - "🇹🇼 HTTP 114.34.145.135:8080 S"
+      - "🇮🇩 HTTP 149.129.255.179:8080 S"
+      - "🇮🇩 HTTP 149.129.226.9:9080 S"
+      - "🇮🇩 HTTP 149.129.226.9:4145 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇮🇩 HTTP 149.129.226.9:69 S"
+      - "🇧🇩 HTTP 161.248.56.240:3128 S"
+      - "🇮🇩 HTTP 149.129.255.179:9091 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇮🇩 HTTP 149.129.255.179:10443 S"
+      - "🇨🇳 HTTP 121.43.154.123:6379 S"
+      - "🇰🇪 HTTP 197.248.193.143:8080 S"
+      - "🇻🇪 HTTP 200.59.191.27:999 S"
+      - "🇧🇩 HTTP 163.128.210.86:8080 S"
       - "🇫🇷 HTTP 173.212.207.102:1214 S"
-      - "🇹🇭 HTTP 1.10.226.85:8080 S"
+      - "🇦🇷 HTTP 200.70.35.2:8080 S"
+      - "🇷🇺 HTTP 2.59.43.253:22222 S"
+      - "🇮🇩 HTTP 103.165.41.114:3128 S"
+      - "🇮🇩 HTTP 103.189.117.49:1111 S"
+      - "🇧🇷 HTTP 201.182.204.18:9999 S"
+      - "🇻🇪 HTTP 138.59.11.48:999 S"
+      - "🇮🇩 HTTP 165.99.86.255:8181 S"
+      - "🇮🇩 HTTP 198.15.30.50:8080 S"
+      - "🇲🇽 HTTP 187.188.169.140:999 S"
+      - "🇮🇩 HTTP 103.227.187.3:6090 S"
+      - "🇺🇦 HTTP 195.34.91.67:8080 S"
+      - "🇨🇳 HTTP 134.175.156.147:8888 S"
+      - "🇻🇳 HTTP 14.225.240.23:8562 S"
+      - "🇪🇨 HTTP 177.234.217.83:999 S"
+      - "🇸🇳 HTTP 196.1.93.16:80 S"
+      - "🇵🇭 HTTP 124.83.126.61:8085 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇻🇪 HTTP 189.127.167.136:8080 S"
+      - "🇵🇭 HTTP 180.190.76.153:8082 S"
+      - "🇮🇩 HTTP 160.187.174.239:8080 S"
+      - "🇸🇪 HTTP 194.14.207.87:8001 S"
+      - "🇺🇸 HTTP 162.240.19.30:80 S"
+      - "🇨🇴 HTTP 181.119.84.220:8080 S"
+      - "🇮🇩 HTTP 103.82.246.19:6080 S"
+      - "🇩🇰 HTTP 194.150.110.134:80 S"
+      - "🇮🇩 HTTP 103.82.246.75:6080 S"
+      - "🇲🇽 HTTP 187.172.50.220:999 S"
       - "🇺🇸 HTTP 138.2.217.100:8888 S"
-      - "🇩🇪 HTTP 158.180.35.21:8888 S"
+      - "🇹🇭 HTTP 125.25.167.132:80 S"
+      - "🇲🇽 HTTP 201.163.154.14:999 S"
+      - "🇺🇸 HTTP 104.168.133.113:3128 S"
+      - "🇧🇷 HTTP 186.250.161.33:8090 S"
+      - "🇳🇱 HTTP 141.144.206.124:1080 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
       - "🇺🇸 HTTP 159.65.221.25:80 S"
+      - "🇮🇩 HTTP 163.128.183.71:8818 S"
+      - "🇪🇨 HTTP 190.12.150.244:999 S"
+      - "🇹🇭 HTTP 110.238.113.119:19 S"
+      - "🇮🇩 HTTP 103.156.75.243:3125 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇮🇩 HTTP 103.172.71.165:9191 S"
+      - "🇦🇷 HTTP 187.102.219.34:999 S"
+      - "🇮🇩 HTTP 103.122.67.91:8080 S"
+      - "🇲🇽 HTTP 189.237.5.88:999 S"
+      - "🇵🇭 HTTP 115.147.32.198:8082 S"
+      - "🇮🇩 HTTP 157.15.1.188:8080 S"
+      - "🇦🇷 HTTP 138.121.113.12:8787 S"
+      - "🇮🇩 HTTP 103.84.228.73:8080 S"
+      - "🇬🇧 HTTP 195.5.168.131:8080 S"
+      - "🇨🇴 HTTP 181.78.73.117:8080 S"
+      - "🇮🇩 HTTP 103.189.254.18:8080 S"
+      - "🇸🇾 HTTP 193.43.145.231:8080 S"
+      - "🇰🇭 HTTP 175.100.103.170:1256 S"
+      - "🇰🇪 HTTP 102.0.14.30:8080 S"
+      - "🇷🇺 HTTP 109.172.80.158:443 S"
+      - "🇩🇴 HTTP 190.93.189.142:999 S"
+      - "🇦🇲 HTTP 195.250.92.58:8080 S"
+      - "🇿🇦 HTTP 169.239.85.121:8080 S"
+      - "🇿🇦 HTTP 196.216.132.35:8080 S"
+      - "🇲🇽 HTTP 186.96.160.220:999 S"
+      - "🇮🇩 HTTP 103.189.250.65:8082 S"
+      - "🇮🇩 HTTP 157.66.20.106:8080 S"
+      - "🇪🇬 HTTP 197.164.101.10:1981 S"
+      - "🇬🇧 HTTP 195.5.168.130:8080 S"
+      - "🇵🇭 HTTP 161.49.215.28:10101 S"
+      - "🇨🇴 HTTP 186.96.111.214:999 S"
+      - "🇨🇴 HTTP 181.205.178.179:8080 S"
+      - "🇱🇾 HTTP 154.127.70.1:1976 S"
+      - "🇳🇱 HTTP 194.36.188.167:1983 S"
+      - "🇮🇩 HTTP 103.171.255.114:8080 S"
+      - "🇿🇦 HTTP 196.223.129.21:80 S"
+      - "🇿🇦 HTTP 20.33.10.79:80 S"
+      - "🇹🇭 HTTP 113.53.29.159:80 S"
+      - "🇨🇱 HTTP 177.128.115.198:999 S"
+      - "🇦🇷 HTTP 200.49.99.78:9991 S"
+      - "🇮🇩 HTTP 103.169.188.34:8080 S"
+      - "🇮🇩 HTTP 103.172.42.177:1111 S"
+      - "🇹🇷 HTTP 195.62.50.201:8080 S"
+      - "🇪🇨 HTTP 200.24.154.198:8080 S"
+      - "🇹🇷 HTTP 131.222.213.80:8080 S"
+      - "🇨🇴 HTTP 181.143.42.138:8080 S"
+      - "🇭🇳 HTTP 190.61.37.136:999 S"
+      - "🇨🇱 HTTP 151.241.86.129:999 S"
+      - "🇰🇪 HTTP 102.0.21.22:8080 S"
+      - "🇮🇩 HTTP 110.76.145.118:1111 S"
+      - "🇻🇳 HTTP 14.170.154.193:19132 S"
+      - "🇵🇭 HTTP 122.52.184.149:8082 S"
+      - "🇧🇷 HTTP 190.93.182.102:3128 S"
+      - "🇮🇩 HTTP 157.10.97.91:7000 S"
+      - "🇹🇷 HTTP 185.146.138.164:8080 S"
+      - "🇿🇦 HTTP 102.209.191.10:8080 S"
+      - "🇮🇩 HTTP 154.18.255.25:1111 S"
+      - "🇮🇩 HTTP 103.97.141.85:8080 S"
+      - "🇮🇩 HTTP 103.171.240.170:8090 S"
+      - "🇮🇩 HTTP 163.128.183.92:8818 S"
+      - "🇸🇳 HTTP 196.1.97.198:80 S"
+      - "🇻🇳 HTTP 113.160.235.248:19132 S"
+      - "🇰🇪 HTTP 102.213.179.113:8080 S"
+      - "🇮🇩 HTTP 103.120.76.54:8080 S"
+      - "🇸🇳 HTTP 154.65.39.8:80 S"
+      - "🇨🇱 HTTP 152.230.215.123:80 S"
+      - "🇮🇩 HTTP 121.101.129.101:3128 S"
+      - "🇧🇩 HTTP 103.174.23.104:8092 S"
+      - "🇧🇷 HTTP 179.184.163.133:44443 S"
+      - "🇮🇩 HTTP 103.19.56.68:8080 S"
+      - "🇧🇩 HTTP 123.0.18.20:1452 S"
+      - "🇮🇩 HTTP 103.166.254.220:3124 S"
+      - "🇮🇩 HTTP 103.171.149.241:8080 S"
+      - "🇮🇩 HTTP 144.79.241.243:3128 S"
+      - "🇻🇪 HTTP 161.22.39.97:999 S"
     url: "http://www.gstatic.com/generate_204"
     interval: 300
   - name: 📦 HTTP
     type: select
     proxies:
+      - "🇺🇸 HTTP 18.217.248.118:8158 F"
+      - "🇺🇸 HTTP 18.222.231.188:27161 F"
       - "🇨🇦 HTTP 159.203.61.169:3128 F"
+      - "🇺🇸 HTTP 18.224.94.46:10366 F"
+      - "🇺🇸 HTTP 18.222.28.236:25805 F"
+      - "🇺🇸 HTTP 18.217.248.118:40373 F"
       - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 12.50.107.222:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇫🇷 HTTP 109.199.119.160:80 F"
+      - "🇺🇸 HTTP 198.199.86.11:3128 F"
+      - "🇺🇸 HTTP 198.199.86.11:8080 F"
+      - "🇺🇸 HTTP 191.101.1.116:80 F"
+      - "🇺🇸 HTTP 20.98.234.24:8080 F"
+      - "🇺🇸 HTTP 138.68.60.8:80 F"
+      - "🇲🇽 HTTP 103.88.234.239:40011 F"
+      - "🇬🇧 HTTP 134.209.29.120:80 F"
+      - "🇬🇧 HTTP 134.209.29.120:3128 F"
       - "🇨🇱 HTTP 170.239.84.103:3128 F"
-      - "🇳🇱 HTTP 145.220.227.67:8080 F"
-      - "🇨🇴 HTTP 181.143.237.211:8085 F"
-      - "🇩🇪 HTTP 161.35.70.249:3128 F"
+      - "🇧🇷 HTTP 18.231.126.121:14283 F"
       - "🇩🇪 HTTP 139.162.185.210:3128 F"
       - "🇭🇰 HTTP 16.163.88.228:80 F"
-      - "🇬🇧 HTTP 134.209.29.120:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
+      - "🇩🇪 HTTP 161.35.70.249:8080 F"
+      - "🇨🇴 HTTP 181.143.237.211:8085 F"
+      - "🇦🇹 HTTP 194.182.187.78:3128 F"
       - "🇸🇬 HTTP 165.154.236.214:80 F"
-      - "🇨🇳 HTTP 115.239.234.43:7302 F"
-      - "🇯🇵 HTTP 139.162.78.109:8080 F"
-      - "🇦🇹 HTTP 159.195.246.123:3128 M"
+      - "🇮🇳 HTTP 13.233.172.115:8636 F"
+      - "🇮🇳 HTTP 13.233.172.115:54885 F"
+      - "🇮🇳 HTTP 13.233.172.115:20940 F"
+      - "🇯🇵 HTTP 139.162.78.109:3128 F"
+      - "🇨🇳 HTTP 115.239.234.43:7302 M"
+      - "🇩🇪 HTTP 116.203.139.209:5678 M"
+      - "🇻🇪 HTTP 161.22.37.18:999 M"
+      - "🇬🇧 HTTP 172.236.22.88:8118 M"
+      - "🇪🇬 HTTP 197.164.101.14:1981 M"
       - "🇭🇰 HTTP 154.12.60.109:3128 M"
       - "🇮🇳 HTTP 139.59.1.14:80 M"
-      - "🇸🇬 HTTP 128.199.202.122:8080 M"
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-      - "🇭🇰 HTTP 176.111.37.5:39811 M"
-      - "🇮🇳 HTTP 151.185.58.17:80 M"
-      - "🇺🇸 HTTP 153.72.68.0:8081 M"
-      - "🇩🇪 HTTP 104.238.176.200:10808 M"
-      - "🇻🇳 HTTP 103.28.37.131:3128 M"
+      - "🇮🇳 HTTP 103.231.78.36:80 M"
       - "🇯🇵 HTTP 133.18.234.13:80 M"
-      - "🇮🇩 HTTP 103.165.41.114:3128 M"
-      - "🇩🇪 HTTP 128.140.113.110:4145 S"
-      - "🇮🇩 HTTP 149.129.226.9:41 S"
-      - "🇮🇩 HTTP 149.129.255.179:1080 S"
-      - "🇮🇩 HTTP 149.129.226.9:3128 S"
-      - "🇮🇩 HTTP 149.129.255.179:8081 S"
-      - "🇺🇸 HTTP 179.253.72.49:1080 S"
-      - "🇫🇷 HTTP 173.212.207.102:1214 S"
-      - "🇹🇭 HTTP 1.10.226.85:8080 S"
-      - "🇺🇸 HTTP 138.2.217.100:8888 S"
-      - "🇩🇪 HTTP 158.180.35.21:8888 S"
-      - "🇺🇸 HTTP 159.65.221.25:80 S"
-  - name: 🇺🇸 US
-    type: select
-    proxies:
-      - "🇺🇸 HTTP 137.66.1.45:80 F"
-      - "🇺🇸 HTTP 12.50.107.222:80 F"
-      - "🇺🇸 HTTP 138.68.60.8:3128 F"
-      - "🇺🇸 HTTP 153.72.68.0:8081 M"
-      - "🇺🇸 HTTP 179.253.72.49:1080 S"
-      - "🇺🇸 HTTP 138.2.217.100:8888 S"
-      - "🇺🇸 HTTP 159.65.221.25:80 S"
-  - name: 🇩🇪 DE
-    type: select
-    proxies:
-      - "🇩🇪 HTTP 161.35.70.249:3128 F"
-      - "🇩🇪 HTTP 139.162.185.210:3128 F"
+      - "🇸🇬 HTTP 128.199.202.122:8080 M"
+      - "🇨🇲 HTTP 102.244.78.61:8084 M"
       - "🇩🇪 HTTP 104.238.176.200:10808 M"
-      - "🇩🇪 HTTP 128.140.113.110:4145 S"
-      - "🇩🇪 HTTP 158.180.35.21:8888 S"
+      - "🇺🇸 HTTP 143.42.121.126:3086 M"
+      - "🇭🇰 HTTP 176.111.37.5:39811 M"
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇹🇭 HTTP 161.246.52.56:3128 M"
+      - "🇻🇳 HTTP 160.22.74.10:1080 M"
+      - "🇮🇳 HTTP 20.235.56.94:8080 M"
+      - "🇮🇳 HTTP 151.185.58.17:80 M"
+      - "🇿🇼 HTTP 197.221.249.196:80 M"
+      - "🇿🇼 HTTP 197.221.240.178:80 M"
+      - "🇿🇼 HTTP 197.221.234.149:80 M"
+      - "🇿🇼 HTTP 197.221.235.122:80 M"
+      - "🇿🇼 HTTP 197.221.237.248:80 M"
+      - "🇸🇬 HTTP 139.59.103.183:80 M"
+      - "🇮🇳 HTTP 18.61.230.250:24185 M"
+      - "🇮🇳 HTTP 18.61.230.250:4372 M"
+      - "🇨🇴 HTTP 181.119.84.221:8080 M"
+      - "🇮🇩 HTTP 163.47.25.78:8080 M"
+      - "🇪🇨 HTTP 177.234.217.91:999 M"
+      - "🇷🇺 HTTP 185.76.242.207:80 M"
+      - "🇯🇵 HTTP 140.227.61.201:3128 M"
+      - "🇷🇺 HTTP 188.127.227.240:3129 M"
+      - "🇪🇸 HTTP 195.114.209.50:80 M"
+      - "🇧🇷 HTTP 191.252.195.73:80 M"
+      - "🇻🇳 HTTP 117.6.249.98:8080 M"
+      - "🇮🇩 HTTP 163.128.183.221:8818 M"
+      - "🇮🇩 HTTP 163.223.78.163:8080 M"
+      - "🇮🇩 HTTP 103.165.156.134:8888 M"
+      - "🇮🇩 HTTP 160.22.205.55:7777 S"
+      - "🇮🇩 HTTP 160.22.134.77:1111 S"
+      - "🇮🇩 HTTP 163.223.117.201:7777 S"
+      - "🇦🇷 HTTP 190.123.83.137:999 S"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+      - "🇺🇸 HTTP 129.153.97.250:9443 S"
+      - "🇹🇼 HTTP 114.34.145.135:8080 S"
+      - "🇮🇩 HTTP 149.129.255.179:8080 S"
+      - "🇮🇩 HTTP 149.129.226.9:9080 S"
+      - "🇮🇩 HTTP 149.129.226.9:4145 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇮🇩 HTTP 149.129.226.9:69 S"
+      - "🇧🇩 HTTP 161.248.56.240:3128 S"
+      - "🇮🇩 HTTP 149.129.255.179:9091 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇮🇩 HTTP 149.129.255.179:10443 S"
+      - "🇨🇳 HTTP 121.43.154.123:6379 S"
+      - "🇰🇪 HTTP 197.248.193.143:8080 S"
+      - "🇻🇪 HTTP 200.59.191.27:999 S"
+      - "🇧🇩 HTTP 163.128.210.86:8080 S"
+      - "🇫🇷 HTTP 173.212.207.102:1214 S"
+      - "🇦🇷 HTTP 200.70.35.2:8080 S"
+      - "🇷🇺 HTTP 2.59.43.253:22222 S"
+      - "🇮🇩 HTTP 103.165.41.114:3128 S"
+      - "🇮🇩 HTTP 103.189.117.49:1111 S"
+      - "🇧🇷 HTTP 201.182.204.18:9999 S"
+      - "🇻🇪 HTTP 138.59.11.48:999 S"
+      - "🇮🇩 HTTP 165.99.86.255:8181 S"
+      - "🇮🇩 HTTP 198.15.30.50:8080 S"
+      - "🇲🇽 HTTP 187.188.169.140:999 S"
+      - "🇮🇩 HTTP 103.227.187.3:6090 S"
+      - "🇺🇦 HTTP 195.34.91.67:8080 S"
+      - "🇨🇳 HTTP 134.175.156.147:8888 S"
+      - "🇻🇳 HTTP 14.225.240.23:8562 S"
+      - "🇪🇨 HTTP 177.234.217.83:999 S"
+      - "🇸🇳 HTTP 196.1.93.16:80 S"
+      - "🇵🇭 HTTP 124.83.126.61:8085 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇻🇪 HTTP 189.127.167.136:8080 S"
+      - "🇵🇭 HTTP 180.190.76.153:8082 S"
+      - "🇮🇩 HTTP 160.187.174.239:8080 S"
+      - "🇸🇪 HTTP 194.14.207.87:8001 S"
+      - "🇺🇸 HTTP 162.240.19.30:80 S"
+      - "🇨🇴 HTTP 181.119.84.220:8080 S"
+      - "🇮🇩 HTTP 103.82.246.19:6080 S"
+      - "🇩🇰 HTTP 194.150.110.134:80 S"
+      - "🇮🇩 HTTP 103.82.246.75:6080 S"
+      - "🇲🇽 HTTP 187.172.50.220:999 S"
+      - "🇺🇸 HTTP 138.2.217.100:8888 S"
+      - "🇹🇭 HTTP 125.25.167.132:80 S"
+      - "🇲🇽 HTTP 201.163.154.14:999 S"
+      - "🇺🇸 HTTP 104.168.133.113:3128 S"
+      - "🇧🇷 HTTP 186.250.161.33:8090 S"
+      - "🇳🇱 HTTP 141.144.206.124:1080 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
+      - "🇺🇸 HTTP 159.65.221.25:80 S"
+      - "🇮🇩 HTTP 163.128.183.71:8818 S"
+      - "🇪🇨 HTTP 190.12.150.244:999 S"
+      - "🇹🇭 HTTP 110.238.113.119:19 S"
+      - "🇮🇩 HTTP 103.156.75.243:3125 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇮🇩 HTTP 103.172.71.165:9191 S"
+      - "🇦🇷 HTTP 187.102.219.34:999 S"
+      - "🇮🇩 HTTP 103.122.67.91:8080 S"
+      - "🇲🇽 HTTP 189.237.5.88:999 S"
+      - "🇵🇭 HTTP 115.147.32.198:8082 S"
+      - "🇮🇩 HTTP 157.15.1.188:8080 S"
+      - "🇦🇷 HTTP 138.121.113.12:8787 S"
+      - "🇮🇩 HTTP 103.84.228.73:8080 S"
+      - "🇬🇧 HTTP 195.5.168.131:8080 S"
+      - "🇨🇴 HTTP 181.78.73.117:8080 S"
+      - "🇮🇩 HTTP 103.189.254.18:8080 S"
+      - "🇸🇾 HTTP 193.43.145.231:8080 S"
+      - "🇰🇭 HTTP 175.100.103.170:1256 S"
+      - "🇰🇪 HTTP 102.0.14.30:8080 S"
+      - "🇷🇺 HTTP 109.172.80.158:443 S"
+      - "🇩🇴 HTTP 190.93.189.142:999 S"
+      - "🇦🇲 HTTP 195.250.92.58:8080 S"
+      - "🇿🇦 HTTP 169.239.85.121:8080 S"
+      - "🇿🇦 HTTP 196.216.132.35:8080 S"
+      - "🇲🇽 HTTP 186.96.160.220:999 S"
+      - "🇮🇩 HTTP 103.189.250.65:8082 S"
+      - "🇮🇩 HTTP 157.66.20.106:8080 S"
+      - "🇪🇬 HTTP 197.164.101.10:1981 S"
+      - "🇬🇧 HTTP 195.5.168.130:8080 S"
+      - "🇵🇭 HTTP 161.49.215.28:10101 S"
+      - "🇨🇴 HTTP 186.96.111.214:999 S"
+      - "🇨🇴 HTTP 181.205.178.179:8080 S"
+      - "🇱🇾 HTTP 154.127.70.1:1976 S"
+      - "🇳🇱 HTTP 194.36.188.167:1983 S"
+      - "🇮🇩 HTTP 103.171.255.114:8080 S"
+      - "🇿🇦 HTTP 196.223.129.21:80 S"
+      - "🇿🇦 HTTP 20.33.10.79:80 S"
+      - "🇹🇭 HTTP 113.53.29.159:80 S"
+      - "🇨🇱 HTTP 177.128.115.198:999 S"
+      - "🇦🇷 HTTP 200.49.99.78:9991 S"
+      - "🇮🇩 HTTP 103.169.188.34:8080 S"
+      - "🇮🇩 HTTP 103.172.42.177:1111 S"
+      - "🇹🇷 HTTP 195.62.50.201:8080 S"
+      - "🇪🇨 HTTP 200.24.154.198:8080 S"
+      - "🇹🇷 HTTP 131.222.213.80:8080 S"
+      - "🇨🇴 HTTP 181.143.42.138:8080 S"
+      - "🇭🇳 HTTP 190.61.37.136:999 S"
+      - "🇨🇱 HTTP 151.241.86.129:999 S"
+      - "🇰🇪 HTTP 102.0.21.22:8080 S"
+      - "🇮🇩 HTTP 110.76.145.118:1111 S"
+      - "🇻🇳 HTTP 14.170.154.193:19132 S"
+      - "🇵🇭 HTTP 122.52.184.149:8082 S"
+      - "🇧🇷 HTTP 190.93.182.102:3128 S"
+      - "🇮🇩 HTTP 157.10.97.91:7000 S"
+      - "🇹🇷 HTTP 185.146.138.164:8080 S"
+      - "🇿🇦 HTTP 102.209.191.10:8080 S"
+      - "🇮🇩 HTTP 154.18.255.25:1111 S"
+      - "🇮🇩 HTTP 103.97.141.85:8080 S"
+      - "🇮🇩 HTTP 103.171.240.170:8090 S"
+      - "🇮🇩 HTTP 163.128.183.92:8818 S"
+      - "🇸🇳 HTTP 196.1.97.198:80 S"
+      - "🇻🇳 HTTP 113.160.235.248:19132 S"
+      - "🇰🇪 HTTP 102.213.179.113:8080 S"
+      - "🇮🇩 HTTP 103.120.76.54:8080 S"
+      - "🇸🇳 HTTP 154.65.39.8:80 S"
+      - "🇨🇱 HTTP 152.230.215.123:80 S"
+      - "🇮🇩 HTTP 121.101.129.101:3128 S"
+      - "🇧🇩 HTTP 103.174.23.104:8092 S"
+      - "🇧🇷 HTTP 179.184.163.133:44443 S"
+      - "🇮🇩 HTTP 103.19.56.68:8080 S"
+      - "🇧🇩 HTTP 123.0.18.20:1452 S"
+      - "🇮🇩 HTTP 103.166.254.220:3124 S"
+      - "🇮🇩 HTTP 103.171.149.241:8080 S"
+      - "🇮🇩 HTTP 144.79.241.243:3128 S"
+      - "🇻🇪 HTTP 161.22.39.97:999 S"
   - name: 🇮🇩 ID
     type: select
     proxies:
-      - "🇮🇩 HTTP 103.165.41.114:3128 M"
-      - "🇮🇩 HTTP 149.129.226.9:41 S"
-      - "🇮🇩 HTTP 149.129.255.179:1080 S"
-      - "🇮🇩 HTTP 149.129.226.9:3128 S"
-      - "🇮🇩 HTTP 149.129.255.179:8081 S"
-  - name: 🇨🇲 CM
+      - "🇮🇩 HTTP 103.65.237.92:5678 M"
+      - "🇮🇩 HTTP 163.47.25.78:8080 M"
+      - "🇮🇩 HTTP 163.128.183.221:8818 M"
+      - "🇮🇩 HTTP 163.223.78.163:8080 M"
+      - "🇮🇩 HTTP 103.165.156.134:8888 M"
+      - "🇮🇩 HTTP 160.22.205.55:7777 S"
+      - "🇮🇩 HTTP 160.22.134.77:1111 S"
+      - "🇮🇩 HTTP 163.223.117.201:7777 S"
+      - "🇮🇩 HTTP 149.129.255.179:8080 S"
+      - "🇮🇩 HTTP 149.129.226.9:9080 S"
+      - "🇮🇩 HTTP 149.129.226.9:4145 S"
+      - "🇮🇩 HTTP 149.129.255.179:8443 S"
+      - "🇮🇩 HTTP 149.129.226.9:32768 S"
+      - "🇮🇩 HTTP 149.129.226.9:69 S"
+      - "🇮🇩 HTTP 149.129.255.179:9091 S"
+      - "🇮🇩 HTTP 149.129.226.9:100 S"
+      - "🇮🇩 HTTP 149.129.255.179:10443 S"
+      - "🇮🇩 HTTP 103.165.41.114:3128 S"
+      - "🇮🇩 HTTP 103.189.117.49:1111 S"
+      - "🇮🇩 HTTP 165.99.86.255:8181 S"
+      - "🇮🇩 HTTP 198.15.30.50:8080 S"
+      - "🇮🇩 HTTP 103.227.187.3:6090 S"
+      - "🇮🇩 HTTP 160.187.174.239:8080 S"
+      - "🇮🇩 HTTP 103.82.246.19:6080 S"
+      - "🇮🇩 HTTP 103.82.246.75:6080 S"
+      - "🇮🇩 HTTP 163.128.183.71:8818 S"
+      - "🇮🇩 HTTP 103.156.75.243:3125 S"
+      - "🇮🇩 HTTP 103.172.71.165:9191 S"
+      - "🇮🇩 HTTP 103.122.67.91:8080 S"
+      - "🇮🇩 HTTP 157.15.1.188:8080 S"
+      - "🇮🇩 HTTP 103.84.228.73:8080 S"
+      - "🇮🇩 HTTP 103.189.254.18:8080 S"
+      - "🇮🇩 HTTP 103.189.250.65:8082 S"
+      - "🇮🇩 HTTP 157.66.20.106:8080 S"
+      - "🇮🇩 HTTP 103.171.255.114:8080 S"
+      - "🇮🇩 HTTP 103.169.188.34:8080 S"
+      - "🇮🇩 HTTP 103.172.42.177:1111 S"
+      - "🇮🇩 HTTP 110.76.145.118:1111 S"
+      - "🇮🇩 HTTP 157.10.97.91:7000 S"
+      - "🇮🇩 HTTP 154.18.255.25:1111 S"
+      - "🇮🇩 HTTP 103.97.141.85:8080 S"
+      - "🇮🇩 HTTP 103.171.240.170:8090 S"
+      - "🇮🇩 HTTP 163.128.183.92:8818 S"
+      - "🇮🇩 HTTP 103.120.76.54:8080 S"
+      - "🇮🇩 HTTP 121.101.129.101:3128 S"
+      - "🇮🇩 HTTP 103.19.56.68:8080 S"
+      - "🇮🇩 HTTP 103.166.254.220:3124 S"
+      - "🇮🇩 HTTP 103.171.149.241:8080 S"
+      - "🇮🇩 HTTP 144.79.241.243:3128 S"
+  - name: 🇺🇸 US
     type: select
     proxies:
-      - "🇨🇲 HTTP 102.244.78.61:8082 M"
-      - "🇨🇲 HTTP 102.244.78.61:8089 M"
-      - "🇨🇲 HTTP 102.244.78.61:8090 M"
-      - "🇨🇲 HTTP 102.244.78.61:8084 M"
-  - name: 🇭🇰 HK
+      - "🇺🇸 HTTP 18.217.248.118:8158 F"
+      - "🇺🇸 HTTP 18.222.231.188:27161 F"
+      - "🇺🇸 HTTP 18.224.94.46:10366 F"
+      - "🇺🇸 HTTP 18.222.28.236:25805 F"
+      - "🇺🇸 HTTP 18.217.248.118:40373 F"
+      - "🇺🇸 HTTP 137.66.1.45:80 F"
+      - "🇺🇸 HTTP 198.199.86.11:3128 F"
+      - "🇺🇸 HTTP 198.199.86.11:8080 F"
+      - "🇺🇸 HTTP 191.101.1.116:80 F"
+      - "🇺🇸 HTTP 20.98.234.24:8080 F"
+      - "🇺🇸 HTTP 138.68.60.8:80 F"
+      - "🇺🇸 HTTP 143.42.121.126:3086 M"
+      - "🇺🇸 HTTP 129.153.97.250:9443 S"
+      - "🇺🇸 HTTP 162.240.19.30:80 S"
+      - "🇺🇸 HTTP 138.2.217.100:8888 S"
+      - "🇺🇸 HTTP 104.168.133.113:3128 S"
+      - "🇺🇸 HTTP 138.68.235.51:80 S"
+      - "🇺🇸 HTTP 159.65.221.25:80 S"
+  - name: 🇮🇳 IN
     type: select
     proxies:
-      - "🇭🇰 HTTP 16.163.88.228:80 F"
-      - "🇭🇰 HTTP 154.12.60.109:3128 M"
-      - "🇭🇰 HTTP 176.111.37.5:39811 M"
-  - name: 🇫🇷 FR
+      - "🇮🇳 HTTP 13.233.172.115:8636 F"
+      - "🇮🇳 HTTP 13.233.172.115:54885 F"
+      - "🇮🇳 HTTP 13.233.172.115:20940 F"
+      - "🇮🇳 HTTP 139.59.1.14:80 M"
+      - "🇮🇳 HTTP 103.231.78.36:80 M"
+      - "🇮🇳 HTTP 20.235.56.94:8080 M"
+      - "🇮🇳 HTTP 151.185.58.17:80 M"
+      - "🇮🇳 HTTP 18.61.230.250:24185 M"
+      - "🇮🇳 HTTP 18.61.230.250:4372 M"
+  - name: 🇨🇴 CO
     type: select
     proxies:
-      - "🇫🇷 HTTP 109.199.119.160:80 F"
-      - "🇫🇷 HTTP 173.212.207.102:1214 S"
-  - name: 🇸🇬 SG
+      - "🇨🇴 HTTP 181.143.237.211:8085 F"
+      - "🇨🇴 HTTP 181.119.84.221:8080 M"
+      - "🇨🇴 HTTP 181.119.84.220:8080 S"
+      - "🇨🇴 HTTP 181.78.73.117:8080 S"
+      - "🇨🇴 HTTP 186.96.111.214:999 S"
+      - "🇨🇴 HTTP 181.205.178.179:8080 S"
+      - "🇨🇴 HTTP 181.143.42.138:8080 S"
+  - name: 🇲🇽 MX
     type: select
     proxies:
-      - "🇸🇬 HTTP 165.154.236.214:80 F"
-      - "🇸🇬 HTTP 128.199.202.122:8080 M"
-  - name: 🇯🇵 JP
+      - "🇲🇽 HTTP 103.88.234.239:40011 F"
+      - "🇲🇽 HTTP 187.188.169.140:999 S"
+      - "🇲🇽 HTTP 187.172.50.220:999 S"
+      - "🇲🇽 HTTP 201.163.154.14:999 S"
+      - "🇲🇽 HTTP 189.237.5.88:999 S"
+      - "🇲🇽 HTTP 186.96.160.220:999 S"
+  - name: 🇧🇷 BR
     type: select
     proxies:
-      - "🇯🇵 HTTP 139.162.78.109:8080 F"
-      - "🇯🇵 HTTP 133.18.234.13:80 M"
+      - "🇧🇷 HTTP 18.231.126.121:14283 F"
+      - "🇧🇷 HTTP 191.252.195.73:80 M"
+      - "🇧🇷 HTTP 201.182.204.18:9999 S"
+      - "🇧🇷 HTTP 186.250.161.33:8090 S"
+      - "🇧🇷 HTTP 190.93.182.102:3128 S"
+      - "🇧🇷 HTTP 179.184.163.133:44443 S"
+  - name: 🇩🇪 DE
+    type: select
+    proxies:
+      - "🇩🇪 HTTP 139.162.185.210:3128 F"
+      - "🇩🇪 HTTP 161.35.70.249:80 F"
+      - "🇩🇪 HTTP 161.35.70.249:8080 F"
+      - "🇩🇪 HTTP 116.203.139.209:5678 M"
+      - "🇩🇪 HTTP 104.238.176.200:10808 M"
+      - "🇩🇪 HTTP 128.140.113.110:8081 S"
+  - name: 🇪🇨 EC
+    type: select
+    proxies:
+      - "🇪🇨 HTTP 177.234.217.91:999 M"
+      - "🇪🇨 HTTP 177.234.217.83:999 S"
+      - "🇪🇨 HTTP 177.234.217.45:999 S"
+      - "🇪🇨 HTTP 190.12.150.244:999 S"
+      - "🇪🇨 HTTP 177.234.217.46:999 S"
+      - "🇪🇨 HTTP 200.24.154.198:8080 S"
 rules:
   - "DOMAIN-SUFFIX,local,DIRECT"
   - "IP-CIDR,127.0.0.0/8,DIRECT"
