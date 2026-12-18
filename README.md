@@ -25,17 +25,17 @@ curl -s https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/
 ## 📊 Live stats
 
 <!-- STATS:START -->
-Last update (UTC): **2026-12-18T06:32:01+00:00**
+Last update (UTC): **2026-12-18T12:30:07+00:00**
 
-> 🏆 **Top trusted: 8** — fast ∩ high-anon ∩ survived ≥2 days. The highest-success subset [`proxies/top-trusted.txt`](proxies/top-trusted.txt) (may be 0 on a fresh install before streaks accumulate).
+> 🏆 **Top trusted: 9** — fast ∩ high-anon ∩ survived ≥2 days. The highest-success subset [`proxies/top-trusted.txt`](proxies/top-trusted.txt) (may be 0 on a fresh install before streaks accumulate).
 
 | Type | Working | Total Candidates |
 |---|---:|---:|
-| HTTP | 67 | 540 |
-| HTTPS | 33 | 540 |
-| SOCKS4 | 116 | 144 |
-| SOCKS5 | 62 | 126 |
-| ALL | 228 | 810 |
+| HTTP | 47 | 67 |
+| HTTPS | 28 | 67 |
+| SOCKS4 | 113 | 116 |
+| SOCKS5 | 45 | 62 |
+| ALL | 190 | 245 |
 <!-- STATS:END -->
 
 > Auto-injected by `scripts/update.py` on every run — no manual maintenance. Numbers fluctuate each run because free proxies live for minutes-to-hours.
