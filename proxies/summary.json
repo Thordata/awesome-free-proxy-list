@@ -1,8 +1,8 @@
 {
   "by_anonymity": {
     "all": {
-      "elite": 124,
-      "unknown": 52
+      "elite": 80,
+      "unknown": 53
     },
     "note": "elite=high-anon(no proxy headers); anonymous=headers but hides real IP; transparent=leaks real IP; unknown=not probed (only top-N per type probed to bound runtime)",
     "probed_top_n": 0
@@ -10,27 +10,27 @@
   "by_country": {
     "all": {
       "AU": 3,
-      "BD": 4,
-      "BR": 4,
+      "BR": 3,
       "CA": 3,
       "CN": 3,
-      "DE": 3,
-      "FR": 3,
+      "DE": 2,
+      "FR": 2,
       "GB": 8,
-      "ID": 17,
-      "IN": 16,
-      "JP": 12,
-      "PH": 3,
-      "SG": 4,
-      "US": 62,
-      "VN": 4
+      "HK": 2,
+      "ID": 11,
+      "IN": 10,
+      "JP": 8,
+      "SE": 2,
+      "SG": 3,
+      "US": 59,
+      "VN": 2
     }
   },
   "by_ip_type": {
     "all": {
-      "datacenter": 56,
-      "residential": 34,
-      "unknown": 86
+      "datacenter": 53,
+      "residential": 29,
+      "unknown": 51
     },
     "asn_db_available": true,
     "note": "datacenter=ASN org matches cloud/VPS/hosting keywords; residential=consumer/mobile ISP keywords; unknown=ASN unavailable or not in keyword tables. Inference, not ground truth."
@@ -38,27 +38,28 @@
   "by_tier": {
     "all": {
       "fast": 25,
-      "medium": 82,
-      "slow": 69
+      "medium": 66,
+      "slow": 42
     },
     "http": {
-      "fast": 22,
-      "medium": 25,
-      "slow": 39
+      "fast": 23,
+      "medium": 17,
+      "slow": 23
     },
     "https": {
-      "fast": 10,
-      "medium": 11,
-      "slow": 24
+      "fast": 9,
+      "medium": 9,
+      "slow": 14
     },
     "socks4": {
       "fast": 1,
       "medium": 45,
-      "slow": 18
+      "slow": 12
     },
     "socks5": {
-      "medium": 18,
-      "slow": 29
+      "fast": 1,
+      "medium": 14,
+      "slow": 14
     }
   },
   "config": {
@@ -76,65 +77,65 @@
   },
   "counts": {
     "all": {
-      "candidates": 315,
-      "top_trusted": 5,
-      "working": 176
+      "candidates": 197,
+      "top_trusted": 7,
+      "working": 133
     },
     "http": {
-      "candidates": 148,
-      "working": 86
+      "candidates": 86,
+      "working": 63
     },
     "https": {
-      "candidates": 148,
-      "working": 45
+      "candidates": 86,
+      "working": 32
     },
     "socks4": {
-      "candidates": 93,
-      "working": 64
+      "candidates": 64,
+      "working": 58
     },
     "socks5": {
-      "candidates": 74,
-      "working": 47
+      "candidates": 47,
+      "working": 29
     }
   },
   "data_freshness": {
     "update_schedule": "daily at 00:15 UTC (workflow_dispatch to force)",
-    "updated_utc": "2027-01-02T12:28:22+00:00",
+    "updated_utc": "2027-01-02T18:26:21+00:00",
     "warning": "Free proxies expire in minutes-to-hours; verify before use."
   },
   "history": {
     "by_streak": {
-      "1": 109,
+      "1": 69,
       "11": 1,
       "13": 2,
       "149": 1,
       "15": 1,
       "16": 2,
       "18": 1,
-      "2": 27,
+      "2": 25,
       "20": 1,
       "24": 1,
       "29": 2,
       "3": 2,
       "37": 1,
       "4": 6,
-      "5": 7,
+      "5": 6,
       "6": 4,
       "7": 3,
       "73": 1,
       "8": 3,
       "9": 1
     },
-    "stable": 67,
-    "total": 176
+    "stable": 64,
+    "total": 133
   },
   "sources": {
     "count": 4,
     "per_source_candidates": {
-      "http": 148,
-      "https": 76,
-      "socks4": 93,
-      "socks5": 74
+      "http": 86,
+      "https": 45,
+      "socks4": 64,
+      "socks5": 47
     }
   },
   "top_fastest": [
@@ -146,29 +147,29 @@
       "country_code": "GB",
       "ip": "185.238.228.120",
       "ip_type": "datacenter",
-      "latency_ms": 50.8,
+      "latency_ms": 34.8,
       "port": 80,
       "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "streak": 1,
       "tier": "fast",
       "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
+      "updated_utc": "2027-01-02T18:26:21+00:00"
     },
     {
-      "anonymity": "unknown",
+      "anonymity": "elite",
       "asn": 16509,
       "asn_org": "Amazon.com, Inc.",
       "country": "United States",
       "country_code": "US",
       "ip": "18.217.248.118",
       "ip_type": "datacenter",
-      "latency_ms": 71.9,
+      "latency_ms": 55.7,
       "port": 49011,
       "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "streak": 1,
       "tier": "fast",
       "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
+      "updated_utc": "2027-01-02T18:26:21+00:00"
     },
     {
       "anonymity": "unknown",
@@ -176,47 +177,31 @@
       "asn_org": "Amazon.com, Inc.",
       "country": "United States",
       "country_code": "US",
-      "ip": "18.222.28.236",
+      "ip": "18.224.94.46",
       "ip_type": "datacenter",
-      "latency_ms": 82.2,
-      "port": 56622,
+      "latency_ms": 81.4,
+      "port": 48035,
+      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+      "streak": 1,
+      "tier": "fast",
+      "type": "http",
+      "updated_utc": "2027-01-02T18:26:21+00:00"
+    },
+    {
+      "anonymity": "unknown",
+      "asn": 16509,
+      "asn_org": "Amazon.com, Inc.",
+      "country": "United States",
+      "country_code": "US",
+      "ip": "18.224.94.46",
+      "ip_type": "datacenter",
+      "latency_ms": 89.9,
+      "port": 10366,
       "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "streak": 2,
       "tier": "fast",
       "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
-    },
-    {
-      "anonymity": "unknown",
-      "asn": 16509,
-      "asn_org": "Amazon.com, Inc.",
-      "country": "United States",
-      "country_code": "US",
-      "ip": "18.222.231.188",
-      "ip_type": "datacenter",
-      "latency_ms": 89.3,
-      "port": 41574,
-      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-      "streak": 1,
-      "tier": "fast",
-      "type": "https",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
-    },
-    {
-      "anonymity": "unknown",
-      "asn": 16509,
-      "asn_org": "Amazon.com, Inc.",
-      "country": "Canada",
-      "country_code": "CA",
-      "ip": "15.223.187.219",
-      "ip_type": "datacenter",
-      "latency_ms": 96.3,
-      "port": 24496,
-      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-      "streak": 4,
-      "tier": "fast",
-      "type": "https",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
+      "updated_utc": "2027-01-02T18:26:21+00:00"
     },
     {
       "anonymity": "elite",
@@ -226,13 +211,45 @@
       "country_code": "CA",
       "ip": "159.203.61.169",
       "ip_type": "datacenter",
-      "latency_ms": 102.7,
+      "latency_ms": 92.9,
       "port": 3128,
       "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "streak": 73,
       "tier": "fast",
       "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
+      "updated_utc": "2027-01-02T18:26:21+00:00"
+    },
+    {
+      "anonymity": "unknown",
+      "asn": 16509,
+      "asn_org": "Amazon.com, Inc.",
+      "country": "United States",
+      "country_code": "US",
+      "ip": "18.222.28.236",
+      "ip_type": "datacenter",
+      "latency_ms": 98.9,
+      "port": 56622,
+      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+      "streak": 2,
+      "tier": "fast",
+      "type": "http",
+      "updated_utc": "2027-01-02T18:26:21+00:00"
+    },
+    {
+      "anonymity": "elite",
+      "asn": 16509,
+      "asn_org": "Amazon.com, Inc.",
+      "country": "United States",
+      "country_code": "US",
+      "ip": "18.222.231.188",
+      "ip_type": "datacenter",
+      "latency_ms": 115.4,
+      "port": 41574,
+      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+      "streak": 1,
+      "tier": "fast",
+      "type": "https",
+      "updated_utc": "2027-01-02T18:26:21+00:00"
     },
     {
       "anonymity": "elite",
@@ -242,62 +259,46 @@
       "country_code": "US",
       "ip": "137.66.1.45",
       "ip_type": "unknown",
-      "latency_ms": 109.8,
+      "latency_ms": 139.4,
       "port": 80,
       "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "streak": 8,
       "tier": "fast",
       "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
+      "updated_utc": "2027-01-02T18:26:21+00:00"
     },
     {
-      "anonymity": "unknown",
+      "anonymity": "elite",
+      "asn": 16509,
+      "asn_org": "Amazon.com, Inc.",
+      "country": "Canada",
+      "country_code": "CA",
+      "ip": "15.223.187.219",
+      "ip_type": "datacenter",
+      "latency_ms": 163.3,
+      "port": 24496,
+      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
+      "streak": 4,
+      "tier": "fast",
+      "type": "http",
+      "updated_utc": "2027-01-02T18:26:21+00:00"
+    },
+    {
+      "anonymity": "elite",
       "asn": 16509,
       "asn_org": "Amazon.com, Inc.",
       "country": "United States",
       "country_code": "US",
-      "ip": "18.224.94.46",
+      "ip": "16.146.109.84",
       "ip_type": "datacenter",
-      "latency_ms": 134.3,
-      "port": 48035,
+      "latency_ms": 163.7,
+      "port": 80,
       "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
       "streak": 1,
       "tier": "fast",
       "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
-    },
-    {
-      "anonymity": "unknown",
-      "asn": 16509,
-      "asn_org": "Amazon.com, Inc.",
-      "country": "United States",
-      "country_code": "US",
-      "ip": "18.224.94.46",
-      "ip_type": "datacenter",
-      "latency_ms": 135.0,
-      "port": 10366,
-      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-      "streak": 2,
-      "tier": "fast",
-      "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
-    },
-    {
-      "anonymity": "elite",
-      "asn": 7018,
-      "asn_org": "AT&T Enterprises, LLC",
-      "country": "United States",
-      "country_code": "US",
-      "ip": "12.50.107.216",
-      "ip_type": "residential",
-      "latency_ms": 179.4,
-      "port": 80,
-      "source": "https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt",
-      "streak": 5,
-      "tier": "fast",
-      "type": "http",
-      "updated_utc": "2027-01-02T12:28:22+00:00"
+      "updated_utc": "2027-01-02T18:26:21+00:00"
     }
   ],
-  "updated_utc": "2027-01-02T12:28:22+00:00"
+  "updated_utc": "2027-01-02T18:26:21+00:00"
 }
